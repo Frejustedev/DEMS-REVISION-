@@ -174,38 +174,46 @@
     lutRGB = null;
   }
   function renderSide(route) {
-    var due = dueCards().length, chkOpen = D.chks.filter(function (c) { return !(mem.chks[c.id] || {}).done; }).length;
+    var due = dueCards().length, chkOpen = D.chks.filter(function (c) { return !tranche(c) && !(mem.chks[c.id] || {}).done; }).length;
     var errN = Object.keys(mem.qcm).filter(function (id) { return QCM[id] && mem.qcm[id].lastOk === false; }).length;
+    var G = function (nom) { return ['', nom, '', 'head']; };
     var nav = [
       ['#/', 'Aujourd’hui', ''],
+      G('Programme'),
       ['#/monprogramme', 'Programme intensif', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
-      ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()],
-      ['#/banque', 'Questions de DEMS', ''],
-      ['#/mescours', 'Cours et PDF', ''],
-      ['#/defi', 'Défi du jour', (mem.defi || {})[today()] ? 'fait' : (defiStreak() ? 'série ' + defiStreak() : '')],
+      ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()]
     ].concat((function () { var fp = featuredProg(); if (!fp) return []; var i = progDayIdx(fp.p); return [['#/programme/' + fp.p.id, fp.p.court || fp.p.titre, fp.st === 0 ? 'jour ' + (i + 1) + '/' + fp.p.jours.length : fp.st === 1 ? 'bientôt' : 'fini']]; })(), [
+      ['#/planning', 'Planning', ''],
+      G('Cours'),
+      ['#/mescours', 'Cours et PDF', ''],
+      ['#/carte', 'Cartes mentales', ''],
+      ['#/chiffres', 'Chiffres', ''],
+      ['#/pdf', 'Fiches en PDF', ''],
+      G('Questions'),
+      ['#/banque', 'Questions de DEMS', ''],
       ['#/revision', 'Réviser les questions', due ? due : ''],
+      ['#/defi', 'Défi du jour', (mem.defi || {})[today()] ? 'fait' : (defiStreak() ? 'série ' + defiStreak() : '')],
       ['#/qcm', 'QCM', D.qcm.length],
       ['#/ouvertes', 'Questions ouvertes', (D.ouvertes || []).length || ''],
       ['#/cas', 'Cas cliniques', (D.cas || []).length || ''],
-      ['#/oral', 'Oral blanc', ''],
-      ['#/carte', 'Cartes mentales', ''],
-      ['#/examen', 'Examen blanc', exam && !exam.done ? 'en cours' : ''],
       ['#/sujets', 'Sujets rédactionnels', Object.keys(SUJ).length],
-      ['#/chiffres', 'Chiffres', ''],
+      ['#/oral', 'Oral blanc', ''],
+      ['#/examen', 'Examen blanc', exam && !exam.done ? 'en cours' : ''],
+      G('Suivi'),
       ['#/erreurs', 'Carnet d’erreurs', errN || ''],
       ['#/stats', 'Statistiques', ''],
       ['#/a-verifier', 'À vérifier', chkOpen],
-      ['#/planning', 'Planning', ''],
-      ['#/pdf', 'Fiches en PDF', ''],
       ['#/donnees', 'Réglages et sauvegarde', '']
     ]);
     var si = nav.map(function (n) { return n[0]; }).indexOf('#/sections');
     if (si >= 0) { var sub = (SEC.ordre || []).map(function (id) { var d = secDone(id); return ['#/section/' + id, SEC[id].court || SEC[id].titre, d.n + '/' + d.tot, 'sub']; }); Array.prototype.splice.apply(nav, [si + 1, 0].concat(sub)); }
     $('#nav').innerHTML = nav.map(function (n) {
+      if (n[3] === 'head') return '<div class="navhead">' + esc(n[1]) + '</div>';
       var on = (route.name === '' && n[0] === '#/') || (n[0] !== '#/' && (n[0].slice(2) === route.name || n[0].slice(2) === route.name + '/' + route.arg || (route.name === 'sujet' && n[0] === '#/sujets')));
       return '<a href="' + n[0] + '"' + (on || n[3] ? ' class="' + (on ? 'on' : '') + (n[3] ? ' sub' : '') + '"' : '') + (on ? ' aria-current="page"' : '') + '><span>' + n[1] + '</span><span class="count">' + n[2] + '</span></a>';
     }).join('');
+    $$('#tabbar a').forEach(function (a) { var k = a.getAttribute('href').slice(2).split('?')[0]; var on = (k === '' && route.name === '') || (k && (route.name === k || (k === 'mescours' && (route.name === 'fiche' || route.name === 'theme')))); a.classList.toggle('on', !!on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    var tbd = $('#tabdue'); if (tbd) { tbd.textContent = due ? (due > 99 ? '99+' : due) : ''; tbd.hidden = !due; }
     var cur = route.name === 'fiche' ? route.arg : null;
     var curTheme = cur && F[cur] ? F[cur].theme : (route.name === 'theme' ? route.arg : null);
     $('#tree').innerHTML = D.cats.map(function (c) {
@@ -302,7 +310,7 @@
     h += '<div class="stats"><span><b>' + learned + '</b> / ' + ORDER.length + ' fiches apprises</span><span><b>' + seen + '</b> / ' + D.cards.length + ' questions travaillées</span><span><b>' + solid + '</b> questions solides (intervalle ≥ 3 semaines)</span></div>';
     h += '<details class="guide"><summary>Comment utiliser ce site</summary><ol>' +
       '<li><b>Apprendre</b> : ouvrez la fiche proposée, lisez « À retenir », puis la fiche. Tranchez les mentions [à vérifier] au fur et à mesure.</li>' +
-      '<li><b>Comparer</b> : un doute sur une valeur ou un mot déduit ? Le bouton « Manuscrit » (ou la vignette à droite du titre) ouvre vos pages d’origine à côté de la fiche.</li>' +
+      '<li><b>Comparer</b> : un doute sur une valeur ? Le lien « Fiche en PDF » ouvre la version imprimable du cours, et la page « À vérifier » liste les points où les sources divergent.</li>' +
       '<li><b>Réciter</b> : activez le mode plan, récitez chaque partie de tête, cliquez sur le titre pour vérifier.</li>' +
       '<li><b>Écouter</b> : le bouton « Écouter » d’une fiche la lit à voix haute (toute la fiche, « À retenir » seul, ou questions et réponses) ; cliquez sur un paragraphe pour y sauter. Dans un programme, « Écouter les « À retenir » » enchaîne les encadrés du jour.</li>' +
       '<li><b>Répondre à l’oral</b> : dans « Questions ouvertes », dictez votre réponse (Chrome, Edge ou Safari) puis comparez-la à la réponse attendue ; les points clés cités sont cochés tout seuls.</li>' +
@@ -312,12 +320,14 @@
     if (!canStore) h += '<p class="nb">Ce navigateur bloque l’enregistrement local : votre progression sera perdue à la fermeture. Ouvrez le site avec Chrome, Edge ou Firefox.</p>';
     h += '</div>';
     main.innerHTML = h;
+    var eh = $('#examhome'); if (eh) eh.addEventListener('change', function () { if (this.value) { mem.exam = this.value; mem.examSet = true; save(); route(); } });
   }
 
 
   /* compte à rebours et calendrier à petits carreaux : jours passés barrés, programme surligné, examen entouré */
   var MOISL = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   function heroHtml(d, ph, extra) {
+    if (!mem.examSet) return '<section class="hero hero-date"><div><h1 class="title">Quand passez-vous le DEMS ?</h1><p class="lede">Indiquez la date de votre examen : le plan de révision, les relectures et le compte à rebours se calculent à partir d’elle. Vous pourrez la changer dans « Planning ».</p><div class="field"><label for="examhome"><b>Date de l’examen</b></label><input type="date" id="examhome" min="' + today() + '"></div>' + (extra || '') + '</div></section>';
     var t = today(), e = mem.exam, ps = phases(), ed = parse(e);
     var h = '<section class="hero"><div><div class="count"><span class="days num">' + Math.max(0, d) + '</span><span class="unit">' +
       (d < 0 ? 'examen passé' : d === 1 ? 'jour avant l’examen' : d === 0 ? 'c’est le jour de l’examen' : 'jours avant l’examen') +
@@ -566,23 +576,26 @@
   }
 
   /* ------------------------------------------------------------------ page : à vérifier */
+  // Point tranché par la relecture (outils/appliquer-corrections.js) : etat « corrige » ou « confirme », avec résolution et source.
+  function tranche(x) { return x.etat === 'corrige' || x.etat === 'confirme'; }
   function pageVerif(params) {
     var tab = params.onglet === 'deduites' ? 'devs' : 'chks', items = D[tab], hide = params.masquer === '1';
-    var open = items.filter(function (x) { return !(mem[tab][x.id] || {}).done; }).length;
+    var open = items.filter(function (x) { return !tranche(x) && !(mem[tab][x.id] || {}).done; }).length, nT = items.filter(tranche).length;
     var h = '<div class="page"><h1 class="title">À vérifier</h1>';
-    h += '<p class="lede">' + (tab === 'chks' ? 'Endroits où les cours s’écartent des valeurs usuelles. Tranchez avec un ouvrage de référence, puis cochez.' : 'Passages peu lisibles dont la lecture a été déduite du contexte (soulignés en pointillés dans les fiches). Comparez avec vos résumés originaux.') + '</p>';
+    h += '<p class="lede">' + (tab === 'chks' ? 'Endroits où les cours s’écartaient des valeurs usuelles. Les points tranchés par la relecture indiquent la correction retenue et sa source ; les autres restent à vérifier avec un ouvrage de référence.' : 'Passages des notes d’origine dont la lecture a été déduite du contexte (soulignés en pointillés dans les fiches). Les lectures vérifiées indiquent leur source.') + '</p>';
     h += '<div class="tabs"><a class="btn' + (tab === 'chks' ? ' on' : '') + '" href="#/a-verifier">Valeurs à vérifier (' + D.chks.length + ')</a><a class="btn' + (tab === 'devs' ? ' on' : '') + '" href="#/a-verifier?onglet=deduites">Lectures déduites (' + D.devs.length + ')</a>' +
       '<a class="btn' + (hide ? ' on' : '') + '" href="#/a-verifier?' + (tab === 'devs' ? 'onglet=deduites&' : '') + 'masquer=' + (hide ? '0' : '1') + '">' + (hide ? 'Afficher les éléments traités' : 'Masquer les éléments traités') + '</a></div>';
-    h += '<p class="small muted">' + open + ' restant' + (open > 1 ? 's' : '') + ' sur ' + items.length + '.</p>';
+    h += '<p class="small muted">' + open + ' restant' + (open > 1 ? 's' : '') + ' sur ' + items.length + (nT ? ' ; ' + nT + ' tranché' + (nT > 1 ? 's' : '') + ' par la relecture' : '') + '.</p>';
     if (!items.length) h += '<div class="empty">Rien dans cette liste.</div>';
     var lastTheme = null;
     h += '<div class="list">';
     items.forEach(function (x) {
-      var st = mem[tab][x.id] || {}; if (hide && st.done) return;
+      var st = mem[tab][x.id] || {}; if (hide && (st.done || tranche(x))) return;
       var f = F[x.f];
       if (f.theme !== lastTheme) { lastTheme = f.theme; h += '<div class="it" style="background:var(--sunk)"><span></span><b>' + esc(THEMES[f.theme].name) + '</b></div>'; }
       h += '<div class="it' + (st.done ? ' done' : '') + '"><input type="checkbox" data-id="' + x.id + '"' + (st.done ? ' checked' : '') + ' aria-label="Marquer comme vérifié"><div><a class="ttl" href="#/fiche/' + x.f + '?ancre=' + x.id + '">' + f.th + '</a>' +
         '<div class="ctx">' + (tab === 'chks' ? esc(x.ctx.replace(x.txt, '')) + ' <span class="chk">' + esc(x.txt) + '</span>' : esc(x.ctx).replace(esc(x.txt), '<span class="dev">' + esc(x.txt) + '</span>')) + '</div>' +
+        (x.etat ? '<div class="resolu ' + x.etat + '"><b>' + (x.etat === 'corrige' ? 'Corrigé' : x.etat === 'confirme' ? 'Vérifié, juste' : 'Non tranché') + (x.date ? ' le ' + fdate(x.date).replace(/\.$/, '') : '') + ' :</b> ' + esc(x.resolution || '') + (x.source ? ' <span class="src">Source : ' + esc(x.source) + '</span>' : '') + '</div>' : '') +
         '<input type="text" data-note="' + x.id + '" placeholder="Ma conclusion (valeur retenue, source…)" value="' + esc(st.note || '') + '"></div></div>';
     });
     main.innerHTML = h + '</div></div>';
@@ -2315,6 +2328,7 @@
   var sform = $('#sform'), sinput = $('#q');
   sform.addEventListener('submit', function (e) { e.preventDefault(); location.hash = '#/recherche?q=' + encodeURIComponent(sinput.value); });
   $('#bmenu').addEventListener('click', function () { app.classList.toggle('menu'); });
+  var bbm = $('#bbmenu'); if (bbm) bbm.addEventListener('click', function () { app.classList.toggle('menu'); });
   document.addEventListener('keydown', function (e) {
     if (locked()) return;
     if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;

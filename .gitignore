@@ -8,3 +8,4 @@ id_*
 .htpasswd*
 node_modules/
 __pycache__/
+travail/
