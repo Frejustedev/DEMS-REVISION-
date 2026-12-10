@@ -188,7 +188,7 @@
 {"id":"acquisition-01-q1","f":"acquisition-01","q":"Quelles sont les gammes d'énergie des collimateurs BE, ME et HE ?","a":"BE 70–150 keV (septas fins) ; ME 150–300 keV ; HE 300–600 keV (septas épais)."}
 {"id":"acquisition-01-q2","f":"acquisition-01","q":"Quel collimateur pour l'<sup>131</sup>I ? pour l'<sup>111</sup>In ? pour la TEMP cérébrale ?","a":"Haute énergie ; moyenne énergie ; fan-beam (à défaut BEHR)."}
 {"id":"acquisition-01-q3","f":"acquisition-01","q":"Avantages et inconvénients du sténopé ?","a":"Meilleure résolution, agrandissement ; déformation selon l'axe, champ réduit."}
-{"id":"acquisition-01-q4","f":"acquisition-01","q":"Fenêtres en énergie du <sup>99m</sup>Tc, de l'<sup>131</sup>I et du <sup>201</sup>Tl ?","a":"140 keV, 20 % ; 364 keV, 30 % ; 30 % sur 80 keV + 20 % sur 167 keV."}
+{"id":"acquisition-01-q4","f":"acquisition-01","q":"Fenêtres en énergie du <sup>99m</sup>Tc, de l'<sup>131</sup>I et du <sup>201</sup>Tl ?","a":"140 keV, 20 % ; 364 keV, 30 % ; 30 % centrée sur ≈ 70 keV + 20 % sur 167 keV."}
 {"id":"acquisition-01-q5","f":"acquisition-01","q":"Pourquoi des fenêtres de 5 % en double isotope ?","a":"Éviter le chevauchement des deux spectres (diffusé Compton de l'isotope le plus énergétique)."}
 {"id":"acquisition-01-q6","f":"acquisition-01","q":"Matrices d'une dynamique, d'une statique, d'un corps entier, d'une TEMP et d'une TDM ?","a":"64² (ou 128²) ; 256² ; 1024 × 256 ; 128² (cœur 64²) ; 512²."}
 {"id":"acquisition-01-q7","f":"acquisition-01","q":"Vitesse de balayage d'une SO tardive, d'une lymphoscintigraphie, d'un BPT ?","a":"10–15 cm/min ; 10 cm/min ; 8 cm/min."}
@@ -210,7 +210,7 @@
 {"id":"acquisition-02-q11","f":"acquisition-02","q":"Paramètres de la TEP au <sup>18</sup>F-NaF ?","a":"1,5–3,7 MBq/kg (prostate) ou 4 MBq/kg (2–5), IV lente ; 45–60 min ; 1–2 min/pas en 3D ; 3–6 mSv."}
 {"id":"acquisition-03-q1","f":"acquisition-03","q":"Activités du protocole technétié 1 jour ? Intervalle minimal ?","a":"Stress 3,7 MBq/kg puis repos 11 MBq/kg (2–3 × la 1<sup>re</sup>) ; au moins 3–4 h."}
 {"id":"acquisition-03-q2","f":"acquisition-03","q":"Délais injection → acquisition du MIBI, de la tétrofosmine et du Tl ?","a":"MIBI : stress 30–60 min, repos 60–90 min ; Myoview 15–30 min ; Tl 10 min (redistribution 3–4 h)."}
-{"id":"acquisition-03-q3","f":"acquisition-03","q":"Fenêtres du <sup>201</sup>Tl ?","a":"30 % sur 80 keV (X 69–83 keV) + 20 % sur 167 keV."}
+{"id":"acquisition-03-q3","f":"acquisition-03","q":"Fenêtres du <sup>201</sup>Tl ?","a":"30 % centrée sur ≈ 70 keV (X 69–83 keV) + 20 % sur 167 keV."}
 {"id":"acquisition-03-q4","f":"acquisition-03","q":"Paramètres de la TEMP myocardique ?","a":"BEHR, 64², zoom 1,2–1,5 (pixel 5–7 mm), 180° OAD → OPG, 32 projections de 25 s (40 s si faible activité), gated, CA par TDM."}
 {"id":"acquisition-03-q5","f":"acquisition-03","q":"Artéfacts du DD et du DV ?","a":"DD : inférieur ; DV : antéro-septal."}
 {"id":"acquisition-03-q6","f":"acquisition-03","q":"Quand injecter le RT sous dipyridamole et sous adénosine ?","a":"5 min après la fin de la perfusion de 4 min ; 2 min avant la fin de la perfusion de 6 min."}
