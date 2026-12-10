@@ -1439,7 +1439,7 @@
 {"id":"add-13-q7","f":"add-13","q":"Activités d'<sup>131</sup>I selon le risque ?","a":"FR &gt; 2 cm : 30 mCi (optionnel) ; RI faible 30–100 mCi ; RI haut 100 mCi ; HR 100–200 mCi en sevrage."}
 {"id":"add-14-q1","f":"add-14","q":"Durée habituelle d'hospitalisation en chambre plombée ?","a":"2 à 3 jours."}
 {"id":"add-14-q2","f":"add-14","q":"Caractéristiques de la ventilation de la chambre ?","a":"Indépendante du circuit général, en dépression."}
-{"id":"add-14-q3","f":"add-14","q":"Règle de stockage des déchets ?","a":"10 périodes (notes : « ≥ 8 jours → 10 périodes »)."}
+{"id":"add-14-q3","f":"add-14","q":"Règle de stockage des déchets ?","a":"Entreposage pour décroissance pendant au moins 10 périodes, soit ≈ 80 jours pour l'<sup>131</sup>I (notes : « ≥ 8 jours → 10 périodes »)."}
 {"id":"add-14-q4","f":"add-14","q":"Combien de temps éviter une grossesse après IRA ?","a":"6 mois."}
 {"id":"add-14-q5","f":"add-14","q":"Citez les effets secondaires précoces de l'<sup>131</sup>I.","a":"Sialadénite aiguë, xérostomie, xérophtalmie, œdème cervical, nausées/vomissements, douleurs des M1."}
 {"id":"add-14-q6","f":"add-14","q":"Au-delà de quelle activité cumulée le risque de leucémie est-il retenu ?","a":"&gt; 20 GBq."}
