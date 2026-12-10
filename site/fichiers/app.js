@@ -42,6 +42,7 @@
     mem.savedAt = Date.now();
     lsSet(memKey(), JSON.stringify(mem));
     if (me && me.last !== today()) { me.last = today(); saveProfils(); }
+    if (me && me.compte) syncPousser();
   }
 
   /* ------------------------------------------------------------------ profils : comptes personnels gardés sur cet appareil (aucun serveur) */
@@ -244,7 +245,7 @@
     var pagesLeft = remaining.reduce(function (s, f) { return s + fpages(f); }, 0);
     var p1 = phases()[0];
     var daysLeft = Math.max(1, diff(today(), p1.to) + 1);
-    var target = ph.n === 1 ? Math.max(4, Math.ceil(pagesLeft / daysLeft)) : Math.max(4, Math.ceil(pagesLeft / Math.max(1, diff(today(), phases()[2].from))));
+    var target = (mem.prefs || {}).objectif || (ph.n === 1 ? Math.max(4, Math.ceil(pagesLeft / daysLeft)) : Math.max(4, Math.ceil(pagesLeft / Math.max(1, diff(today(), phases()[2].from)))));
     var learnedToday = Object.keys(mem.fiches).filter(function (f) { return mem.fiches[f].learned === today(); });
     var done = learnedToday.reduce(function (s, f) { return s + fpages(f); }, 0);
     var pick = [], acc = done;
@@ -653,6 +654,23 @@
     h += '<div class="row"><button class="btn primary" id="bexp">' + (me ? 'Transférer mon profil (fichier)' : 'Exporter ma progression') + '</button><label class="btn" for="fimp">Importer une sauvegarde dans ce profil</label><input type="file" id="fimp" accept=".json,application/json" hidden></div><p class="small muted" id="msg"></p>';
     if (me) h += '<h2 class="sec">Mon profil</h2><form class="row" id="fpwd" style="align-items:flex-end"><label class="field" style="margin:0"><b>Mot de passe actuel</b><input class="field-in" type="password" id="pw0" autocomplete="current-password" required></label><label class="field" style="margin:0"><b>Nouveau mot de passe</b><input class="field-in" type="password" id="pw1" autocomplete="new-password" minlength="4" required></label><button class="btn" type="submit">Changer le mot de passe</button></form><p class="small muted" id="pmsg"></p>' +
       '<div class="row"><button class="btn" id="blogout">Se déconnecter</button><button class="btn" id="bdelp">Supprimer ce profil de cet appareil</button></div>';
+    var pf0 = prefs();
+    h += '<h2 class="sec" id="compte">Mon compte</h2>';
+    if (me && me.compte) {
+      h += '<p class="small">Connecté en tant que <b>' + esc(me.compte.email) + '</b>. <span id="syncetat">' + esc(etatSync()) + '</span></p>' +
+        '<div class="row"><button class="btn" id="bsync">Synchroniser maintenant</button>' + (!me.compte.jeton ? '<button class="btn primary" id="breco">Me reconnecter</button>' : '') + '</div>' +
+        '<details class="panel" style="margin-top:10px"><summary>Changer le mot de passe du compte</summary><form class="row" id="fcpwd" style="align-items:flex-end"><label class="field" style="margin:0"><b>Actuel</b><input class="field-in" type="password" id="cp0" autocomplete="current-password" required></label><label class="field" style="margin:0"><b>Nouveau (8 caractères au moins)</b><input class="field-in" type="password" id="cp1" autocomplete="new-password" minlength="8" required></label><button class="btn" type="submit">Changer</button></form><p class="small muted" id="cpmsg"></p></details>' +
+        '<details class="panel" style="margin-top:10px"><summary>Supprimer mon compte</summary><p class="small">Efface du serveur votre compte et votre progression. La copie gardée sur cet appareil est effacée aussi. Exportez d’abord votre progression si vous voulez la garder.</p><button class="btn" id="bdelc">Supprimer définitivement mon compte</button><p class="small muted" id="delmsg"></p></details>';
+    } else {
+      h += '<p class="small">Ce profil n’est enregistré que dans ce navigateur. Avec un compte, votre progression et vos options vous suivent sur tous vos appareils.</p><div class="row"><button class="btn primary" id="bmkc">Créer un compte avec cette progression</button><button class="btn" id="blogc">Me connecter à un compte</button></div>';
+    }
+    h += '<h2 class="sec">Mes options</h2><div class="opts">' +
+      '<label class="field"><b>Nom affiché</b><input class="field-in" id="onom" maxlength="60" value="' + esc(me ? me.nom : '') + '"' + (me ? '' : ' disabled') + '></label>' +
+      '<label class="field"><b>Date de l’examen</b><input class="field-in" type="date" id="oexam" value="' + (mem.examSet ? mem.exam : '') + '"></label>' +
+      '<label class="field"><b>Taille du texte des fiches</b><select class="field-in" id="otexte">' + [['normal', 'Normale'], ['grand', 'Grande'], ['tresgrand', 'Très grande']].map(function (o) { return '<option value="' + o[0] + '"' + ((pf0.texte || 'normal') === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
+      '<label class="field"><b>Questions de DEMS affichées par défaut</b><select class="field-in" id="oniv">' + [['DP', 'DEMS et pré-DEMS'], ['D', 'DEMS seulement'], ['P', 'Pré-DEMS seulement'], ['ALL', 'Toutes les épreuves']].map(function (o) { return '<option value="' + o[0] + '"' + ((pf0.niv || 'DP') === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
+      '<label class="field"><b>Objectif de lecture quotidien</b><select class="field-in" id="oobj">' + [[0, 'Calculé selon la date d’examen'], [10, '10 pages par jour'], [20, '20 pages par jour'], [30, '30 pages par jour'], [45, '45 pages par jour'], [60, '60 pages par jour']].map(function (o) { return '<option value="' + o[0] + '"' + ((pf0.objectif || 0) === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
+      '</div><p class="small muted" id="omsg"></p>';
     h += '<h2 class="sec" id="appli">Appli et hors ligne</h2><div id="offline"></div>';
     h += '<h2 class="sec">Affichage</h2><div class="row">' + [['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']].map(function (o) { return '<button class="btn' + (mem.theme === o[0] ? ' on' : '') + '" data-th="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>';
     h += '<h2 class="sec">Repartir de zéro</h2><p class="small muted">Efface toute la progression ' + (me ? 'de ce profil' : 'de ce navigateur') + ' (fiches apprises, révisions, notes).</p><button class="btn" id="breset">Tout effacer</button>';
@@ -670,6 +688,38 @@
     });
     $$('[data-th]').forEach(function (b) { b.addEventListener('click', function () { mem.theme = b.dataset.th; save(); setTheme(); route(); }); });
     renderOffline();
+    (function () { // compte et options
+      if (me && me.compte) { var fpw = $('#fpwd'); if (fpw) fpw.hidden = true; } // le mot de passe d'un compte se change dans « Mon compte »
+      var om = $('#omsg'), dit = function (x) { if (om) om.textContent = x; };
+      var bs = $('#bsync'); if (bs) bs.onclick = function () { syncPousser(true); dit('Synchronisation lancée.'); };
+      var br = $('#breco'); if (br) br.onclick = function () { profils.current = null; saveProfils(); showAuth('login', me.id); };
+      var bm = $('#bmkc'); if (bm) bm.onclick = function () { var src = me; profils.current = null; saveProfils(); showAuth('inscription', null, 'La progression du profil « ' + src.nom + ' » sera rattachée au nouveau compte.'); var s = $('#arat'); if (s) s.value = src.id; };
+      var bg = $('#blogc'); if (bg) bg.onclick = function () { var src = me; profils.current = null; saveProfils(); showAuth('compte'); var s = $('#arat'); if (s) s.value = src.id; };
+      var fc = $('#fcpwd'); if (fc) fc.onsubmit = function (e) {
+        e.preventDefault(); var cm = $('#cpmsg'), a0 = $('#cp0').value, a1 = $('#cp1').value;
+        if (a1.length < 8) { cm.textContent = '8 caractères au moins.'; return; }
+        cm.textContent = 'Changement…';
+        api('PATCH', 'collections/users/records/' + me.compte.id, { oldPassword: a0, password: a1, passwordConfirm: a1 }, me.compte.jeton)
+          .then(function () { return compteConnecter(me.compte.email, a1); })
+          .then(function (p2) { me = p2; cm.textContent = 'Mot de passe changé.'; fc.reset(); }, function (er) { cm.textContent = er.message; });
+      };
+      var arm = false, bd = $('#bdelc'); if (bd) bd.onclick = function () {
+        if (!arm) { arm = true; bd.textContent = 'Confirmer : supprimer mon compte et ma progression du serveur'; bd.classList.add('primary'); return; }
+        $('#delmsg').textContent = 'Suppression…';
+        api('DELETE', 'collections/users/records/' + me.compte.id, null, me.compte.jeton).then(function () {
+          lsDel(memKey()); profils.list = profils.list.filter(function (x) { return x.id !== me.id; }); profils.current = null; saveProfils(); mem = null; location.hash = '#/'; location.reload();
+        }, function (er) { $('#delmsg').textContent = er.message; });
+      };
+      var on = $('#onom'); if (on) on.onchange = function () {
+        var v = this.value.trim().replace(/\s+/g, ' '); if (v.length < 2 || !me) return dit('Nom trop court.');
+        me.nom = v; saveProfils(); renderSide(parseRoute()); dit('Nom enregistré.');
+        if (me.compte && me.compte.jeton) api('PATCH', 'collections/users/records/' + me.compte.id, { name: v }, me.compte.jeton).catch(function () { /* repris au prochain essai */ });
+      };
+      $('#oexam').onchange = function () { if (this.value) { mem.exam = this.value; mem.examSet = true; save(); renderSide(parseRoute()); dit('Date d’examen enregistrée.'); } };
+      $('#otexte').onchange = function () { prefs().texte = this.value; save(); appliquerPrefs(); dit('Taille du texte enregistrée.'); };
+      $('#oniv').onchange = function () { prefs().niv = this.value; save(); dit('Choix enregistré.'); };
+      $('#oobj').onchange = function () { prefs().objectif = +this.value; save(); dit('Objectif enregistré.'); };
+    })();
     if (params && params.appli) { var ap = $('#appli'); if (ap) ap.scrollIntoView(); }
     if (me) {
       $('#fpwd').addEventListener('submit', function (e) {
@@ -1466,7 +1516,7 @@
     });
   }
   function pageBanque(params) {
-    bq.th = params.t || ''; bq.q = params.q || ''; bq.niv = params.n || 'DP'; bq.ans = false; bq.lim = 30;
+    bq.th = params.t || ''; bq.q = params.q || ''; bq.niv = params.n || (mem.prefs || {}).niv || 'DP'; bq.ans = false; bq.lim = 30;
     var ths = {}; BQ.forEach(function (x) { ths[x.t] = (ths[x.t] || 0) + (('DP').indexOf(x.l) >= 0 ? 1 : 0); });
     var thl = Object.keys(ths).filter(function (k) { return ths[k] > 0; }).sort(function (a, b) { return ths[b] - ths[a]; });
     var h = '<div class="page wide"><h1 class="title">Questions de DEMS et pré-DEMS</h1>';
@@ -2128,18 +2178,122 @@
     $('#mnone').addEventListener('click', function () { mapOpen[tid] = {}; pageCarte(tid); });
   }
 
+  /* ------------------------------------------------------------------ comptes en ligne (serveur PocketBase à la même adresse, sous /api/) */
+  // Un compte = un profil local dont l'identifiant commence par « c » et qui porte pr.compte = { id, email, jeton, progId, syncAt }.
+  // La progression reste enregistrée dans ce navigateur (l'appli marche hors ligne) et part vers le serveur quelques
+  // secondes après chaque changement ; à l'ouverture, la version la plus récente (serveur ou appareil) l'emporte.
+  var API = '/api/', compteDispo = null, syncT = null, syncEtat = '';
+  function api(meth, chemin, corps, jeton) {
+    var ctl = window.AbortController ? new AbortController() : null, tm = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : null;
+    var hd = { 'Content-Type': 'application/json' }; if (jeton) hd.Authorization = jeton;
+    return fetch(API + chemin, { method: meth, headers: hd, body: corps ? JSON.stringify(corps) : undefined, signal: ctl ? ctl.signal : undefined, credentials: 'omit', cache: 'no-store' })
+      .then(function (rep) {
+        if (tm) clearTimeout(tm);
+        return rep.text().then(function (txt) { var j = {}; try { j = txt ? JSON.parse(txt) : {}; } catch (e) { j = {}; }
+          if (!rep.ok) { var er = new Error(msgCompte(j, rep.status, chemin)); er.status = rep.status; throw er; } return j; });
+      }, function () { if (tm) clearTimeout(tm); var er = new Error('Pas de connexion au serveur : réessayez quand vous aurez internet.'); er.status = 0; throw er; });
+  }
+  function msgCompte(j, st, chemin) {
+    var d = (j && j.data) || {};
+    if (st === 429) return 'Trop de tentatives : patientez une minute, puis réessayez.';
+    if (d.email && /not_unique/.test(d.email.code || '')) return 'Un compte existe déjà avec cette adresse : connectez-vous.';
+    if (d.email) return 'Adresse électronique invalide.';
+    if (d.password) return 'Mot de passe refusé : 8 caractères au moins.';
+    if (d.passwordConfirm) return 'Les deux mots de passe sont différents.';
+    if (d.oldPassword) return 'Le mot de passe actuel est incorrect.';
+    if (/auth-with-password/.test(chemin)) return 'Adresse ou mot de passe incorrect.';
+    if (st === 401 || st === 403) return 'Session expirée : reconnectez-vous.';
+    return 'Le serveur des comptes a répondu par une erreur (' + st + ').';
+  }
+  function sonderComptes() {
+    if (compteDispo !== null) return Promise.resolve(compteDispo);
+    if (!/^https:$/.test(location.protocol)) { compteDispo = false; return Promise.resolve(false); }
+    return fetch(API + 'health', { credentials: 'omit', cache: 'no-store' }).then(function (rep) { compteDispo = rep.ok; return rep.ok; }, function () { compteDispo = false; return false; });
+  }
+  function profilCompte(rec, jeton, mdp) { // crée ou met à jour le profil local d'un compte
+    var id = 'c' + rec.id, pr = profById(id);
+    if (!pr) { pr = { id: id, nom: rec.name || rec.email, created: today(), last: today() }; profils.list.push(pr); }
+    pr.nom = rec.name || pr.nom; pr.compte = Object.assign(pr.compte || {}, { id: rec.id, email: rec.email, jeton: jeton });
+    pr.salt = rndHex(12); // empreinte locale du mot de passe : permet d'ouvrir le profil sans internet
+    return hashPwd(pr.salt, mdp).then(function (hh) { pr.hash = hh; saveProfils(); return pr; });
+  }
+  function compteConnecter(email, mdp) {
+    return api('POST', 'collections/users/auth-with-password', { identity: email, password: mdp }).then(function (j) { return profilCompte(j.record, j.token, mdp); });
+  }
+  function compteCreer(nom, email, mdp) {
+    return api('POST', 'collections/users/records', { name: nom, email: email, password: mdp, passwordConfirm: mdp, emailVisibility: false })
+      .then(function () { return compteConnecter(email, mdp); });
+  }
+  function majSync() { var el = $('#syncetat'); if (el) el.textContent = etatSync(); }
+  function etatSync() {
+    if (!me || !me.compte) return '';
+    if (syncEtat === 'reconnexion' || !me.compte.jeton) return 'Synchronisation suspendue : reconnectez-vous à votre compte.';
+    if (syncEtat === 'erreur') return 'Dernière synchronisation en échec ; nouvel essai au prochain changement.';
+    if (navigator.onLine === false) return 'Hors ligne : la progression partira dès le retour d’internet.';
+    return me.compte.syncAt ? 'Progression enregistrée sur le serveur ' + (new Date(me.compte.syncAt).toDateString() === new Date().toDateString() ? 'aujourd’hui à ' + new Date(me.compte.syncAt).toTimeString().slice(0, 5) : 'le ' + fdate(iso(new Date(me.compte.syncAt)))) + '.' : 'Pas encore synchronisée.';
+  }
+  function syncPousser(immediat) {
+    if (!me || !me.compte || !me.compte.jeton || !mem) return;
+    clearTimeout(syncT);
+    syncT = setTimeout(function () {
+      if (navigator.onLine === false) { majSync(); return; }
+      var c = me.compte, corps = { data: mem, savedAt: mem.savedAt || Date.now() };
+      (c.progId ? api('PATCH', 'collections/progressions/records/' + c.progId, corps, c.jeton)
+                : api('POST', 'collections/progressions/records', Object.assign({ user: c.id }, corps), c.jeton))
+        .then(function (rec) { c.progId = rec.id; c.syncAt = Date.now(); saveProfils(); syncEtat = 'ok'; majSync(); },
+              function (e) { if (e.status === 404 && c.progId) { c.progId = ''; saveProfils(); syncPousser(true); return; } syncEtat = e.status === 401 || e.status === 403 ? 'reconnexion' : 'erreur'; if (syncEtat === 'reconnexion') rafraichirJeton(); majSync(); });
+    }, immediat ? 0 : 4000);
+  }
+  function syncTirer() { // au démarrage : garder la plus récente des deux progressions
+    if (!me || !me.compte || !me.compte.jeton || navigator.onLine === false) return;
+    var c = me.compte;
+    api('GET', 'collections/progressions/records?perPage=1&filter=' + encodeURIComponent('user="' + c.id + '"'), null, c.jeton).then(function (j) {
+      var rec = j.items && j.items[0];
+      if (!rec) { syncPousser(true); return; }
+      c.progId = rec.id; saveProfils();
+      if ((rec.savedAt || 0) > (mem.savedAt || 0) && rec.data && rec.data.v === 1) {
+        mem = normMem(rec.data); lsSet(memKey(), JSON.stringify(mem)); c.syncAt = Date.now(); saveProfils(); setTheme(); appliquerPrefs(); route();
+      } else if ((mem.savedAt || 0) > (rec.savedAt || 0)) syncPousser(true);
+      else { c.syncAt = Date.now(); saveProfils(); }
+      majSync();
+    }, function (e) { if (e.status === 401 || e.status === 403) rafraichirJeton(); });
+  }
+  function rafraichirJeton() {
+    if (!me || !me.compte || !me.compte.jeton) return;
+    api('POST', 'collections/users/auth-refresh', null, me.compte.jeton).then(function (j) { me.compte.jeton = j.token; syncEtat = ''; saveProfils(); syncPousser(true); },
+      function (e) { if (e.status === 401 || e.status === 403) { me.compte.jeton = ''; saveProfils(); syncEtat = 'reconnexion'; majSync(); } });
+  }
+  window.addEventListener('online', function () { syncPousser(true); majSync(); });
+
+  /* ------------------------------------------------------------------ options du profil (enregistrées avec la progression) */
+  function prefs() { mem.prefs = mem.prefs || {}; return mem.prefs; }
+  function appliquerPrefs() { if (!mem) return; var tx = (mem.prefs || {}).texte || 'normal'; document.documentElement.setAttribute('data-texte', tx); }
+
   /* ------------------------------------------------------------------ écran de connexion et d'inscription */
   var authBox = $('#auth');
   function lastTxt(pr) { return pr.last ? (pr.last === today() ? 'dernière séance aujourd’hui' : 'dernière séance le ' + fdate(pr.last).replace(/\.$/, '')) : 'jamais ouvert'; }
   function showAuth(mode, arg, msg) {
     document.body.classList.add('locked'); authBox.hidden = false;
     var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><b>Révision DEMS</b><span class="exam num">médecine nucléaire</span></div>';
-    mode = mode || (profils.list.length ? 'choose' : 'create');
+    mode = mode || (profils.list.length ? 'choose' : 'compte');
     if (mode === 'choose') {
       h += '<h1>Qui révise ?</h1><p class="lede">Chaque profil garde ses fiches apprises, ses QCM, son carnet d’erreurs et ses statistiques.</p><ul class="who">' +
         profils.list.slice().sort(function (a, b) { return (b.last || '') < (a.last || '') ? -1 : 1; }).map(function (pr) {
           return '<li><button data-id="' + pr.id + '"><span class="ini">' + esc(initials(pr.nom)) + '</span><span><b>' + esc(pr.nom) + '</b><small>' + lastTxt(pr) + '</small></span></button></li>';
-        }).join('') + '</ul><div class="row"><button class="btn" id="anew">Créer un profil</button><label class="btn" for="aimp">Importer un profil</label><input type="file" id="aimp" accept=".json,application/json" hidden></div>';
+        }).join('') + '</ul><div class="row"><button class="btn primary" id="acpt">Se connecter à un compte</button><button class="btn" id="anew">Profil sur cet appareil</button><label class="btn" for="aimp">Importer un profil</label><input type="file" id="aimp" accept=".json,application/json" hidden></div>';
+    } else if (mode === 'compte' || mode === 'inscription') {
+      var insc = mode === 'inscription', locaux = profils.list.filter(function (x) { return !x.compte; });
+      h += '<h1>' + (insc ? 'Créer un compte' : 'Connexion') + '</h1><p class="lede">' + (insc ? 'Un compte garde votre progression et vos options sur le serveur : vous la retrouvez sur tous vos appareils.' : 'Retrouvez votre progression et vos options sur tous vos appareils.') + '</p>' +
+        '<form id="aform" class="aform" autocomplete="on">' +
+        (insc ? '<label class="field"><b>Votre nom</b><input class="field-in" id="anom" maxlength="60" autocomplete="name" placeholder="Prénom et nom" required></label>' : '') +
+        '<label class="field"><b>Adresse électronique</b><input class="field-in" type="email" id="amail" autocomplete="username email" required></label>' +
+        '<label class="field"><b>Mot de passe</b><input class="field-in" type="password" id="apwd" autocomplete="' + (insc ? 'new-password' : 'current-password') + '" minlength="' + (insc ? 8 : 1) + '" required>' + (insc ? '<small class="muted">8 caractères au moins.</small>' : '') + '</label>' +
+        (insc ? '<label class="field"><b>Confirmez le mot de passe</b><input class="field-in" type="password" id="apwd2" autocomplete="new-password" required></label>' : '') +
+        (locaux.length ? '<label class="field"><b>Progression à rattacher au compte</b><select class="field-in" id="arat"><option value="">Aucune' + (insc ? ' (compte neuf)' : ' (garder celle du compte)') + '</option>' + locaux.map(function (x) { return '<option value="' + x.id + '">Profil « ' + esc(x.nom) + ' » de cet appareil</option>'; }).join('') + '</select></label>' : '') +
+        (insc ? '<p class="small muted">Données gardées : votre nom, votre adresse et votre progression, sur le serveur du site (en France), sans usage commercial ni publicité. Vous pouvez les exporter ou supprimer votre compte à tout moment (Réglages et sauvegarde).</p>' : '') +
+        '<div class="row"><button class="btn primary" type="submit">' + (insc ? 'Créer mon compte' : 'Se connecter') + '</button>' +
+        (insc ? '<button class="btn" type="button" id="acpt">J’ai déjà un compte</button>' : '<button class="btn" type="button" id="ains">Créer un compte</button>') + '</div>' +
+        '<div class="row"><button class="linkbtn" type="button" id="aloc">Utiliser sans compte, sur cet appareil seulement</button>' + (profils.list.length ? '<button class="linkbtn" type="button" id="aback">Retour aux profils</button>' : '') + '</div></form>';
     } else if (mode === 'login') {
       var pr = profById(arg);
       h += '<h1>Bonjour, ' + esc(pr.nom.split(/\s+/)[0]) + '</h1><p class="lede">' + esc(pr.nom) + ', ' + lastTxt(pr) + '.</p>' +
@@ -2155,6 +2309,8 @@
         '<label class="field"><b>Confirmez le mot de passe</b><input class="field-in" type="password" id="apwd2" autocomplete="new-password" required></label>' +
         (leg ? '<label class="field check"><input type="checkbox" id="aleg"' + (profils.list.length ? '' : ' checked') + '> Reprendre la progression déjà enregistrée sur cet appareil (' + leg.txt + ')</label>' : '') +
         '<div class="row"><button class="btn primary" type="submit">Créer mon profil</button>' + (profils.list.length ? '<button class="btn" type="button" id="aback">Retour</button>' : '<label class="btn" for="aimp">Importer un profil</label><input type="file" id="aimp" accept=".json,application/json" hidden>') + '</div></form>';
+    } else if (mode === 'forgot' && profById(arg) && profById(arg).compte) {
+      h += '<h1>Mot de passe oublié</h1><p class="lede">L’envoi de courriels n’est pas encore en place sur ce site : la réinitialisation se fait par l’administrateur. En attendant, sur cet appareil, votre progression reste accessible si vous retrouvez le mot de passe.</p><div class="row"><button class="btn" type="button" id="aback">Retour</button></div>';
     } else if (mode === 'forgot') {
       var pf = profById(arg);
       h += '<h1>Nouveau mot de passe</h1><p class="lede">Les profils sont rangés sur cet appareil, sans serveur : aucun courriel ne peut être envoyé. Pour choisir un nouveau mot de passe, tapez le nom du profil exactement comme il est écrit.</p>' +
@@ -2164,20 +2320,49 @@
       arg = pf.id;
     }
     h += '<p class="amsg" id="amsg" role="status">' + (msg ? esc(msg) : '') + '</p>';
-    h += '<p class="small muted anote">Les profils sont enregistrés dans ce navigateur, sur cet appareil. Pour continuer sur un autre appareil, utilisez « Transférer mon profil » dans Réglages et sauvegarde.</p></div>';
+    if (mode !== 'compte' && mode !== 'inscription') h += '<p class="small muted anote">Les profils sans compte sont enregistrés dans ce navigateur seulement. Avec un compte, la progression vous suit sur tous vos appareils.</p>';
+    h += '</div>';
     authBox.innerHTML = h;
     var am = $('#amsg'), say = function (t) { am.textContent = t; };
     $$('.who button', authBox).forEach(function (b) { b.addEventListener('click', function () { showAuth('login', b.dataset.id); }); });
     var bn = $('#anew'); if (bn) bn.addEventListener('click', function () { showAuth('create'); });
+    var bc = $('#acpt'); if (bc) bc.addEventListener('click', function () { showAuth('compte'); });
+    var bi = $('#ains'); if (bi) bi.addEventListener('click', function () { showAuth('inscription'); });
+    var bl = $('#aloc'); if (bl) bl.addEventListener('click', function () { showAuth('create'); });
     var bb = $('#aback'); if (bb) bb.addEventListener('click', function () { showAuth('choose'); });
     var bf = $('#aforgot'); if (bf) bf.addEventListener('click', function () { showAuth('forgot', arg); });
     var fi = $('#aimp'); if (fi) fi.addEventListener('change', function () { importProfil(this.files[0], function (t, id) { showAuth(id ? 'login' : profils.list.length ? 'choose' : 'create', id, t); }); });
     var fm = $('#aform');
     if (fm) fm.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (mode === 'login') {
-        var pr = profById(arg);
-        hashPwd(pr.salt, $('#apwd').value).then(function (hh) { if (hh !== pr.hash) { say('Mot de passe incorrect.'); $('#apwd').select(); return; } enter(pr); });
+      if (mode === 'compte' || mode === 'inscription') {
+        var insc2 = mode === 'inscription', mail = $('#amail').value.trim().toLowerCase(), m1 = $('#apwd').value, rat = $('#arat') ? $('#arat').value : '';
+        if (insc2) {
+          var nomc = $('#anom').value.trim().replace(/\s+/g, ' ');
+          if (nomc.length < 2) return say('Indiquez votre nom.');
+          if (m1.length < 8) return say('Le mot de passe doit faire 8 caractères au moins.');
+          if (m1 !== $('#apwd2').value) return say('Les deux mots de passe sont différents.');
+        }
+        var bsub = $('button[type=submit]', fm); bsub.disabled = true; say(insc2 ? 'Création du compte…' : 'Connexion…');
+        sonderComptes().then(function (ok) {
+          if (!ok) throw new Error('Le serveur des comptes est injoignable (pas d’internet, ou site ouvert hors de examen.nucleatlas.org).');
+          return insc2 ? compteCreer(nomc, mail, m1) : compteConnecter(mail, m1);
+        }).then(function (pr) {
+          var src = rat && profById(rat);
+          if (src) { var mm = lsGet(memKey(src.id)); if (mm) { var o = null; try { o = JSON.parse(mm); } catch (er) { o = null; } if (o) { o.savedAt = Date.now(); lsSet(memKey(pr.id), JSON.stringify(o)); } } }
+          enter(pr);
+          if (src) syncPousser(true);
+        }).catch(function (er) { bsub.disabled = false; say(er.message); });
+      } else if (mode === 'login') {
+        var pr = profById(arg), mdp = $('#apwd').value;
+        if (pr.compte && navigator.onLine !== false) {
+          sonderComptes().then(function (ok) {
+            if (!ok) return hashPwd(pr.salt, mdp).then(function (hh) { if (hh !== pr.hash) throw new Error('Mot de passe incorrect.'); return pr; });
+            return compteConnecter(pr.compte.email, mdp);
+          }).then(function (p2) { enter(p2); }, function (er) { say(er.message); $('#apwd').select(); });
+          return;
+        }
+        hashPwd(pr.salt, mdp).then(function (hh) { if (hh !== pr.hash) { say('Mot de passe incorrect.'); $('#apwd').select(); return; } enter(pr); });
       } else if (mode === 'create') {
         var nom = $('#anom').value.trim().replace(/\s+/g, ' '), p1 = $('#apwd').value, p2 = $('#apwd2').value;
         if (nom.length < 2) return say('Indiquez votre nom.');
@@ -2325,9 +2510,10 @@
   var booted = false;
   function boot() {
     bandeauDemenagement(); repriseAncienneAdresse();
-    load(); setTheme();
+    load(); setTheme(); appliquerPrefs();
     if (!booted) { booted = true; renderPomo(); renderInstall(); }
     route();
+    if (me && me.compte) syncTirer();
   }
   window.addEventListener('hashchange', function () { if (!locked()) route(); });
   document.addEventListener('click', function (e) {

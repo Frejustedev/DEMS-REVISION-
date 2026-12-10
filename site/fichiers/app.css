@@ -708,3 +708,9 @@ iframe.secpdf { width: 100%; height: 82vh; border: 1px solid var(--line, rgba(12
 .hero-date{display:block; max-width:640px}
 .hero-date .title{margin-top:0}
 .hero-date input[type=date]{font-size:1.05rem; padding:8px 10px}
+
+/* Options du profil */
+.opts{display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:4px 18px}
+.opts .field{margin:6px 0}
+:root[data-texte="grand"] article.fiche{font-size:1.14em}
+:root[data-texte="tresgrand"] article.fiche{font-size:1.28em}
