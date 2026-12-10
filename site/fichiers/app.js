@@ -392,6 +392,7 @@
     if ((OBYF[fid] || []).length) h += '<a class="btn" href="#/ouvertes?s=f:' + fid + '&n=tout&go=1">Ouvertes (' + OBYF[fid].length + ')</a>';
     (SBYF[fid] || []).slice(0, 1).forEach(function (sid) { h += '<a class="btn" href="#/sujet/' + sid + '">Sujet</a>'; });
     h += '</span><span class="tgroup"><details class="ecoute"><summary class="btn">Écouter</summary><div class="pop"><button data-m="all">Toute la fiche</button><button data-m="cle">« À retenir » seulement</button><button data-m="qr">Questions et réponses</button></div></details>';
+    h += '<button class="btn" id="bsignal" title="Sélectionnez d’abord le passage en cause, si vous le pouvez">Signaler une erreur</button>';
     h += '</span>';
     var rr = rereadsDue().filter(function (r) { return r.f === fid; })[0];
     if (rr) h += '<button class="btn" id="breread">Relecture J+' + rr.step + ' faite</button>';
@@ -424,6 +425,7 @@
       $$('table:not(.qr) td', art).forEach(function (td) { var first = !td.previousElementSibling; if (on && !first) td.classList.add('cellhide'); else td.classList.remove('cellhide'); });
     });
     art.addEventListener('click', function (e) { var td = e.target.closest('td.cellhide'); if (td) td.classList.remove('cellhide'); });
+    var bsg = $('#bsignal'); if (bsg) bsg.addEventListener('click', function () { signalerErreur('fiche ' + fid + ' : ' + F[fid].title, location.href); });
     $$('.ecoute .pop button').forEach(function (b) { b.addEventListener('click', function () { b.closest('details').open = false; ficheAudio(fid, b.dataset.m, art); }); });
     art.addEventListener('click', function (e) { if (!tts) return; var el = e.target.closest('h2, h3, h4, p, li, tr'); if (!el) return; for (var i = 0; i < tts.blocks.length; i++) if (tts.blocks[i].el === el) { ttsJump(i); return; } });
     var bl = $('#blearn'); if (bl) bl.addEventListener('click', function () { learnFiche(fid); route(); });
@@ -573,6 +575,15 @@
       h += '<div class="it"><span class="dot" style="' + (dotColor(r.f) ? 'background:' + dotColor(r.f) : '') + '"></span><div><a class="ttl" href="' + link(r.f) + '">' + F[r.f].th + '</a><div class="ctx">' + snip + '</div></div></div>';
     });
     main.innerHTML = h + '</div></div>';
+  }
+
+  /* ------------------------------------------------------------------ signaler une erreur */
+  var DEPOT = 'https://github.com/Frejustedev/DEMS-REVISION-';
+  function signalerErreur(quoi, adresse) { // ouvre une demande (« issue ») préremplie sur le dépôt public
+    var sel = ''; try { sel = String(window.getSelection() || '').trim().slice(0, 600); } catch (e) { /* rien */ }
+    var corps = 'Où : ' + quoi + '\nAdresse : ' + adresse + '\n\nPassage en cause :\n' + (sel ? '> ' + sel.replace(/\n+/g, '\n> ') : '(recopiez le passage)') +
+      '\n\nCe qui est faux et ce qui est juste :\n\n\nSource (recommandation, société savante, année, ou traité) :\n';
+    window.open(DEPOT + '/issues/new?title=' + encodeURIComponent('Erreur : ' + quoi) + '&body=' + encodeURIComponent(corps), '_blank', 'noopener');
   }
 
   /* ------------------------------------------------------------------ page : à vérifier */

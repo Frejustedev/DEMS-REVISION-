@@ -7,7 +7,7 @@ Plateforme gratuite de révision du DEMS de médecine nucléaire : fiches de cou
 Créée par le Dr Fréjuste Agboton pour sa propre préparation, puis laissée aux promotions suivantes.
 
 ## Contribuer
-- Une erreur ? Ouvrez une « issue » sur ce dépôt, en citant la source (recommandation, société savante, année).
+- Une erreur ? Bouton « Signaler une erreur » d'une fiche (il prépare une « issue » sur ce dépôt), en citant la source (recommandation, société savante, année).
 - Pour modifier le site : lire `CLAUDE.md` (structure, règles, procédure de version).
 
 ## Licences
