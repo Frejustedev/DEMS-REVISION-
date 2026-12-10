@@ -42,7 +42,7 @@
 <table class="compact">
 <thead><tr><th>Contrôle</th><th>Contenu (notes)</th><th>Critère</th></tr></thead>
 <tbody>
-<tr><td><b>1. Physique</b></td><td>(a) Identification du radionucléide ; (b) mesure de la radioactivité (<b>activimètre</b>) ; (c) <b>PRN</b> = A(<sup>99m</sup>Tc) / [A(Tc) + A(Mo)] — but : éliminer une source d'irradiation non désirée et ↑ le rapport signal/bruit de fond ; noté « Gam Pb » = <span class="dev" id="communs-06-dev1" title="Lecture déduite du contexte (écriture peu lisible)">mesure γ derrière un écran de plomb</span></td><td><sup>99</sup>Mo &lt; <span class="v">0,1 %</span> (soit <span class="v">99,9 %</span> de <sup>99m</sup>Tc)</td></tr>
+<tr><td><b>1. Physique</b></td><td>(a) Identification du radionucléide ; (b) mesure de la radioactivité (<b>activimètre</b>) ; (c) <b>PRN</b> = A(<sup>99m</sup>Tc) / [A(Tc) + A(Mo)] — but : éliminer une source d'irradiation non désirée et ↑ le rapport signal/bruit de fond ; noté « Gam Pb » = mesure γ derrière un écran de plomb</td><td><sup>99</sup>Mo &lt; <span class="v">0,1 %</span> (soit <span class="v">99,9 %</span> de <sup>99m</sup>Tc)</td></tr>
 <tr><td><b>2. Chimique</b></td><td>(a) pH ; (b) pureté chimique : <b>Al<sup>3+</sup></b> <span class="ref">(aluminium issu de la colonne d'alumine)</span> ; (c) <b>PRC</b> par chromatographie sur couche mince : A(TcO<sub>4</sub><sup>−</sup>) / [A(TcO<sub>4</sub><sup>−</sup>) + A(autres formes de <sup>99m</sup>Tc)]</td><td>pH <span class="v">4–8</span> ; &gt; <span class="v">95 %</span> sous forme <sup>99m</sup>TcO<sub>4</sub><sup>−</sup></td></tr>
 <tr><td><b>3. Galénique</b></td><td>Caractères organoleptiques : aspect, couleur</td><td>—</td></tr>
 <tr><td><b>4. Biologique</b></td><td>Test de remplissage aseptique (stérilité ; endotoxines pour les kits)</td><td>—</td></tr>
@@ -96,7 +96,7 @@
 <p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-01">Gamma caméra</a>, <a class="srcf" href="#/fiche/mn-01">La médecine nucléaire : introduction et notions de base</a></p>
 <h2>V. Gamma caméra</h2>
 <ul>
-<li>Tête de détection : collimateur, cristal scintillateur <b>NaI(Tl)</b>, guide optique, photomultiplicateurs, électronique ; principe d'« Auger » <span class="chk" id="communs-06-chk2">à vérifier : principe d'Anger</span>.</li>
+<li>Tête de détection : collimateur, cristal scintillateur <b>NaI(Tl)</b>, guide optique, photomultiplicateurs, électronique ; principe d'Anger (« Auger » dans les notes).</li>
 <li>Tests retenus par la majorité des services = ceux de la <b>NEMA</b> : résolution spatiale, résolution en énergie, linéarité spatiale, uniformité, index de sensibilité, centre de rotation (si SPECT).</li>
 </ul>
 <h3>1. Paramètres contrôlés</h3>
@@ -104,13 +104,13 @@
 <thead><tr><th>Paramètre</th><th>Définition</th><th>Mesure / formule</th><th>Valeurs, remarques</th></tr></thead>
 <tbody>
 <tr><td><b>Résolution spatiale</b></td><td>Distance minimale séparant 2 sources ponctuelles donnant 2 images distinctes</td><td>Largeur à mi-hauteur de la fonction de dispersion ponctuelle ; <span class="v">R<sub>t</sub> = √(R<sub>c</sub>² + R<sub>i</sub>²)</span></td><td>R<sub>i</sub> (intrinsèque) fixe : <span class="v">3–4 mm</span> ; R<sub>c</sub> (collimateur) dépend de la distance source–collimateur</td></tr>
-<tr><td><b>Résolution en énergie</b></td><td>Précision de la détermination de l'énergie d'un photon détecté</td><td><span class="v">RE = ΔE / E × 100</span> (ΔE = largeur à mi-hauteur du pic photoélectrique)</td><td><span class="ref">≈ 9–10 % à 140 keV pour le NaI(Tl)</span> ; CZT : « &lt; 0,5 % théorique » <span class="chk" id="communs-06-chk3">à vérifier : résolution mesurée des caméras CZT ≈ 5–6 % à 140 keV (vs ≈ 10 % pour NaI)</span></td></tr>
+<tr><td><b>Résolution en énergie</b></td><td>Précision de la détermination de l'énergie d'un photon détecté</td><td><span class="v">RE = ΔE / E × 100</span> (ΔE = largeur à mi-hauteur du pic photoélectrique)</td><td><span class="ref">≈ 9–10 % à 140 keV pour le NaI(Tl)</span> ; CZT : « &lt; 0,5 % théorique »</td></tr>
 <tr><td><b>Linéarité spatiale</b></td><td>Reproduire une image conforme à l'objet, sans distorsion géométrique</td><td><span class="ref">Fantôme à barres (4 quadrants), contrôlé avec la résolution</span></td><td>—</td></tr>
 <tr><td><b>Uniformité</b> (homogénéité)</td><td>Images uniformes à partir d'une source radioactive uniforme</td><td>Uniformité intégrale : <span class="v">UI (%) = (Max − Min) / (Max + Min) × 100</span> (coups max et min par pixel)</td><td><span class="ref">Intrinsèque (sans collimateur, source ponctuelle éloignée) ou extrinsèque (avec collimateur, source plane de <sup>57</sup>Co) ; uniformité différentielle calculée sur 5 pixels contigus ; CFOV = 75 % central de l'UFOV</span></td></tr>
 <tr><td><b>Sensibilité</b></td><td>Proportion de photons γ incidents détectés ; dépend du collimateur</td><td><span class="v">Se = (C<sub>ROI</sub> − C<sub>BDF</sub>) / A<sub>0</sub></span></td><td>Collimateur à nombreux trous de grand diamètre : Se ↑ au détriment de la résolution</td></tr>
 <tr><td><b>Centre de rotation</b> (SPECT)</td><td>Position de l'axe de rotation constante pendant la tomographie ; doit coïncider avec le centre des matrices reconstruites</td><td>Décalage axe mécanique / axe théorique → dégradation de l'image</td><td>TSM : image de <b>cisaillement de l'apex</b></td></tr>
 <tr><td><b>Spectrométrie</b></td><td>Réglage du pic photoélectrique et de la fenêtre</td><td>EPE : le photon cède toute son énergie → identification du MRP ; pic d'échappement = X de réarrangement</td><td><sup>99m</sup>Tc : <span class="v">140 keV ± 10 %</span></td></tr>
-<tr><td><b>Temps mort</b></td><td>Saturation de l'électronique : le comptage passe d'un maximum à un minimum</td><td>« 1 ms à 10<sup>−9</sup> s » (fiche CQ) ; τ = 10<sup>−5</sup> s → <span class="dev" id="communs-06-dev3" title="Lecture déduite du contexte (écriture peu lisible)">1 µs</span> (fiche bases) <span class="chk" id="communs-06-chk4">à vérifier : 10<sup>−5</sup> s = 10 µs</span></td><td>CZT : collecte par jonction → ↓ temps mort, pas de saturation, réponse linéaire</td></tr>
+<tr><td><b>Temps mort</b></td><td>Saturation de l'électronique : le comptage passe d'un maximum à un minimum</td><td>« 1 ms à 10<sup>−9</sup> s » (fiche CQ) ; τ = 10<sup>−5</sup> s → 10 µs (fiche bases)</td><td>CZT : collecte par jonction → ↓ temps mort, pas de saturation, réponse linéaire</td></tr>
 <tr><td><b>Calibrage</b></td><td>De l'énergie et de l'uniformité ; centre de rotation</td><td>—</td><td>—</td></tr>
 </tbody>
 </table>
