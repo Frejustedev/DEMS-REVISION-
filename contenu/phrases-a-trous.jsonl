@@ -10549,11 +10549,11 @@
 {"id":"add-02-z10549","f":"add-02","b":"Atténuation du rayonnement de","v":"511 keV","a":"par des pièces métalliques et durcissement du faisceau X de la TDM en TEP/TDM.","h":"4.8. Artefacts et sources d'erreurs"}
 {"id":"add-03-z10550","f":"add-03","b":"Caractérisation du nodule :","v":"80 %","a":"des nodules avides sont des cancers.","h":""}
 {"id":"add-03-z10551","f":"add-03","b":"","v":"80 %","a":"des nodules avides sont des cancers.","h":"1. Caractérisation du nodule"}
-{"id":"add-04-z10552","f":"add-04","b":"Incidence ↑ ;","v":"50 %","a":"de métastases hépatiques au diagnostic (selon les notes ; voir « à vérifier » ci-dessous).","h":""}
+{"id":"add-04-z10552","f":"add-04","b":"Incidence ↑ ; métastases hépatiques synchrones (au diagnostic) chez ≈","v":"15 %","a":"des patients dans un registre de population (14,5 %), ≈ 30 % au total à 5 ans (« 50 % au diagnostic » dans les notes).","h":""}
 {"id":"add-04-z10553","f":"add-04","b":"Incidentalome colique :","v":"2/3","a":"des lésions sont cancéreuses ou précancéreuses ; c'est la fixation focale qui compte, le SUVmax n'a pas d'intérêt…","h":""}
 {"id":"add-04-z10554","f":"add-04","b":"Bilan d'extension : ganglions → Se et Sp faibles ; métastases hépatiques et à distance → Se et Sp élevées ; changement de PEC ≈","v":"11 %","a":".","h":""}
 {"id":"add-04-z10555","f":"add-04","b":"Insuline : attendre","v":"4–6 h","a":"avant le FDG (translocation des GLUT4).","h":""}
-{"id":"add-04-z10556","f":"add-04","b":"","v":"50 %","a":"de métastases hépatiques au diagnostic à vérifier : ≈ 20–25 % de métastases hépatiques synchrones ; ≈ 50 % au cours de…","h":"I. Introduction"}
+{"id":"add-04-z10556","f":"add-04","b":"","v":"15 %","a":"de métastases hépatiques synchrones (au diagnostic) dans un registre de population (14,5 %), ≈ 30 % au total à 5 ans (« 50 % au diagnostic » dans les notes)…","h":"I. Introduction"}
 {"id":"add-04-z10557","f":"add-04","b":"Découverte fortuite :","v":"2/3","a":"des lésions sont cancéreuses ou précancéreuses .","h":"1. Incidentalome"}
 {"id":"add-04-z10558","f":"add-04","b":"Changement de la PEC :","v":"11 %","a":".","h":"2. Bilan d'extension"}
 {"id":"add-04-z10559","f":"add-04","b":"L' insuline a un impact sur les GLUT → délai de","v":"4–6 h","a":"avant le FDG.","h":"6. Surveillance = suivi post-thérapeutique"}
@@ -10607,21 +10607,21 @@
 {"id":"add-06-z10607","f":"add-06","b":"Parcours ( 0,6 mm ) pendant lequel le positon perd son énergie cinétique (EC) ⇒ au repos : annihilation avec un e⁻ → 2 γ de","v":"511 keV","a":"émis en sens opposés.","h":"II. MRP : émission β⁺"}
 {"id":"add-06-z10608","f":"add-06","b":"Si le e⁺ ne perd pas toute son énergie cinétique → les 2 γ ne sont pas exactement à","v":"180°","a":"mais à ± 0,5° (non-colinéarité).","h":"II. MRP : émission β⁺"}
 {"id":"add-06-z10609","f":"add-06","b":"Si le e⁺ ne perd pas toute son énergie cinétique → les 2 γ ne sont pas exactement à 180° mais à ±","v":"0,5°","a":"(non-colinéarité).","h":"II. MRP : émission β⁺"}
-{"id":"add-06-z10610","f":"add-06","b":"Fenêtre =","v":"5 à 15 ns","a":"à vérifier : ces quelques ns correspondent à la fenêtre de coïncidence ; la résolution temporelle TOF est de l'ordre de…","h":"2. Temps de vol (TOF)"}
+{"id":"add-06-z10610","f":"add-06","b":"Fenêtre de coïncidence =","v":"5 à 15 ns","a":"; la résolution temporelle TOF, elle, est de quelques centaines de ps (≈ 200 à 600 ps).","h":"2. Temps de vol (TOF)"}
 {"id":"add-06-z10611","f":"add-06","b":"Étalonnage sur fantôme cylindrique : coups/pixel →","v":"Bq/mL","a":".","h":"VI. Quantification"}
 {"id":"add-06-z10612","f":"add-06","b":"Normalisée au poids et à l' activité injectée : SUVmax = activité (Bq/mL) / [activité injectée (Bq) / poids (g)] → en","v":"g/mL","a":".","h":"VI. Quantification"}
 {"id":"add-08-z10613","f":"add-08","b":"Scintigraphie osseuse :","v":"8 à 10 MBq/kg","a":"→ 3 à 5 mSv (+ 1,5 à 2 mSv par champ de TEMP/TDM low dose).","h":""}
 {"id":"add-08-z10614","f":"add-08","b":"Scintigraphie osseuse : 8 à 10 MBq/kg →","v":"3 à 5 mSv","a":"(+ 1,5 à 2 mSv par champ de TEMP/TDM low dose).","h":""}
 {"id":"add-08-z10615","f":"add-08","b":"Scintigraphie osseuse : 8 à 10 MBq/kg → 3 à 5 mSv (+","v":"1,5 à 2 mSv","a":"par champ de TEMP/TDM low dose).","h":""}
-{"id":"add-08-z10616","f":"add-08","b":"MAG3 : E","v":"1,85 MBq/kg","a":"(min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74…","h":""}
-{"id":"add-08-z10617","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min","v":"15 MBq","a":"), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74 MBq/kg → 1…","h":""}
-{"id":"add-08-z10618","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad","v":"200 MBq","a":"(transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74 MBq/kg → 1 mSv .","h":""}
-{"id":"add-08-z10619","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) →","v":"1,4 mSv","a":"; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74 MBq/kg → 1 mSv .","h":""}
-{"id":"add-08-z10620","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E","v":"4 MBq/kg","a":"(min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74 MBq/kg → 1 mSv .","h":""}
-{"id":"add-08-z10621","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min","v":"20 MBq","a":"), Ad 300 MBq ; DMSA : E 0,74 MBq/kg → 1 mSv .","h":""}
-{"id":"add-08-z10622","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad","v":"300 MBq","a":"; DMSA : E 0,74 MBq/kg → 1 mSv .","h":""}
-{"id":"add-08-z10623","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E","v":"0,74 MBq/kg","a":"→ 1 mSv .","h":""}
-{"id":"add-08-z10624","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 0,74 MBq/kg →","v":"1 mSv","a":".","h":""}
+{"id":"add-08-z10616","f":"add-08","b":"MAG3 : E","v":"1,85 MBq/kg","a":"(min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85…","h":""}
+{"id":"add-08-z10617","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min","v":"15 MBq","a":"), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85 MBq/kg → 1…","h":""}
+{"id":"add-08-z10618","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad","v":"200 MBq","a":"(transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85 MBq/kg → 1 mSv .","h":""}
+{"id":"add-08-z10619","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) →","v":"1,4 mSv","a":"; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85 MBq/kg → 1 mSv .","h":""}
+{"id":"add-08-z10620","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E","v":"4 MBq/kg","a":"(min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85 MBq/kg → 1 mSv .","h":""}
+{"id":"add-08-z10621","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min","v":"20 MBq","a":"), Ad 300 MBq ; DMSA : E 1,85 MBq/kg → 1 mSv .","h":""}
+{"id":"add-08-z10622","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad","v":"300 MBq","a":"; DMSA : E 1,85 MBq/kg → 1 mSv .","h":""}
+{"id":"add-08-z10623","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E","v":"1,85 MBq/kg","a":"(min 18,5 MBq) → 1 mSv .","h":""}
+{"id":"add-08-z10624","f":"add-08","b":"MAG3 : E 1,85 MBq/kg (min 15 MBq ), Ad 200 MBq (transplantation × 3) → 1,4 mSv ; DTPA : E 4 MBq/kg (min 20 MBq ), Ad 300 MBq ; DMSA : E 1,85 MBq/kg →","v":"1 mSv","a":".","h":""}
 {"id":"add-08-z10625","f":"add-08","b":"MIBG : 123 I","v":"4 MBq/kg","a":"( 13 µSv/MBq ) ; 131 I 0,8 MBq/kg ( 145 µSv/MBq ).","h":""}
 {"id":"add-08-z10626","f":"add-08","b":"MIBG : 123 I 4 MBq/kg (","v":"13 µSv/MBq","a":") ; 131 I 0,8 MBq/kg ( 145 µSv/MBq ).","h":""}
 {"id":"add-08-z10627","f":"add-08","b":"MIBG : 123 I 4 MBq/kg ( 13 µSv/MBq ) ; 131 I","v":"0,8 MBq/kg","a":"( 145 µSv/MBq ).","h":""}
@@ -10660,7 +10660,7 @@
 {"id":"add-08-z10660","f":"add-08","b":"DTPA : E 4 MBq/kg (min = 20 MBq ) ; Ad","v":"300 MBq","a":"","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10661","f":"add-08","b":"DE =","v":"2,5 mSv","a":"(20 MBq = 0,28 mSv )","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10662","f":"add-08","b":"DE = 2,5 mSv (20 MBq =","v":"0,28 mSv","a":")","h":"I. Scintigraphies osseuse et néphro-urologiques"}
-{"id":"add-08-z10663","f":"add-08","b":"DMSA : E","v":"0,74 MBq/kg","a":"; Ad : [non précisé]","h":"I. Scintigraphies osseuse et néphro-urologiques"}
+{"id":"add-08-z10663","f":"add-08","b":"DMSA : E","v":"1,85 MBq/kg","a":"(50 µCi/kg), minimum 18,5 MBq, maximum 100 MBq (« 0,74 MBq/kg » dans les notes : trop faible) ; Ad : [non précisé]","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10664","f":"add-08","b":"DE =","v":"1 mSv","a":"( 0,4 mSv )","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10665","f":"add-08","b":"DE = 1 mSv (","v":"0,4 mSv","a":")","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10666","f":"add-08","b":"99m TcO 4 ⁻, colloïde- 99m Tc ou DTPA ;","v":"20 à 40 MBq","a":"dans 500 cc de SSI ou (âge + 1) × 30","h":"I. Scintigraphies osseuse et néphro-urologiques"}
@@ -10670,7 +10670,7 @@
 {"id":"add-08-z10670","f":"add-08","b":"51 Cr-EDTA ( 320 keV , T½ 28 j ) :","v":"3,7 MBq","a":"","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10671","f":"add-08","b":"99m Tc-DTPA :","v":"37 MBq","a":"","h":"I. Scintigraphies osseuse et néphro-urologiques"}
 {"id":"add-08-z10672","f":"add-08","b":"DIPO (détection isotopique peropératoire) : 125 I =","v":"7,4 MBq","a":"","h":"II. Imagerie neuro-endocrine"}
-{"id":"add-08-z10673","f":"add-08","b":"","v":"100 µSv/MBq","a":"à vérifier : valeur usuelle ≈ 25 µSv/MBq (0,025 mSv/MBq)","h":"II. Imagerie neuro-endocrine"}
+{"id":"add-08-z10673","f":"add-08","b":"","v":"25 µSv/MBq","a":"(18F-DOPA, adulte : 0,025 mSv/MBq ; « 100 µSv/MBq » dans les notes)","h":"II. Imagerie neuro-endocrine"}
 {"id":"add-08-z10674","f":"add-08","b":"Générateur 68 Ge/ 68 Ga ;","v":"2 à 4 MBq/kg","a":"; acquisition précoce → quelques minutes ; acquisition tardive → 1 h","h":"III. Imagerie prostatique"}
 {"id":"add-08-z10675","f":"add-08","b":"Générateur 68 Ge/ 68 Ga ; 2 à 4 MBq/kg ; acquisition précoce → quelques minutes ; acquisition tardive →","v":"1 h","a":"","h":"III. Imagerie prostatique"}
 {"id":"add-08-z10676","f":"add-08","b":"Substrat de la choline kinase ;","v":"2 à 4 MBq/kg","a":", à jeun → ↓ fixation colique et hépatique ; furosémide","h":"III. Imagerie prostatique"}
@@ -10686,7 +10686,7 @@
 {"id":"add-08-z10686","f":"add-08","b":"18 F-FDG (T½","v":"110 min","a":")","h":"2. Scintigraphie des parathyroïdes (HPT)"}
 {"id":"add-08-z10687","f":"add-08","b":"81m Kr (T½","v":"13 s","a":", 190 keV )","h":"V. Scintigraphie pulmonaire"}
 {"id":"add-08-z10688","f":"add-08","b":"81m Kr (T½ 13 s ,","v":"190 keV","a":")","h":"V. Scintigraphie pulmonaire"}
-{"id":"add-08-z10689","f":"add-08","b":"MAA- 99m Tc — Pulmocis : particules de","v":"100–150 µm","a":"à vérifier : taille usuelle des MAA 10–100 µm (aucune particule > 150 µm)","h":"V. Scintigraphie pulmonaire"}
+{"id":"add-08-z10689","f":"add-08","b":"MAA- 99m Tc — Pulmocis : particules de","v":"10–100 µm","a":", aucune > 150 µm (« 100–150 µm » dans les notes : vraisemblablement les bornes de contrôle)","h":"V. Scintigraphie pulmonaire"}
 {"id":"add-08-z10690","f":"add-08","b":"MAA- 99m Tc — Lyo-MAA : particules de","v":"10–100 µm","a":"","h":"V. Scintigraphie pulmonaire"}
 {"id":"add-08-z10691","f":"add-08","b":"Q seule =","v":"1 mSv","a":"pour 3 mCi .","h":"Dosimétrie"}
 {"id":"add-08-z10692","f":"add-08","b":"Q seule = 1 mSv pour","v":"3 mCi","a":".","h":"Dosimétrie"}
@@ -10709,19 +10709,19 @@
 {"id":"add-09-z10709","f":"add-09","b":"Traceur : 99m Tc-nanocolloïdes,","v":"1 mCi (37 MBq)","a":", injection dans le 1 er espace interdigital , bilatérale.","h":""}
 {"id":"add-09-z10710","f":"add-09","b":"Acquisition : balayage corps entier antérieur + postérieur à","v":"30 min","a":"et 2 h post-injection.","h":""}
 {"id":"add-09-z10711","f":"add-09","b":"Acquisition : balayage corps entier antérieur + postérieur à 30 min et","v":"2 h","a":"post-injection.","h":""}
-{"id":"add-09-z10712","f":"add-09","b":"Injection de","v":"01 mCi","a":"de nanocolloïdes marqués au 99m Tc dans le 1 er espace interdigital des deux mains à vérifier : pour les membres…","h":"II. Protocole"}
+{"id":"add-09-z10712","f":"add-09","b":"Injection de","v":"01 mCi","a":"de nanocolloïdes marqués au 99m Tc dans le 1 er espace interdigital des deux pieds (« des deux mains » dans le compte rendu type : erreur de copie).","h":"II. Protocole"}
 {"id":"add-09-z10713","f":"add-09","b":"Balayage corps entier (face antérieure et postérieure) à","v":"30 min","a":"et 2 h post-injection.","h":"II. Protocole"}
 {"id":"add-09-z10714","f":"add-09","b":"Balayage corps entier (face antérieure et postérieure) à 30 min et","v":"2 h","a":"post-injection.","h":"II. Protocole"}
 {"id":"add-10-z10715","f":"add-10","b":"Sensibilité de la TEP-FDG selon la Tg :","v":"10–100 ng → 60 %","a":", > 100 ng → 100 % .","h":""}
 {"id":"add-10-z10716","f":"add-10","b":"Sensibilité de la TEP-FDG selon la Tg : 10–100 ng → 60 % ,","v":"> 100 ng → 100 %","a":".","h":""}
 {"id":"add-10-z10717","f":"add-10","b":"Stimulation par la TSH : modifie la PEC dans","v":"6 %","a":"des cas.","h":""}
 {"id":"add-10-z10718","f":"add-10","b":"Indications : réfractaire, M1, incidentalome (","v":"30 %","a":"), bilan initial d'une forme agressive, localement avancé, Tg ↑ / AcTg ↑ avec balayage négatif (« CB »).","h":""}
-{"id":"add-10-z10719","f":"add-10","b":"Récidive selon la réponse : RC","v":"< 5 %","a":", RI 15 % , RIB 15 % , RIM 20 % ; mortalité < 1 % sauf RIM 11 % .","h":""}
-{"id":"add-10-z10720","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI","v":"15 %","a":", RIB 15 % , RIM 20 % ; mortalité < 1 % sauf RIM 11 % .","h":""}
-{"id":"add-10-z10721","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB","v":"15 %","a":", RIM 20 % ; mortalité < 1 % sauf RIM 11 % .","h":""}
-{"id":"add-10-z10722","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 15 % , RIM","v":"20 %","a":"; mortalité < 1 % sauf RIM 11 % .","h":""}
-{"id":"add-10-z10723","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 15 % , RIM 20 % ; mortalité","v":"< 1 %","a":"sauf RIM 11 % .","h":""}
-{"id":"add-10-z10724","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 15 % , RIM 20 % ; mortalité < 1 % sauf RIM","v":"11 %","a":".","h":""}
+{"id":"add-10-z10719","f":"add-10","b":"Récidive selon la réponse : RC","v":"< 5 %","a":", RI 15 % , RIB 20 % (maladie structurelle) , RIM 50–85 % de maladie persistante ; mortalité < 1 % sauf RIM (jusqu'à 11 % si métastases locorégionales, 50 % si à distance) .","h":""}
+{"id":"add-10-z10720","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI","v":"15 %","a":", RIB 20 % (maladie structurelle) , RIM 50–85 % de maladie persistante ; mortalité < 1 % sauf RIM (jusqu'à 11 % si métastases locorégionales, 50 % si à distance) .","h":""}
+{"id":"add-10-z10721","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB","v":"20 %","a":"(maladie structurelle) , RIM 50–85 % de maladie persistante ; mortalité < 1 % sauf RIM (jusqu'à 11 % si métastases locorégionales, 50 % si à distance) .","h":""}
+{"id":"add-10-z10722","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 20 % (maladie structurelle) , RIM","v":"50–85 %","a":"de maladie persistante ; mortalité < 1 % sauf RIM (jusqu'à 11 % si métastases locorégionales, 50 % si à distance) .","h":""}
+{"id":"add-10-z10723","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 20 % (maladie structurelle) , RIM 50–85 % de maladie persistante ; mortalité","v":"< 1 %","a":"sauf RIM (jusqu'à 11 % si métastases locorégionales, 50 % si à distance) .","h":""}
+{"id":"add-10-z10724","f":"add-10","b":"Récidive selon la réponse : RC < 5 % , RI 15 % , RIB 20 % (maladie structurelle) , RIM 50–85 % de maladie persistante ; mortalité < 1 % sauf RIM : jusqu'à","v":"11 %","a":"si métastases locorégionales (50 % si à distance).","h":""}
 {"id":"add-10-z10725","f":"add-10","b":"Enfant : nodule thyroïdien malin dans","v":"22–26 %","a":"(vs 5 % chez l'adulte), 50 % N+, 25 % M1, mais mortalité 2 % .","h":""}
 {"id":"add-10-z10726","f":"add-10","b":"Enfant : nodule thyroïdien malin dans 22–26 % (vs","v":"5 %","a":"chez l'adulte), 50 % N+, 25 % M1, mais mortalité 2 % .","h":""}
 {"id":"add-10-z10727","f":"add-10","b":"Enfant : nodule thyroïdien malin dans 22–26 % (vs 5 % chez l'adulte),","v":"50 %","a":"N+, 25 % M1, mais mortalité 2 % .","h":""}
@@ -10734,9 +10734,9 @@
 {"id":"add-10-z10734","f":"add-10","b":"Tg post-opératoire avant IRA : < 2 après TT,","v":"≤ 5","a":"après lobo-isthmectomie ; au-delà ⇒ chirurgie + 131 I.","h":""}
 {"id":"add-10-z10735","f":"add-10","b":"TSH = stimulation (modifie la PEC dans","v":"6 %","a":"des cas) ; en dehors de l'IRA, pas de place pour la défreination sauf M1.","h":"II. Facteurs de positivité de la TEP-FDG"}
 {"id":"add-10-z10736","f":"add-10","b":"Incidentalome thyroïdien (","v":"30 %","a":").","h":"III. Indications"}
-{"id":"add-10-z10737","f":"add-10","b":"Risque de récidive ATA (encadré) :","v":"5 %","a":"– 15–20 % – > 20 % (faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
-{"id":"add-10-z10738","f":"add-10","b":"Risque de récidive ATA (encadré) : 5 % –","v":"15–20 %","a":"– > 20 % (faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
-{"id":"add-10-z10739","f":"add-10","b":"Risque de récidive ATA (encadré) : 5 % – 15–20 % –","v":"> 20 %","a":"(faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
+{"id":"add-10-z10737","f":"add-10","b":"Risque de récidive ATA (encadré) :","v":"< 5 %","a":"– 5–20 % – > 20 % (faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
+{"id":"add-10-z10738","f":"add-10","b":"Risque de récidive ATA (encadré) : < 5 % –","v":"5–20 %","a":"– > 20 % (faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
+{"id":"add-10-z10739","f":"add-10","b":"Risque de récidive ATA (encadré) : < 5 % – 5–20 % –","v":"> 20 %","a":"(faible – intermédiaire – haut risque).","h":"IV. Pronostic selon la réponse au traitement"}
 {"id":"add-10-z10740","f":"add-10","b":"Rémission :","v":"60 %","a":"si métastases locorégionales et 40 % si M1.","h":"IV. Pronostic selon la réponse au traitement"}
 {"id":"add-10-z10741","f":"add-10","b":"Rémission : 60 % si métastases locorégionales et","v":"40 %","a":"si M1.","h":"IV. Pronostic selon la réponse au traitement"}
 {"id":"add-10-z10742","f":"add-10","b":"M1 dans","v":"10 %","a":"des cas, répartis 1/3 – 1/3 – 1/3 ; 50 % synchrones.","h":"IV. Pronostic selon la réponse au traitement"}

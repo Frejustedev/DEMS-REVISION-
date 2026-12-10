@@ -1366,7 +1366,7 @@
 {"id":"add-03-q4","f":"add-03","q":"Intérêt de la TEP dans le staging N ?","a":"Facteur pronostique +++ avec une excellente valeur prédictive négative."}
 {"id":"add-03-q5","f":"add-03","q":"Quels critères pour l'évaluation thérapeutique ?","a":"PERCIST."}
 {"id":"add-03-q6","f":"add-03","q":"Que recommande l'ESMO pour le bilan d'extension ?","a":"TEP/TDM (de préférence avec TDM injectée), qui remplace le scanner."}
-{"id":"add-04-q1","f":"add-04","q":"Proportion de métastases hépatiques au diagnostic du cancer colorectal ?","a":"50 % selon les notes (à vérifier : ≈ 20–25 % synchrones, ≈ 50 % au cours de l'évolution)."}
+{"id":"add-04-q1","f":"add-04","q":"Proportion de métastases hépatiques au diagnostic du cancer colorectal ?","a":"≈ 15 % de métastases hépatiques synchrones dans un registre de population (14,5 %), ≈ 30 % au total à 5 ans (« 50 % » dans les notes)."}
 {"id":"add-04-q2","f":"add-04","q":"Signification d'un incidentalome colique focal ?","a":"2/3 des lésions sont cancéreuses ou précancéreuses ; le SUVmax n'a pas de valeur pronostique."}
 {"id":"add-04-q3","f":"add-04","q":"Effet de la metformine sur la TEP-FDG ?","a":"Fixation colique diffuse."}
 {"id":"add-04-q4","f":"add-04","q":"Performance de la TEP pour les ganglions vs les métastases à distance ?","a":"Ganglions : Se et Sp faibles ; métastases hépatiques et à distance : Se et Sp élevées."}
@@ -1410,7 +1410,7 @@
 {"id":"add-10-q1","f":"add-10","q":"Qu'est-ce que le phénomène de flip-flop ?","a":"Relation en miroir : ↓ NIS (perte de captation de l'iode) et ↑ GLUT (fixation du FDG) avec la dédifférenciation."}
 {"id":"add-10-q2","f":"add-10","q":"Quelle est la sensibilité de la TEP-FDG pour une Tg entre 10 et 100 ng, et &gt; 100 ng ?","a":"60 % ; 100 %."}
 {"id":"add-10-q3","f":"add-10","q":"Citez les 6 indications de la TEP-FDG dans le CDT.","a":"Réfractaire, M1, incidentalome, bilan initial forme agressive, localement avancé, Tg/AcTg ↑ avec <span class=\"dev\" id=\"add-10-dev9\" title=\"Lecture déduite du contexte (écriture peu lisible)\">balayage négatif</span>."}
-{"id":"add-10-q4","f":"add-10","q":"Récidive et mortalité en cas de réponse incomplète morphologique ?","a":"Récidive 20 %, mortalité 11 %."}
+{"id":"add-10-q4","f":"add-10","q":"Récidive et mortalité en cas de réponse incomplète morphologique ?","a":"Maladie persistante dans 50–85 % des cas malgré un traitement complémentaire (« récidive 20 % » dans les notes) ; mortalité jusqu'à 11 % (métastases locorégionales) et 50 % (métastases à distance)."}
 {"id":"add-10-q5","f":"add-10","q":"Proportion de cancers dans les nodules thyroïdiens de l'enfant ?","a":"22 à 26 % (vs 5 % chez l'adulte)."}
 {"id":"add-10-q6","f":"add-10","q":"Cibles initiales de TSH selon l'ATA 2015 ?","a":"FR 0,5–2 ; RI 0,1–0,5 ; HR &lt; 0,1."}
 {"id":"add-10-q7","f":"add-10","q":"Contre-indications du sevrage ?","a":"Cardiopathie, psychiatrie, AEG, M1 osseuses algiques."}
