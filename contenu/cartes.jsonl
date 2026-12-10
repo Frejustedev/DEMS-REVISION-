@@ -1195,7 +1195,7 @@
 {"id":"dig-02-q7","f":"dig-02","q":"Citez 4 causes de faux négatifs.","a":"DM &lt; 1 cm², sans muqueuse gastrique, nécrosé ou proche d'un foyer hyperfixant, période hémorragique importante (pyrophosphate stanneux)."}
 {"id":"dig-02-q8","f":"dig-02","q":"Quel examen faire en premier si scintigraphie au TcO<sub>4</sub><sup>−</sup> et SGI aux GR sont indiquées ?","a":"Le TcO<sub>4</sub><sup>−</sup> d'abord."}
 {"id":"dig-03-q1","f":"dig-03","q":"Quelles sont les 4 indications du transit œsophagien isotopique ?","a":"Échec des autres techniques, manométrie non disponible/non tolérée, évaluation thérapeutique par quantification, complément des autres examens."}
-{"id":"dig-03-q2","f":"dig-03","q":"Comment calcule-t-on la vidange œsophagienne à 10 min ?","a":"(E<sub>max</sub> − E<sub>t10</sub>) / E<sub>max</sub> × 100 ; normes &lt; 18 % selon les notes (à vérifier : seuil de l'activité résiduelle)."}
+{"id":"dig-03-q2","f":"dig-03","q":"Comment calcule-t-on la vidange œsophagienne à 10 min ?","a":"(E<sub>max</sub> − E<sub>t10</sub>) / E<sub>max</sub> × 100 = pourcentage vidangé, normalement élevé (&gt; 82 %) ; la norme &lt; 18 % s'applique à la rétention résiduelle E<sub>t10</sub> / E<sub>max</sub> × 100."}
 {"id":"dig-03-q3","f":"dig-03","q":"Quel collimateur et quel traceur pour la recherche de RGO ?","a":"LEAP ; jus ou lait + sulfure colloïdal-<sup>99m</sup>Tc 37 MBq."}
 {"id":"dig-03-q4","f":"dig-03","q":"Critère de positivité du milk scan ?","a":"≥ 6 épisodes de reflux (pics) après les 5 premières minutes."}
 {"id":"dig-03-q5","f":"dig-03","q":"Composition du repas standardisé ?","a":"120 g de blanc d'œufs + SC-<sup>99m</sup>Tc, 2 tranches de pain blanc, 30 g de confiture, 120 mL d'eau (72 % glucides, 24 % protéines, 2 % lipides, 2 % fibres)."}
@@ -1204,7 +1204,7 @@
 {"id":"dig-03-q8","f":"dig-03","q":"Quel traceur pour la phase liquide en double marquage ?","a":"<sup>111</sup>In-DTPA 5,5–9,25 MBq (collimateur moyenne énergie)."}
 {"id":"dig-04-q1","f":"dig-04","q":"Sur quelle propriété d'HP repose le test respiratoire ?","a":"L'uréase, qui transforme l'urée marquée en NH<sub>3</sub> + CO<sub>2</sub> marqué éliminé dans l'air expiré."}
 {"id":"dig-04-q2","f":"dig-04","q":"Quelle est l'indication recommandée du test ?","a":"Vérifier l'éradication d'HP après traitement (diagnostic initial par endoscopie + biopsie)."}
-{"id":"dig-04-q3","f":"dig-04","q":"Délais d'arrêt des médicaments avant le test ?","a":"Anti-acides/anti-H<sub>2</sub> 24 h, IPP 1 semaine, ATB 1 mois."}
+{"id":"dig-04-q3","f":"dig-04","q":"Délais d'arrêt des médicaments avant le test ?","a":"Anti-acides/anti-H<sub>2</sub> 24 h, IPP 2 semaines, ATB 1 mois."}
 {"id":"dig-04-q4","f":"dig-04","q":"Activité administrée et délai de recueil ?","a":"37 kBq (1 µCi) de <sup>14</sup>C-urée dans 25 mL d'eau ; souffler à 10 min."}
 {"id":"dig-04-q5","f":"dig-04","q":"Seuils d'interprétation en CPM ?","a":"&lt; 25 négatif ; 25–50 équivoque ; &gt; 50 positif."}
 {"id":"dig-04-q6","f":"dig-04","q":"Cause de faux positif ?","a":"Autre bactérie à uréase (achlorhydrie)."}

@@ -206,7 +206,7 @@
 {"id":"rappels-03-z206","f":"rappels-03","b":"…; le washout, le tonus sympathique et le défaut de rétention. Le rapport C/M dépend du collimateur (photons de 529 keV de l' 123 I) : les normes en dépendent (≥","v":"1,85","a":"en LEHR selon les fiches). Seuil pronostique usuel : C/M < 1,6 (ADMIRE-HF).","h":"8. Innervation sympathique cardiaque"}
 {"id":"rappels-03-z207","f":"rappels-03","b":"…Le rapport C/M dépend du collimateur (photons de 529 keV de l' 123 I) : les normes en dépendent (≥ 1,85 en LEHR selon les fiches). Seuil pronostique usuel : C/M <","v":"1,6","a":"(ADMIRE-HF).","h":"8. Innervation sympathique cardiaque"}
 {"id":"rappels-03-z208","f":"rappels-03","b":"…: en G1–G2, SSTR⊕ et FDG souvent ⊖ ; en G3 bien différenciée, souvent les deux ⊕ ; dans les CNE, FDG⊕ et SSTR faibles. La positivité FDG augmente avec le Ki-67 (repère ≈","v":"10 %","a":"dans les fiches). Les lésions sont hétérogènes : une lésion FDG⊕/SSTR⊖ est un clone agressif que la PRRT n'atteindra…","h":"1. Différenciation et fixation : le « flip-flop »"}
-{"id":"rappels-03-z209","f":"rappels-03","b":"…là où il n'en existe pas normalement : os, foie, poumon, ganglions. La dédifférenciation des métastases explique les discordances entre traceurs. Au moins un tiers (","v":"≈ 30–40 %","a":") des tumeurs sont liées à une mutation germinale. à vérifier : la fiche tne-03 donne « 10 % familial », « SDHD → FDOPA…","h":"2. Phéochromocytomes et paragangliomes : génotype et traceur"}
+{"id":"rappels-03-z209","f":"rappels-03","b":"…là où il n'en existe pas normalement : os, foie, poumon, ganglions. La dédifférenciation des métastases explique les discordances entre traceurs. Au moins un tiers (","v":"≈ 30–40 %","a":") des tumeurs sont liées à une mutation germinale.","h":"2. Phéochromocytomes et paragangliomes : génotype et traceur"}
 {"id":"rappels-03-z210","f":"rappels-03","b":"Enfant : surrénales néonatales volumineuses ; l'hémorragie surrénalienne est le diagnostic différentiel du neuroblastome (surtout avant","v":"5 ans","a":"; stade MS avant 18 mois , qui peut régresser) ; hyperinsulinisme congénital (DOPA). La thyroïde, très radiosensible,…","h":"V. Enfant, grossesse, sujet âgé"}
 {"id":"rappels-03-z211","f":"rappels-03","b":"Enfant : surrénales néonatales volumineuses ; l'hémorragie surrénalienne est le diagnostic différentiel du neuroblastome (surtout avant 5 ans ; stade MS avant","v":"18 mois","a":", qui peut régresser) ; hyperinsulinisme congénital (DOPA). La thyroïde, très radiosensible, impose un blocage…","h":"V. Enfant, grossesse, sujet âgé"}
 {"id":"rappels-03-z212","f":"rappels-03","b":"Grossesse : la thyroïde fœtale concentre l'iode à partir de","v":"10–12 SA","a":", d'où la contre-indication des traceurs iodés. Le phéochromocytome de la grossesse est grave (crises à l'accouchement…","h":"V. Enfant, grossesse, sujet âgé"}
@@ -6068,42 +6068,42 @@
 {"id":"rp-01-z6068","f":"rp-01","b":"99m Tc : générateur 99 Mo/ 99m Tc ( 99 Mo :","v":"66 h","a":"), transition isomérique, γ 140,5 keV , T½ 6,02 h .","h":""}
 {"id":"rp-01-z6069","f":"rp-01","b":"99m Tc : générateur 99 Mo/ 99m Tc ( 99 Mo : 66 h ), transition isomérique, γ","v":"140,5 keV","a":", T½ 6,02 h .","h":""}
 {"id":"rp-01-z6070","f":"rp-01","b":"99m Tc : générateur 99 Mo/ 99m Tc ( 99 Mo : 66 h ), transition isomérique, γ 140,5 keV , T½","v":"6,02 h","a":".","h":""}
-{"id":"rp-01-z6071","f":"rp-01","b":"123 I : cyclotron, CE, γ","v":"159 keV","a":", T½ 13,6 h à vérifier : 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
-{"id":"rp-01-z6072","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½","v":"13,6 h","a":"à vérifier : 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
-{"id":"rp-01-z6073","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,6 h à vérifier : 13,2 h ; 125 I : réacteur, CE, γ","v":"35 keV","a":", T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
-{"id":"rp-01-z6074","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,6 h à vérifier : 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½","v":"59,4 j","a":"; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
-{"id":"rp-01-z6075","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,6 h à vérifier : 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½","v":"4,18 j","a":".","h":""}
+{"id":"rp-01-z6071","f":"rp-01","b":"123 I : cyclotron, CE, γ","v":"159 keV","a":", T½ 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
+{"id":"rp-01-z6072","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½","v":"13,2 h","a":"; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
+{"id":"rp-01-z6073","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,2 h ; 125 I : réacteur, CE, γ","v":"35 keV","a":", T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
+{"id":"rp-01-z6074","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½","v":"59,4 j","a":"; 124 I : cyclotron, CE + β⁺, T½ 4,18 j .","h":""}
+{"id":"rp-01-z6075","f":"rp-01","b":"123 I : cyclotron, CE, γ 159 keV , T½ 13,2 h ; 125 I : réacteur, CE, γ 35 keV , T½ 59,4 j ; 124 I : cyclotron, CE + β⁺, T½","v":"4,18 j","a":".","h":""}
 {"id":"rp-01-z6076","f":"rp-01","b":"131 I : réacteur (fission de l' 235 U, bombardement neutronique du tellure), β⁻ max","v":"606 keV","a":"(moy. 180 keV ), γ 364 keV , T½ 8,02 j , parcours 0,8 mm .","h":""}
 {"id":"rp-01-z6077","f":"rp-01","b":"131 I : réacteur (fission de l' 235 U, bombardement neutronique du tellure), β⁻ max 606 keV (moy.","v":"180 keV","a":"), γ 364 keV , T½ 8,02 j , parcours 0,8 mm .","h":""}
 {"id":"rp-01-z6078","f":"rp-01","b":"131 I : réacteur (fission de l' 235 U, bombardement neutronique du tellure), β⁻ max 606 keV (moy. 180 keV ), γ","v":"364 keV","a":", T½ 8,02 j , parcours 0,8 mm .","h":""}
 {"id":"rp-01-z6079","f":"rp-01","b":"131 I : réacteur (fission de l' 235 U, bombardement neutronique du tellure), β⁻ max 606 keV (moy. 180 keV ), γ 364 keV , T½","v":"8,02 j","a":", parcours 0,8 mm .","h":""}
 {"id":"rp-01-z6080","f":"rp-01","b":"131 I : réacteur (fission de l' 235 U, bombardement neutronique du tellure), β⁻ max 606 keV (moy. 180 keV ), γ 364 keV , T½ 8,02 j , parcours","v":"0,8 mm","a":".","h":""}
-{"id":"rp-01-z6081","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ","v":"167 keV","a":", X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 172 et 247 keV à vérifier : 171 et 245 keV , T½ 67 h .","h":""}
-{"id":"rp-01-z6082","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X","v":"69–83 keV","a":", T½ 73 h ; 111 In : CE → 111 Cd, γ 172 et 247 keV à vérifier : 171 et 245 keV , T½ 67 h .","h":""}
-{"id":"rp-01-z6083","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½","v":"73 h","a":"; 111 In : CE → 111 Cd, γ 172 et 247 keV à vérifier : 171 et 245 keV , T½ 67 h .","h":""}
-{"id":"rp-01-z6084","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ","v":"172","a":"et 247 keV à vérifier : 171 et 245 keV , T½ 67 h .","h":""}
-{"id":"rp-01-z6085","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 172 et","v":"247 keV","a":"à vérifier : 171 et 245 keV , T½ 67 h .","h":""}
-{"id":"rp-01-z6086","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 172 et 247 keV à vérifier : 171 et 245 keV , T½","v":"67 h","a":".","h":""}
-{"id":"rp-01-z6087","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻","v":"0,49 MeV","a":", γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier :…","h":""}
-{"id":"rp-01-z6088","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ","v":"208/113 keV","a":", 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV ,…","h":""}
-{"id":"rp-01-z6089","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV ,","v":"6,7 j","a":", 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103…","h":""}
-{"id":"rp-01-z6090","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j ,","v":"2 mm","a":") ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9…","h":""}
-{"id":"rp-01-z6091","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻","v":"2,28 MeV","a":", Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV…","h":""}
-{"id":"rp-01-z6092","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung,","v":"2,7 j","a":", 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49…","h":""}
-{"id":"rp-01-z6093","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j ,","v":"11 mm","a":") ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50…","h":""}
-{"id":"rp-01-z6094","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm (","v":"0,6 MeV","a":"à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186…","h":""}
-{"id":"rp-01-z6095","f":"rp-01","b":"…: 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ","v":"103 keV","a":", 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
-{"id":"rp-01-z6096","f":"rp-01","b":"…: 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV ,","v":"1,9 j","a":") ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
-{"id":"rp-01-z6097","f":"rp-01","b":"…MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr (","v":"1,4 MeV","a":"à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
-{"id":"rp-01-z6098","f":"rp-01","b":"…; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV ,","v":"50 j","a":", 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
-{"id":"rp-01-z6099","f":"rp-01","b":"…(β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j ,","v":"2,4 mm","a":") ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
-{"id":"rp-01-z6100","f":"rp-01","b":"…2,7 j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re (","v":"1,07 MeV","a":", γ 137 keV ).","h":""}
-{"id":"rp-01-z6101","f":"rp-01","b":"…j , 11 mm ) ; 153 Sm ( 0,6 MeV à vérifier : Emax 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,4 MeV à vérifier : Emax 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ","v":"137 keV","a":").","h":""}
-{"id":"rp-01-z6102","f":"rp-01","b":"α : 223 Ra (","v":"5 MeV","a":"à vérifier : ≈ 5,7 MeV , 11 j , 0,1 mm ) ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
-{"id":"rp-01-z6103","f":"rp-01","b":"α : 223 Ra ( 5 MeV à vérifier : ≈ 5,7 MeV ,","v":"11 j","a":", 0,1 mm ) ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
-{"id":"rp-01-z6104","f":"rp-01","b":"α : 223 Ra ( 5 MeV à vérifier : ≈ 5,7 MeV , 11 j ,","v":"0,1 mm","a":") ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
-{"id":"rp-01-z6105","f":"rp-01","b":"α : 223 Ra ( 5 MeV à vérifier : ≈ 5,7 MeV , 11 j , 0,1 mm ) ; 225 Ac (","v":"5,9 MeV","a":", 10 j ).","h":""}
-{"id":"rp-01-z6106","f":"rp-01","b":"α : 223 Ra ( 5 MeV à vérifier : ≈ 5,7 MeV , 11 j , 0,1 mm ) ; 225 Ac ( 5,9 MeV ,","v":"10 j","a":").","h":""}
+{"id":"rp-01-z6081","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ","v":"167 keV","a":", X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 171 et 245 keV , T½ 67 h .","h":""}
+{"id":"rp-01-z6082","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X","v":"69–83 keV","a":", T½ 73 h ; 111 In : CE → 111 Cd, γ 171 et 245 keV , T½ 67 h .","h":""}
+{"id":"rp-01-z6083","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½","v":"73 h","a":"; 111 In : CE → 111 Cd, γ 171 et 245 keV , T½ 67 h .","h":""}
+{"id":"rp-01-z6084","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ","v":"171","a":"et 245 keV , T½ 67 h .","h":""}
+{"id":"rp-01-z6085","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 171 et","v":"245 keV","a":", T½ 67 h .","h":""}
+{"id":"rp-01-z6086","f":"rp-01","b":"201 Tl : cyclotron, CE → 201 Hg, γ 167 keV , X 69–83 keV , T½ 73 h ; 111 In : CE → 111 Cd, γ 171 et 245 keV , T½","v":"67 h","a":".","h":""}
+{"id":"rp-01-z6087","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻","v":"0,49 MeV","a":", γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV…","h":""}
+{"id":"rp-01-z6088","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ","v":"208/113 keV","a":", 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV ,…","h":""}
+{"id":"rp-01-z6089","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV ,","v":"6,7 j","a":", 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103…","h":""}
+{"id":"rp-01-z6090","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j ,","v":"2 mm","a":") ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9…","h":""}
+{"id":"rp-01-z6091","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻","v":"2,28 MeV","a":", Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV…","h":""}
+{"id":"rp-01-z6092","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung,","v":"2,7 j","a":", 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV…","h":""}
+{"id":"rp-01-z6093","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j ,","v":"11 mm","a":") ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV , 50…","h":""}
+{"id":"rp-01-z6094","f":"rp-01","b":"β⁻ thérapeutiques : 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm (","v":"0,81 MeV","a":", γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV , 50 j , 2,4 mm ) ; 186…","h":""}
+{"id":"rp-01-z6095","f":"rp-01","b":"…: 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ","v":"103 keV","a":", 1,9 j ) ; 89 Sr ( 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
+{"id":"rp-01-z6096","f":"rp-01","b":"…: 177 Lu (β⁻ 0,49 MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV ,","v":"1,9 j","a":") ; 89 Sr ( 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
+{"id":"rp-01-z6097","f":"rp-01","b":"…MeV , γ 208/113 keV , 6,7 j , 2 mm ) ; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr (","v":"1,49 MeV","a":", 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
+{"id":"rp-01-z6098","f":"rp-01","b":"…; 90 Y (β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV ,","v":"50 j","a":", 2,4 mm ) ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
+{"id":"rp-01-z6099","f":"rp-01","b":"…(β⁻ 2,28 MeV , Bremsstrahlung, 2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV , 50 j ,","v":"2,4 mm","a":") ; 186 Re ( 1,07 MeV , γ 137 keV ).","h":""}
+{"id":"rp-01-z6100","f":"rp-01","b":"…2,7 j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re (","v":"1,07 MeV","a":", γ 137 keV ).","h":""}
+{"id":"rp-01-z6101","f":"rp-01","b":"…j , 11 mm ) ; 153 Sm ( 0,81 MeV , γ 103 keV , 1,9 j ) ; 89 Sr ( 1,49 MeV , 50 j , 2,4 mm ) ; 186 Re ( 1,07 MeV , γ","v":"137 keV","a":").","h":""}
+{"id":"rp-01-z6102","f":"rp-01","b":"α : 223 Ra (","v":"5,7 MeV","a":", 11 j , 0,1 mm ) ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
+{"id":"rp-01-z6103","f":"rp-01","b":"α : 223 Ra ( 5,7 MeV ,","v":"11 j","a":", 0,1 mm ) ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
+{"id":"rp-01-z6104","f":"rp-01","b":"α : 223 Ra ( 5,7 MeV , 11 j ,","v":"0,1 mm","a":") ; 225 Ac ( 5,9 MeV , 10 j ).","h":""}
+{"id":"rp-01-z6105","f":"rp-01","b":"α : 223 Ra ( 5,7 MeV , 11 j , 0,1 mm ) ; 225 Ac (","v":"5,9 MeV","a":", 10 j ).","h":""}
+{"id":"rp-01-z6106","f":"rp-01","b":"α : 223 Ra ( 5,7 MeV , 11 j , 0,1 mm ) ; 225 Ac ( 5,9 MeV ,","v":"10 j","a":").","h":""}
 {"id":"rp-01-z6107","f":"rp-01","b":"TEP : 68 Ga (générateur 68 Ge/ 68 Ga, β⁺ Emoy","v":"836 keV","a":", Emax 1 900 keV , T½ 68 min ) ; 18 F (cyclotron, β⁺ 633 keV → 2 photons de 511 keV , T½ 110 min ).","h":""}
 {"id":"rp-01-z6108","f":"rp-01","b":"TEP : 68 Ga (générateur 68 Ge/ 68 Ga, β⁺ Emoy 836 keV , Emax","v":"1 900 keV","a":", T½ 68 min ) ; 18 F (cyclotron, β⁺ 633 keV → 2 photons de 511 keV , T½ 110 min ).","h":""}
 {"id":"rp-01-z6109","f":"rp-01","b":"TEP : 68 Ga (générateur 68 Ge/ 68 Ga, β⁺ Emoy 836 keV , Emax 1 900 keV , T½","v":"68 min","a":") ; 18 F (cyclotron, β⁺ 633 keV → 2 photons de 511 keV , T½ 110 min ).","h":""}
@@ -6111,7 +6111,7 @@
 {"id":"rp-01-z6111","f":"rp-01","b":"TEP : 68 Ga (générateur 68 Ge/ 68 Ga, β⁺ Emoy 836 keV , Emax 1 900 keV , T½ 68 min ) ; 18 F (cyclotron, β⁺ 633 keV → 2 photons de","v":"511 keV","a":", T½ 110 min ).","h":""}
 {"id":"rp-01-z6112","f":"rp-01","b":"TEP : 68 Ga (générateur 68 Ge/ 68 Ga, β⁺ Emoy 836 keV , Emax 1 900 keV , T½ 68 min ) ; 18 F (cyclotron, β⁺ 633 keV → 2 photons de 511 keV , T½","v":"110 min","a":").","h":""}
 {"id":"rp-01-z6113","f":"rp-01","b":"Générateur 99 42 Mo / 99m 43 Tc ( 99 Mo :","v":"66 h","a":")","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6114","f":"rp-01","b":"","v":"13,6 h","a":"à vérifier : valeur usuelle 13,2 h","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6114","f":"rp-01","b":"","v":"13,2 h","a":"(« 13,6 h » dans les notes)","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6115","f":"rp-01","b":"β⁻ =","v":"606 keV","a":"(E moy = 180 keV ) ; γ = 364 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6116","f":"rp-01","b":"β⁻ = 606 keV (E moy =","v":"180 keV","a":") ; γ = 364 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6117","f":"rp-01","b":"β⁻ = 606 keV (E moy = 180 keV ) ; γ =","v":"364 keV","a":"","h":"Tableau des radionucléides"}
@@ -6119,31 +6119,31 @@
 {"id":"rp-01-z6119","f":"rp-01","b":"8,02 j ; parcours =","v":"0,8 mm","a":"","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6120","f":"rp-01","b":"γ =","v":"167 keV","a":"(et 135 keV ) ; X = 69–83 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6121","f":"rp-01","b":"γ = 167 keV (et 135 keV ) ; X =","v":"69–83 keV","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6122","f":"rp-01","b":"γ =","v":"172 keV","a":"et 247 keV à vérifier : valeurs usuelles 171 et 245 keV ; X = 23 / 36 keV à vérifier : X du Cd ≈ 23 et 26 keV (36 keV…","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6123","f":"rp-01","b":"γ = 172 keV et","v":"247 keV","a":"à vérifier : valeurs usuelles 171 et 245 keV ; X = 23 / 36 keV à vérifier : X du Cd ≈ 23 et 26 keV (36 keV non usuel) ;…","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6124","f":"rp-01","b":"γ = 172 keV et 247 keV à vérifier : valeurs usuelles 171 et 245 keV ; X = 23 / 36 keV à vérifier : X du Cd ≈ 23 et 26 keV (36 keV non usuel) ; Auger =","v":"3 keV","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6125","f":"rp-01","b":"","v":"67 h","a":"( 2,7 j ) à vérifier : 67 h ≈ 2,8 j","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6126","f":"rp-01","b":"67 h (","v":"2,7 j","a":") à vérifier : 67 h ≈ 2,8 j","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6122","f":"rp-01","b":"γ =","v":"171 keV","a":"et 245 keV ; X = 23 / 26 keV…","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6123","f":"rp-01","b":"γ = 171 keV et","v":"245 keV","a":"; X = 23 / 26 keV ;…","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6124","f":"rp-01","b":"γ = 171 keV et 245 keV ; X = 23 / 26 keV ; Auger =","v":"3 keV","a":"","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6125","f":"rp-01","b":"","v":"67 h","a":"( 2,8 j )","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6126","f":"rp-01","b":"67 h (","v":"2,8 j","a":")","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6127","f":"rp-01","b":"γ =","v":"208 keV","a":", 113 keV ; β⁻ = 0,49 MeV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6128","f":"rp-01","b":"γ = 208 keV ,","v":"113 keV","a":"; β⁻ = 0,49 MeV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6129","f":"rp-01","b":"γ = 208 keV , 113 keV ; β⁻ =","v":"0,49 MeV","a":"","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6130","f":"rp-01","b":"β⁻ =","v":"2,28 MeV","a":"; Bremsstrahlung (X de freinage)","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6131","f":"rp-01","b":"","v":"2,7 j","a":"; parcours = 11 mm","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6132","f":"rp-01","b":"2,7 j ; parcours =","v":"11 mm","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6133","f":"rp-01","b":"β⁻ =","v":"0,6 MeV","a":"à vérifier : Emax usuelle 0,81 MeV (Emoy ≈ 0,23 MeV) ; γ = 103 keV","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6134","f":"rp-01","b":"β⁻ = 0,6 MeV à vérifier : Emax usuelle 0,81 MeV (Emoy ≈ 0,23 MeV) ; γ =","v":"103 keV","a":"","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6133","f":"rp-01","b":"β⁻ =","v":"0,81 MeV","a":"(Emax ; Emoy ≈ 0,23 MeV) ; γ = 103 keV","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6134","f":"rp-01","b":"β⁻ = 0,81 MeV (Emax ; Emoy ≈ 0,23 MeV) ; γ =","v":"103 keV","a":"","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6135","f":"rp-01","b":"","v":"2 j","a":"( 1,9 j ) ; parcours = 0,6 mm","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6136","f":"rp-01","b":"2 j (","v":"1,9 j","a":") ; parcours = 0,6 mm","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6137","f":"rp-01","b":"2 j ( 1,9 j ) ; parcours =","v":"0,6 mm","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6138","f":"rp-01","b":"β⁻ =","v":"1,4 MeV","a":"à vérifier : Emax usuelle 1,49 MeV","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6138","f":"rp-01","b":"β⁻ =","v":"1,49 MeV","a":"(Emax)","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6139","f":"rp-01","b":"","v":"50 j","a":"; P = 2,4 mm","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6140","f":"rp-01","b":"α =","v":"5 MeV","a":"à vérifier : α du 223 Ra ≈ 5,7 MeV (5,7–7,4 MeV sur la chaîne)","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6140","f":"rp-01","b":"α =","v":"5,7 MeV","a":"(5,7–7,4 MeV sur la chaîne de filiation)","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6141","f":"rp-01","b":"","v":"11 j","a":"; P = 0,1 mm","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6142","f":"rp-01","b":"β⁻ =","v":"1,07 MeV","a":"; γ = 137 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6143","f":"rp-01","b":"β⁻ = 1,07 MeV ; γ =","v":"137 keV","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6144","f":"rp-01","b":"","v":"3,8 j","a":"à vérifier : valeur usuelle 3,7 j (≈ 89 h) ; P = 1 mm","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6145","f":"rp-01","b":"3,8 j à vérifier : valeur usuelle 3,7 j (≈ 89 h) ; P =","v":"1 mm","a":"","h":"Tableau des radionucléides"}
-{"id":"rp-01-z6146","f":"rp-01","b":"","v":"10 j","a":"; P = 1,8 mm à vérifier : parcours des α de l'ordre de 40–100 µm","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6144","f":"rp-01","b":"","v":"3,7 j","a":"(≈ 89 h) ; P = 1 mm","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6145","f":"rp-01","b":"3,7 j (≈ 89 h) ; P =","v":"1 mm","a":"","h":"Tableau des radionucléides"}
+{"id":"rp-01-z6146","f":"rp-01","b":"","v":"10 j","a":"; P ≈ 40–100 µm","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6147","f":"rp-01","b":"X =","v":"8,6 keV","a":"; γ = 185 keV ; e⁻ = 7,5 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6148","f":"rp-01","b":"X = 8,6 keV ; γ =","v":"185 keV","a":"; e⁻ = 7,5 keV","h":"Tableau des radionucléides"}
 {"id":"rp-01-z6149","f":"rp-01","b":"β⁺ : E moy =","v":"836 keV","a":", E max = 1 900 keV ; γ = 1,07 MeV","h":"Tableau des radionucléides"}
@@ -9390,8 +9390,8 @@
 {"id":"dig-02-z9390","f":"dig-02","b":"Permet le diagnostic en présence de saignement : l'hémorragie s'associe dans","v":"98 à 100 %","a":"des cas à une hétérotopie de la muqueuse gastrique.","h":"B. Imagerie"}
 {"id":"dig-02-z9391","f":"dig-02","b":"Jeûne de","v":"6 h","a":"avant l'examen (↓ fixation gastrique, ↓ sécrétion gastrique et prévenir les perturbations dues à la présence de…","h":"Méthodologie"}
 {"id":"dig-02-z9392","f":"dig-02","b":"Proscrire les examens radiologiques avec PDC par voie orale","v":"2–3 j","a":"avant.","h":"Méthodologie"}
-{"id":"dig-02-z9393","f":"dig-02","b":"Inhibiteur des récepteurs H 2 de l'histamine : permet de retarder la sécrétion intraluminale du TcO 4 − au niveau du DM et ↓ le péristaltisme intestinal. Per os","v":"48 h","a":"avant ou IV 1 h avant .","h":"Méthodologie"}
-{"id":"dig-02-z9394","f":"dig-02","b":"…des récepteurs H 2 de l'histamine : permet de retarder la sécrétion intraluminale du TcO 4 − au niveau du DM et ↓ le péristaltisme intestinal. Per os 48 h avant ou IV","v":"1 h","a":"avant .","h":"Méthodologie"}
+{"id":"dig-02-z9393","f":"dig-02","b":"Inhibiteur des récepteurs H 2 de l'histamine : permet de retarder la sécrétion intraluminale du TcO 4 − au niveau du DM et ↓ le péristaltisme intestinal (inexact : le ralentissement du péristaltisme relève du glucagon, pas de la cimétidine). Per os","v":"48 h","a":"avant ou IV 1 h avant .","h":"Méthodologie"}
+{"id":"dig-02-z9394","f":"dig-02","b":"…des récepteurs H 2 de l'histamine : permet de retarder la sécrétion intraluminale du TcO 4 − au niveau du DM et ↓ le péristaltisme intestinal (inexact : le ralentissement du péristaltisme relève du glucagon, pas de la cimétidine). Per os 48 h avant ou IV","v":"1 h","a":"avant .","h":"Méthodologie"}
 {"id":"dig-02-z9395","f":"dig-02","b":"Injection IV de","v":"3,7 MBq/kg","a":"(minimum = 40 MBq ) sur la table de la γ-caméra.","h":"Injection du MRP"}
 {"id":"dig-02-z9396","f":"dig-02","b":"Injection IV de 3,7 MBq/kg (minimum =","v":"40 MBq","a":") sur la table de la γ-caméra.","h":"Injection du MRP"}
 {"id":"dig-02-z9397","f":"dig-02","b":"Dynamique : simultanément à l'injection, incidence antérieure, champ de vue incluant tout l'abdomen ; collimateur BEHR parallèle ; pic","v":"140 keV","a":", fenêtre 20 % ; matrice 128 × 128 ; enregistrement de 30 images d'une minute (2 s/image).","h":"Acquisition"}
@@ -9409,10 +9409,10 @@
 {"id":"dig-02-z9409","f":"dig-02","b":"DM trop petit (<","v":"1 cm²","a":").","h":"Faux négatifs"}
 {"id":"dig-03-z9410","f":"dig-03","b":"Transit œsophagien : patient à jeun","v":"3 à 6 h","a":", bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10…","h":""}
 {"id":"dig-03-z9411","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide","v":"10–30 mL","a":"marqué par 3,7–11 MBq ; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10…","h":""}
-{"id":"dig-03-z9412","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par","v":"3,7–11 MBq","a":"; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100, normes <…","h":""}
-{"id":"dig-03-z9413","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de","v":"30 s","a":", une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100, normes < 18 % à vérifier :…","h":""}
-{"id":"dig-03-z9414","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de 30 s , une durée de","v":"10 min","a":"suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100, normes < 18 % à vérifier : < 18 % = activité…","h":""}
-{"id":"dig-03-z9415","f":"dig-03","b":"…3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100, normes","v":"< 18 %","a":"à vérifier : < 18 % = activité résiduelle, pas % vidangé .","h":""}
+{"id":"dig-03-z9412","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par","v":"3,7–11 MBq","a":"; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100 = pourcentage vidangé…","h":""}
+{"id":"dig-03-z9413","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de","v":"30 s","a":", une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100 = pourcentage vidangé (> 82 %) ;…","h":""}
+{"id":"dig-03-z9414","f":"dig-03","b":"Transit œsophagien : patient à jeun 3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de 30 s , une durée de","v":"10 min","a":"suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100 = pourcentage vidangé (> 82 %) ; norme < 18 % = rétention…","h":""}
+{"id":"dig-03-z9415","f":"dig-03","b":"…3 à 6 h , bol liquide 10–30 mL marqué par 3,7–11 MBq ; images de 30 s , une durée de 10 min suffit ; vidange œsophagienne à 10 min = (E max − E t10 )/E max × 100 = pourcentage vidangé, normalement élevé (> 82 %) ; la norme","v":"< 18 %","a":"s'applique à la rétention résiduelle E t10 /E max × 100 .","h":""}
 {"id":"dig-03-z9416","f":"dig-03","b":"RGO : jus ou lait + sulfure colloïdal","v":"37 MBq","a":", collimateur LEAP, images de 30 s pendant 15 à 60 min , compression abdominale ; vues thoraciques à 24 h (inhalation).","h":""}
 {"id":"dig-03-z9417","f":"dig-03","b":"RGO : jus ou lait + sulfure colloïdal 37 MBq , collimateur LEAP, images de","v":"30 s","a":"pendant 15 à 60 min , compression abdominale ; vues thoraciques à 24 h (inhalation).","h":""}
 {"id":"dig-03-z9418","f":"dig-03","b":"RGO : jus ou lait + sulfure colloïdal 37 MBq , collimateur LEAP, images de 30 s pendant","v":"15 à 60 min","a":", compression abdominale ; vues thoraciques à 24 h (inhalation).","h":""}
@@ -9442,7 +9442,7 @@
 {"id":"dig-03-z9442","f":"dig-03","b":"Une durée de","v":"10 min","a":"suffit.","h":"Acquisition"}
 {"id":"dig-03-z9443","f":"dig-03","b":"…entier et des tiers supérieur, moyen et inférieur. Ces courbes comportent un pic précoce suivi d'une chute rapide ; il n'y a plus d'activité dans l'œsophage après","v":"10 min","a":".","h":"Interprétation"}
 {"id":"dig-03-z9444","f":"dig-03","b":"10 s : ↓ de l'activité de","v":"83 %","a":"à 10 s après le pic.","h":"Interprétation"}
-{"id":"dig-03-z9445","f":"dig-03","b":"10 min : (E max − E t10 ) / E max × 100 (normes","v":"< 18 %","a":") à vérifier : cette formule donne le pourcentage vidangé (normalement élevé) ; une norme < 18 % s'applique plutôt à…","h":"Interprétation"}
+{"id":"dig-03-z9445","f":"dig-03","b":"10 min : (E max − E t10 ) / E max × 100 = pourcentage vidangé, normalement élevé (> 82 %) ; la norme","v":"< 18 %","a":"s'applique à la rétention résiduelle E t10 / E max × 100.","h":"Interprétation"}
 {"id":"dig-03-z9446","f":"dig-03","b":"Ingestion de jus ou de lait contenant le sulfure colloïdal marqué au 99m Tc :","v":"37 MBq","a":".","h":"Protocole"}
 {"id":"dig-03-z9447","f":"dig-03","b":"Patient sous gamma-caméra","v":"10 min","a":"après, en décubitus dorsal.","h":"Protocole"}
 {"id":"dig-03-z9448","f":"dig-03","b":"Série d'images de","v":"30 s","a":"pendant 15 à 60 min .","h":"Protocole"}
@@ -9488,10 +9488,10 @@
 {"id":"dig-03-z9488","f":"dig-03","b":"Vidange retardée si > 60 % à 2 h ou","v":"> 10 %","a":"à 4 h.","h":"Valeurs normales"}
 {"id":"dig-03-z9489","f":"dig-03","b":"Vidange rapide si","v":"< 10 %","a":"à 30 min ou < 39 % à 1 h à vérifier : seuils usuels de rétention (consensus SNMMI/ANMS 2008) < 70 % à 30 min ou < 30 %…","h":"Valeurs normales"}
 {"id":"dig-03-z9490","f":"dig-03","b":"Vidange rapide si < 10 % à 30 min ou","v":"< 39 %","a":"à 1 h à vérifier : seuils usuels de rétention (consensus SNMMI/ANMS 2008) < 70 % à 30 min ou < 30 % à 1 h .","h":"Valeurs normales"}
-{"id":"dig-04-z9491","f":"dig-04","b":"Préparation : jeûne ≥","v":"6 h","a":"; anti-acides et anti-H 2 arrêtés 24 h , IPP 1 semaine , ATB 1 mois avant.","h":""}
-{"id":"dig-04-z9492","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés","v":"24 h","a":", IPP 1 semaine , ATB 1 mois avant.","h":""}
-{"id":"dig-04-z9493","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés 24 h , IPP","v":"1 semaine","a":", ATB 1 mois avant.","h":""}
-{"id":"dig-04-z9494","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés 24 h , IPP 1 semaine , ATB","v":"1 mois","a":"avant.","h":""}
+{"id":"dig-04-z9491","f":"dig-04","b":"Préparation : jeûne ≥","v":"6 h","a":"; anti-acides et anti-H 2 arrêtés 24 h , IPP 2 semaines , ATB 1 mois avant.","h":""}
+{"id":"dig-04-z9492","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés","v":"24 h","a":", IPP 2 semaines , ATB 1 mois avant.","h":""}
+{"id":"dig-04-z9493","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés 24 h , IPP","v":"2 semaines","a":", ATB 1 mois avant.","h":""}
+{"id":"dig-04-z9494","f":"dig-04","b":"Préparation : jeûne ≥ 6 h ; anti-acides et anti-H 2 arrêtés 24 h , IPP 2 semaines , ATB","v":"1 mois","a":"avant.","h":""}
 {"id":"dig-04-z9495","f":"dig-04","b":"Activité :","v":"37 kBq (1 µCi)","a":"de 14 C-urée dans 25 mL d'eau ; souffler à 10 min ; lecture 250 s en CPM.","h":""}
 {"id":"dig-04-z9496","f":"dig-04","b":"Activité : 37 kBq (1 µCi) de 14 C-urée dans","v":"25 mL","a":"d'eau ; souffler à 10 min ; lecture 250 s en CPM.","h":""}
 {"id":"dig-04-z9497","f":"dig-04","b":"Activité : 37 kBq (1 µCi) de 14 C-urée dans 25 mL d'eau ; souffler à","v":"10 min","a":"; lecture 250 s en CPM.","h":""}
@@ -9506,7 +9506,7 @@
 {"id":"dig-04-z9506","f":"dig-04","b":"l'adénocarcinome de l'estomac distal (","v":"1 à 2 %","a":").","h":"Rappel"}
 {"id":"dig-04-z9507","f":"dig-04","b":"À jeun (minimum","v":"6 h","a":").","h":"Préparation du patient"}
 {"id":"dig-04-z9508","f":"dig-04","b":"Les anti-acides et les anti-H 2 arrêtés","v":"24 h","a":"avant le test.","h":"Préparation du patient"}
-{"id":"dig-04-z9509","f":"dig-04","b":"Les IPP arrêtés depuis","v":"1 semaine","a":"à vérifier : délai usuel recommandé 2 semaines .","h":"Préparation du patient"}
+{"id":"dig-04-z9509","f":"dig-04","b":"Les IPP arrêtés depuis","v":"2 semaines","a":"(« 1 semaine » dans les notes) .","h":"Préparation du patient"}
 {"id":"dig-04-z9510","f":"dig-04","b":"Les ATB arrêtés depuis","v":"1 mois","a":".","h":"Préparation du patient"}
 {"id":"dig-04-z9511","f":"dig-04","b":"Ingestion de","v":"37 kBq = 1 µCi","a":"de 14 C-urée dans 25 mL d'eau.","h":"Réalisation de l'examen"}
 {"id":"dig-04-z9512","f":"dig-04","b":"Ingestion de 37 kBq = 1 µCi de 14 C-urée dans","v":"25 mL","a":"d'eau.","h":"Réalisation de l'examen"}
