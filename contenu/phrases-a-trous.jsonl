@@ -6229,13 +6229,13 @@
 {"id":"tep-01-z6229","f":"tep-01","b":"Énergie maximale des positons : 18 F 633 keV → parcours 0,6 mm ; 15 O 1720 keV →","v":"2,5 mm","a":".","h":""}
 {"id":"tep-01-z6230","f":"tep-01","b":"Annihilation positon–électron →","v":"2 photons γ de 511 keV","a":"émis à 180° (antiparallèles).","h":""}
 {"id":"tep-01-z6231","f":"tep-01","b":"Annihilation positon–électron → 2 photons γ de 511 keV émis à","v":"180°","a":"(antiparallèles).","h":""}
-{"id":"tep-01-z6232","f":"tep-01","b":"Détection en coïncidence : fenêtre temporelle (","v":"6 à 15 ms","a":"selon les notes) + fenêtre en énergie ; événements parasites = coïncidences fortuites et diffusées.","h":""}
+{"id":"tep-01-z6232","f":"tep-01","b":"Détection en coïncidence : fenêtre temporelle (","v":"6 à 15 ns","a":"; « ms » dans les notes : erreur d'unité) + fenêtre en énergie ; événements parasites = coïncidences fortuites et diffusées.","h":""}
 {"id":"tep-01-z6233","f":"tep-01","b":"SUV = fixation (Bq/mL) / [activité injectée corrigée de la décroissance (Bq) / poids (g)] ; unité","v":"g/mL","a":".","h":""}
 {"id":"tep-01-z6234","f":"tep-01","b":"Une fois au repos, il interagit avec un électron du milieu suivant une réaction d'annihilation avec émission de","v":"2 photons γ de 511 keV","a":"chacun, à 180° l'un de l'autre (antiparallèles).","h":"II. Caractéristiques des RN et RP utilisés"}
 {"id":"tep-01-z6235","f":"tep-01","b":"Une fois au repos, il interagit avec un électron du milieu suivant une réaction d'annihilation avec émission de 2 photons γ de 511 keV chacun, à","v":"180°","a":"l'un de l'autre (antiparallèles).","h":"II. Caractéristiques des RN et RP utilisés"}
 {"id":"tep-01-z6236","f":"tep-01","b":"une densité élevée (bonne efficacité de détection à","v":"511 keV","a":") ;","h":"1. Caractéristiques des cristaux scintillateurs"}
 {"id":"tep-01-z6237","f":"tep-01","b":"Toute désintégration d'un positon se caractérise par l'émission de 2 photons γ de","v":"511 keV","a":"dans des directions opposées.","h":"La détection des coïncidences"}
-{"id":"tep-01-z6238","f":"tep-01","b":"une fenêtre temporelle :","v":"6 à 15 ms","a":"à vérifier : fenêtre de coïncidence usuelle de l'ordre de quelques nanosecondes (≈ 6–15 ns) ;","h":"La détection des coïncidences"}
+{"id":"tep-01-z6238","f":"tep-01","b":"une fenêtre temporelle :","v":"6 à 15 ns","a":"(« ms » dans les notes : erreur d'unité) ;","h":"La détection des coïncidences"}
 {"id":"tep-01-z6239","f":"tep-01","b":"SUVmax = Activité (Bq/mL) / [Activité (Bq) / masse (g)] → unité","v":"g/mL","a":".","h":"SUV (Standardized Uptake Value)"}
 {"id":"tep-01-z6240","f":"tep-01","b":"SUV =","v":"1","a":": concentration identique à celle d'une dilution uniforme du traceur ;","h":"SUV (Standardized Uptake Value)"}
 {"id":"tep-01-z6241","f":"tep-01","b":"SUV =","v":"10","a":": concentration 10 × celle d'une dilution uniforme du traceur.","h":"SUV (Standardized Uptake Value)"}
@@ -6283,8 +6283,8 @@
 {"id":"tep-03-z6283","f":"tep-03","b":"…1 = pas de fixation ; 2 ≤ médiastin ; 3 > médiastin et ≤ foie ; 4 > foie ; 5 ≫ foie et/ou nouvelles lésions. Deauville modifié : score 4 si SUVmax ≥ 140 % , score 5 si ≥","v":"200 %","a":"du SUVmax hépatique (AHL 2011).","h":""}
 {"id":"tep-03-z6284","f":"tep-03","b":"ΔSUV (LBDGC) = 100 × (SUV T0 − SUV T1)/SUV T0 ; TEP négative si ΔSUV >","v":"66 %","a":"à 2 cures, > 70 % à 4 cures.","h":""}
 {"id":"tep-03-z6285","f":"tep-03","b":"ΔSUV (LBDGC) = 100 × (SUV T0 − SUV T1)/SUV T0 ; TEP négative si ΔSUV > 66 % à 2 cures, >","v":"70 %","a":"à 4 cures.","h":""}
-{"id":"tep-03-z6286","f":"tep-03","b":"TEP de fin de traitement : au minimum","v":"3 semaines","a":"après la chimiothérapie, de préférence 6 à 8 semaines après l'irradiation.","h":""}
-{"id":"tep-03-z6287","f":"tep-03","b":"TEP de fin de traitement : au minimum 3 semaines après la chimiothérapie, de préférence","v":"6 à 8 semaines","a":"après l'irradiation.","h":""}
+{"id":"tep-03-z6286","f":"tep-03","b":"TEP de fin de traitement : au minimum","v":"3 semaines","a":"(de préférence 6 à 8) après la chimiothérapie, 8 à 12 semaines après l'irradiation.","h":""}
+{"id":"tep-03-z6287","f":"tep-03","b":"TEP de fin de traitement : au minimum 3 semaines (de préférence 6 à 8) après la chimiothérapie,","v":"8 à 12 semaines","a":"après l'irradiation.","h":""}
 {"id":"tep-03-z6288","f":"tep-03","b":"Transformation agressive d'un lymphome indolent ≈","v":"15 %","a":"→ TEP pour guider la biopsie (syndrome de Richter : SUVmax > 10 ).","h":""}
 {"id":"tep-03-z6289","f":"tep-03","b":"Transformation agressive d'un lymphome indolent ≈ 15 % → TEP pour guider la biopsie (syndrome de Richter : SUVmax >","v":"10","a":").","h":""}
 {"id":"tep-03-z6290","f":"tep-03","b":"Maladie de l'adulte jeune avec 2 pics de survenue :","v":"20–30 ans","a":"et 70–80 ans .","h":"1. Lymphome de Hodgkin (LH)"}
@@ -6312,10 +6312,10 @@
 {"id":"tep-03-z6312","f":"tep-03","b":"","v":"4 à 8 cures","a":"espacées de 2 à 4 semaines .","h":"2. Lymphome non hodgkinien (LNH)"}
 {"id":"tep-03-z6313","f":"tep-03","b":"4 à 8 cures espacées de","v":"2 à 4 semaines","a":".","h":"2. Lymphome non hodgkinien (LNH)"}
 {"id":"tep-03-z6314","f":"tep-03","b":"Supériorité avérée sur le CT : Se et Sp TEP > CT (ganglions <","v":"1 cm","a":", foie, rate).","h":"1. TEP initiale"}
-{"id":"tep-03-z6315","f":"tep-03","b":"","v":"94 –100 %","a":"à vérifier : 100 % dans le tableau d'avidité de Lugano 2014","h":"1. TEP initiale"}
+{"id":"tep-03-z6315","f":"tep-03","b":"","v":"100 %","a":"(notes : 94–100 %, valeur du lymphome anaplasique)","h":"1. TEP initiale"}
 {"id":"tep-03-z6316","f":"tep-03","b":"Transformation agressive ≈","v":"15 %","a":"des lymphomes indolents ; survie globale très mauvaise.","h":"1. TEP initiale"}
-{"id":"tep-03-z6317","f":"tep-03","b":"Afin d'éviter les faux positifs : TEP à pratiquer au minimum","v":"3 semaines","a":"après l'arrêt de la chimiothérapie et de préférence 6 à 8 semaines après la fin de l'irradiation. à vérifier :…","h":"2. TEP précoce ou intermédiaire (iTEP)"}
-{"id":"tep-03-z6318","f":"tep-03","b":"Afin d'éviter les faux positifs : TEP à pratiquer au minimum 3 semaines après l'arrêt de la chimiothérapie et de préférence","v":"6 à 8 semaines","a":"après la fin de l'irradiation. à vérifier : usuellement ≥ 3 semaines (idéalement 6–8) après la chimiothérapie et 2–3…","h":"2. TEP précoce ou intermédiaire (iTEP)"}
+{"id":"tep-03-z6317","f":"tep-03","b":"Afin d'éviter les faux positifs : TEP à pratiquer au minimum","v":"3 semaines","a":"(de préférence 6 à 8 semaines) après l'arrêt de la chimiothérapie, et 8 à 12 semaines après la fin de l'irradiation.","h":"2. TEP précoce ou intermédiaire (iTEP)"}
+{"id":"tep-03-z6318","f":"tep-03","b":"Afin d'éviter les faux positifs : TEP à pratiquer au minimum 3 semaines (de préférence 6 à 8 semaines) après l'arrêt de la chimiothérapie, et","v":"8 à 12 semaines","a":"après la fin de l'irradiation (« 6 à 8 semaines » dans les notes : trop tôt).","h":"2. TEP précoce ou intermédiaire (iTEP)"}
 {"id":"tep-03-z6319","f":"tep-03","b":"SUVmax ≥","v":"140 %","a":"du SUVmax du foie","h":"2. TEP précoce ou intermédiaire (iTEP)"}
 {"id":"tep-03-z6320","f":"tep-03","b":"SUVmax ≥","v":"200 %","a":"du SUVmax du foie","h":"2. TEP précoce ou intermédiaire (iTEP)"}
 {"id":"tep-03-z6321","f":"tep-03","b":"TEP positive à 2 et 4 cures si SUVmax tumoral > foie, ou si ≥","v":"140 %","a":"du SUVmax du foie.","h":"2. TEP précoce ou intermédiaire (iTEP)"}
@@ -6325,8 +6325,8 @@
 {"id":"tep-03-z6325","f":"tep-03","b":"Baseline SUV < 10 → risque de FP ; intermédiaire SUV >","v":"5","a":"→ risque de FN.","h":"2. TEP précoce ou intermédiaire (iTEP)"}
 {"id":"tep-03-z6326","f":"tep-03","b":"FN pour les lésions <","v":"1 cm","a":": effet de volume partiel.","h":"3. TEP de fin de traitement"}
 {"id":"tep-03-z6327","f":"tep-03","b":"Syndrome de Richter → atteinte localisée avec SUVmax >","v":"10","a":"→ confirmation histologique.","h":"3. TEP de fin de traitement"}
-{"id":"tep-03-z6328","f":"tep-03","b":"Réponse complète : Deauville < 3 (ou ≤ 2 chez l'enfant — « à vérifier » dans les notes) à vérifier : réponse métabolique complète = scores 1 à 3 (≤ 3) ; ΔSUV >","v":"66 %","a":"; taille < 1 cm (sauf Burkitt) — « à vérifier !!! » dans les notes.","h":"À noter"}
-{"id":"tep-03-z6329","f":"tep-03","b":"…complète : Deauville < 3 (ou ≤ 2 chez l'enfant — « à vérifier » dans les notes) à vérifier : réponse métabolique complète = scores 1 à 3 (≤ 3) ; ΔSUV > 66 % ; taille <","v":"1 cm","a":"(sauf Burkitt) — « à vérifier !!! » dans les notes.","h":"À noter"}
+{"id":"tep-03-z6328","f":"tep-03","b":"Réponse complète : Deauville 1 à 3 (Lugano 2014 ; « < 3 » dans les notes : inexact, le score 3 n'étant compté comme réponse insuffisante que dans certains essais de désescalade ; « ≤ 2 chez l'enfant » selon les notes) ; ΔSUV >","v":"66 %","a":"; ganglions cibles ≤ 1,5 cm de plus grand diamètre transverse en TDM, sans site extraganglionnaire (Lugano 2014 ; notes : « taille < 1 cm, sauf Burkitt »).","h":"À noter"}
+{"id":"tep-03-z6329","f":"tep-03","b":"…complète : Deauville 1 à 3 (Lugano 2014 ; « < 3 » dans les notes : inexact) ; ΔSUV > 66 % ; ganglions cibles ≤","v":"1,5 cm","a":"de plus grand diamètre transverse en TDM, sans site extraganglionnaire (Lugano 2014 ; notes : « taille < 1 cm, sauf Burkitt »).","h":"À noter"}
 {"id":"tep-04-z6330","f":"tep-04","b":"Lymphome =","v":"10 %","a":"des cancers de l'enfant ; LH plus fréquent chez l'adolescent de sexe masculin, rare avant 5 ans ; excellent pronostic…","h":""}
 {"id":"tep-04-z6331","f":"tep-04","b":"Lymphome = 10 % des cancers de l'enfant ; LH plus fréquent chez l'adolescent de sexe masculin, rare avant","v":"5 ans","a":"; excellent pronostic quel que soit le stade (CT ± RT).","h":""}
 {"id":"tep-04-z6332","f":"tep-04","b":"SUV pondéré au poids surestimé chez l'enfant (masse grasse variable :","v":"11 %","a":"à la naissance) → privilégier le SUV pondéré à la surface corporelle (Haycock) .","h":""}
@@ -10262,20 +10262,20 @@
 {"id":"riv-01-z10262","f":"riv-01","b":"Palliation osseuse : 89 Sr (T½ 50 j , 150 MBq , prostate), 153 Sm-EDTMP (T½","v":"2 j","a":", 37 MBq/kg , γ 103 keV), 186 Re-HEDP (T½ 3,7 j ).","h":""}
 {"id":"riv-01-z10263","f":"riv-01","b":"Palliation osseuse : 89 Sr (T½ 50 j , 150 MBq , prostate), 153 Sm-EDTMP (T½ 2 j ,","v":"37 MBq/kg","a":", γ 103 keV), 186 Re-HEDP (T½ 3,7 j ).","h":""}
 {"id":"riv-01-z10264","f":"riv-01","b":"Palliation osseuse : 89 Sr (T½ 50 j , 150 MBq , prostate), 153 Sm-EDTMP (T½ 2 j , 37 MBq/kg , γ 103 keV), 186 Re-HEDP (T½","v":"3,7 j","a":").","h":""}
-{"id":"riv-01-z10265","f":"riv-01","b":"Zevalin ( 90 Y-ibritumomab, anti-CD20) : LNH folliculaire en rechute ; rituximab J1 et J8 ;","v":"11–14 MBq/kg","a":"; CI si infiltration médullaire > 25 % .","h":""}
-{"id":"riv-01-z10266","f":"riv-01","b":"Zevalin ( 90 Y-ibritumomab, anti-CD20) : LNH folliculaire en rechute ; rituximab J1 et J8 ; 11–14 MBq/kg ; CI si infiltration médullaire >","v":"25 %","a":".","h":""}
-{"id":"riv-01-z10267","f":"riv-01","b":"SIRT : 90 Y-microsphères","v":"30–60 µm","a":"dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; > 105 Gy (verre) / > 120 Gy (résine).","h":""}
-{"id":"riv-01-z10268","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA","v":"150 MBq","a":"; poumon < 30 Gy ; > 105 Gy (verre) / > 120 Gy (résine).","h":""}
-{"id":"riv-01-z10269","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon <","v":"30 Gy","a":"; > 105 Gy (verre) / > 120 Gy (résine).","h":""}
-{"id":"riv-01-z10270","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; >","v":"105 Gy","a":"(verre) / > 120 Gy (résine).","h":""}
-{"id":"riv-01-z10271","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; > 105 Gy (verre) / >","v":"120 Gy","a":"(résine).","h":""}
+{"id":"riv-01-z10265","f":"riv-01","b":"Zevalin ( 90 Y-ibritumomab, anti-CD20) : LNH folliculaire en rechute ; rituximab J1 et J8 ;","v":"11–15 MBq/kg","a":"; CI si infiltration médullaire > 25 % .","h":""}
+{"id":"riv-01-z10266","f":"riv-01","b":"Zevalin ( 90 Y-ibritumomab, anti-CD20) : LNH folliculaire en rechute ; rituximab J1 et J8 ; 11–15 MBq/kg ; CI si infiltration médullaire >","v":"25 %","a":".","h":""}
+{"id":"riv-01-z10267","f":"riv-01","b":"SIRT : 90 Y-microsphères","v":"30–60 µm","a":"dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; ≥ 205 Gy (verre) / > 120 Gy (résine).","h":""}
+{"id":"riv-01-z10268","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA","v":"150 MBq","a":"; poumon < 30 Gy ; ≥ 205 Gy (verre) / > 120 Gy (résine).","h":""}
+{"id":"riv-01-z10269","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon <","v":"30 Gy","a":"; ≥ 205 Gy (verre) / > 120 Gy (résine).","h":""}
+{"id":"riv-01-z10270","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; ≥","v":"205 Gy","a":"(verre) / > 120 Gy (résine).","h":""}
+{"id":"riv-01-z10271","f":"riv-01","b":"SIRT : 90 Y-microsphères 30–60 µm dans l'artère hépatique ; test 99m Tc-MAA 150 MBq ; poumon < 30 Gy ; ≥ 205 Gy (verre) / >","v":"120 Gy","a":"(résine).","h":""}
 {"id":"riv-01-z10272","f":"riv-01","b":"Radiosynoviorthèse : colloïdes β⁻ (","v":"2–5 µm","a":") — 90 Y genou, 186 Re grosses/moyennes articulations, 169 Er petites articulations ; immobilisation 2–3 j ; nouvelle…","h":""}
 {"id":"riv-01-z10273","f":"riv-01","b":"Radiosynoviorthèse : colloïdes β⁻ ( 2–5 µm ) — 90 Y genou, 186 Re grosses/moyennes articulations, 169 Er petites articulations ; immobilisation","v":"2–3 j","a":"; nouvelle RSO après ≥ 6 mois .","h":""}
 {"id":"riv-01-z10274","f":"riv-01","b":"Radiosynoviorthèse : colloïdes β⁻ ( 2–5 µm ) — 90 Y genou, 186 Re grosses/moyennes articulations, 169 Er petites articulations ; immobilisation 2–3 j ; nouvelle RSO après","v":"≥ 6 mois","a":".","h":""}
 {"id":"riv-01-z10275","f":"riv-01","b":"Dose limitante commune :","v":"2 Gy à la moelle osseuse","a":".","h":""}
 {"id":"riv-01-z10276","f":"riv-01","b":"Espérance de vie","v":"< 3 mois","a":"(sauf si douleurs osseuses réfractaires au traitement).","h":"2. mIBG thérapeutique : 131 I-mIBG"}
-{"id":"riv-01-z10277","f":"riv-01","b":"Myélodépression : Hb","v":"< 9·10⁹/L","a":"à vérifier : unité incohérente pour l'Hb ; critère usuel GB < 3·10⁹/L , plaquettes < 100·10⁹/L .","h":"2. mIBG thérapeutique : 131 I-mIBG"}
-{"id":"riv-01-z10278","f":"riv-01","b":"Myélodépression : Hb < 9·10⁹/L à vérifier : unité incohérente pour l'Hb ; critère usuel GB < 3·10⁹/L , plaquettes","v":"< 100·10⁹/L","a":".","h":"2. mIBG thérapeutique : 131 I-mIBG"}
+{"id":"riv-01-z10277","f":"riv-01","b":"Myélodépression : Hb","v":"< 9 g/dL","a":", GB < 3·10⁹/L , plaquettes < 100·10⁹/L .","h":"2. mIBG thérapeutique : 131 I-mIBG"}
+{"id":"riv-01-z10278","f":"riv-01","b":"Myélodépression : Hb < 9 g/dL , GB < 3·10⁹/L , plaquettes","v":"< 100·10⁹/L","a":".","h":"2. mIBG thérapeutique : 131 I-mIBG"}
 {"id":"riv-01-z10279","f":"riv-01","b":"Période physique :","v":"8 jours","a":"→ décroît en 131 Xe.","h":"2. mIBG thérapeutique : 131 I-mIBG"}
 {"id":"riv-01-z10280","f":"riv-01","b":"Émission mixte : Eγ =","v":"364 keV","a":"; Emax β⁻ = 606 keV (0,6 MeV) ; Emoy β⁻ = 0,2 MeV .","h":"2. mIBG thérapeutique : 131 I-mIBG"}
 {"id":"riv-01-z10281","f":"riv-01","b":"Émission mixte : Eγ = 364 keV ; Emax β⁻ =","v":"606 keV (0,6 MeV)","a":"; Emoy β⁻ = 0,2 MeV .","h":"2. mIBG thérapeutique : 131 I-mIBG"}
@@ -10300,9 +10300,9 @@
 {"id":"riv-01-z10300","f":"riv-01","b":"Fonctions hématologiques altérées : Hb < 8 g/dL ; plaquettes < 75·10³ ; GB","v":"< 2·10³","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10301","f":"riv-01","b":"Insuffisance hépatique sévère : bilirubine totale","v":"> 3N","a":"; albumine < 30 g/L ; TP ↓.","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10302","f":"riv-01","b":"Insuffisance hépatique sévère : bilirubine totale > 3N ; albumine","v":"< 30 g/L","a":"; TP ↓.","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10303","f":"riv-01","b":"Particule β⁻ : Emax =","v":"0,5 MeV","a":"; Emoy = 0,166 MeV à vérifier : valeur usuelle Emoy ≈ 0,13–0,15 MeV ; parcours 2 mm .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10304","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy =","v":"0,166 MeV","a":"à vérifier : valeur usuelle Emoy ≈ 0,13–0,15 MeV ; parcours 2 mm .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10305","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy = 0,166 MeV à vérifier : valeur usuelle Emoy ≈ 0,13–0,15 MeV ; parcours","v":"2 mm","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
+{"id":"riv-01-z10303","f":"riv-01","b":"Particule β⁻ : Emax =","v":"0,5 MeV","a":"; Emoy = 0,13 MeV (0,15 MeV pour la raie principale) ; parcours 2 mm .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
+{"id":"riv-01-z10304","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy =","v":"0,13 MeV","a":"(0,15 MeV pour la raie principale) ; parcours 2 mm .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
+{"id":"riv-01-z10305","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy = 0,13 MeV (0,15 MeV pour la raie principale) ; parcours","v":"2 mm","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10306","f":"riv-01","b":"Rayons γ :","v":"208 keV (11 %)","a":", 113 keV (6 %) .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10307","f":"riv-01","b":"Rayons γ : 208 keV (11 %) ,","v":"113 keV (6 %)","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10308","f":"riv-01","b":"Émission β⁻ pure : Emax =","v":"2,27 MeV","a":"; Emoy = 0,94 MeV .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
@@ -10325,11 +10325,11 @@
 {"id":"riv-01-z10325","f":"riv-01","b":"Annotation : traitement =","v":"4","a":"cycles ; retraitement = 2 ; re-retraitement = 2 .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10326","f":"riv-01","b":"Annotation : traitement = 4 cycles ; retraitement =","v":"2","a":"; re-retraitement = 2 .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10327","f":"riv-01","b":"Annotation : traitement = 4 cycles ; retraitement = 2 ; re-retraitement =","v":"2","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10328","f":"riv-01","b":"111 In : Auger =","v":"23 keV","a":", X = 3 keV à vérifier : inversé par rapport à plus haut — X ≈ 23 keV, Auger ≈ 3 keV .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10329","f":"riv-01","b":"111 In : Auger = 23 keV , X =","v":"3 keV","a":"à vérifier : inversé par rapport à plus haut — X ≈ 23 keV, Auger ≈ 3 keV .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
+{"id":"riv-01-z10328","f":"riv-01","b":"111 In : X =","v":"23 keV","a":", Auger = 3 keV .","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
+{"id":"riv-01-z10329","f":"riv-01","b":"111 In : X = 23 keV , Auger =","v":"3 keV","a":".","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10330","f":"riv-01","b":"Indications : toujours en RCP multidisciplinaire ; TNE bien différenciée G1–G2–G3 (Ki67 <","v":"55 %","a":") , M1, non résécable ou localement avancée, SST2 ⊕ , progressive ou symptomatique.","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
 {"id":"riv-01-z10331","f":"riv-01","b":"Arrêter les facteurs de croissance ou l'EPO","v":"2 semaines","a":"avant la RIV.","h":"3. Radiothérapie interne ciblée aux analogues de la somatostatine (radiothérapie des TNE)"}
-{"id":"riv-01-z10332","f":"riv-01","b":"Insuffisance rénale (clairance de la créatinine","v":"< 80 mL/min","a":") à vérifier : seuil usuel ≈ 30–50 mL/min .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
+{"id":"riv-01-z10332","f":"riv-01","b":"Insuffisance rénale (clairance de la créatinine","v":"< 30–50 mL/min","a":"selon les sources : < 30 mL/min dans les recommandations EANM 2019, ≥ 50 mL/min exigé dans l'essai VISION ; « < 80 mL/min » dans les notes : trop strict) .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10333","f":"riv-01","b":"Fonctions hématologiques altérées : Hb","v":"< 8 g/dL","a":"; plaquettes < 75·10³ ; GB < 2·10³ .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10334","f":"riv-01","b":"Fonctions hématologiques altérées : Hb < 8 g/dL ; plaquettes","v":"< 75·10³","a":"; GB < 2·10³ .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10335","f":"riv-01","b":"Fonctions hématologiques altérées : Hb < 8 g/dL ; plaquettes < 75·10³ ; GB","v":"< 2·10³","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
@@ -10338,14 +10338,14 @@
 {"id":"riv-01-z10338","f":"riv-01","b":"Insuffisance hépatique sévère : bilirubine > 3N ; albumine < 30 g/L ; ASAT/ALAT","v":"> 5N","a":"; TP.","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10339","f":"riv-01","b":"Espérance de vie","v":"< 6 mois","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10340","f":"riv-01","b":"Période physique :","v":"6,7 j","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
-{"id":"riv-01-z10341","f":"riv-01","b":"Particule β⁻ : Emax =","v":"0,5 MeV","a":"; Emoy = 0,166 MeV ; parcours 2 mm .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
-{"id":"riv-01-z10342","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy =","v":"0,166 MeV","a":"; parcours 2 mm .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
-{"id":"riv-01-z10343","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy = 0,166 MeV ; parcours","v":"2 mm","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
+{"id":"riv-01-z10341","f":"riv-01","b":"Particule β⁻ : Emax =","v":"0,5 MeV","a":"; Emoy = 0,13 MeV (0,15 MeV pour la raie principale) ; parcours 2 mm .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
+{"id":"riv-01-z10342","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy =","v":"0,13 MeV","a":"(0,15 MeV pour la raie principale) ; parcours 2 mm .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
+{"id":"riv-01-z10343","f":"riv-01","b":"Particule β⁻ : Emax = 0,5 MeV ; Emoy = 0,13 MeV (0,15 MeV pour la raie principale) ; parcours","v":"2 mm","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10344","f":"riv-01","b":"Rayons γ :","v":"208 keV (11 %)","a":"; 113 keV (6 %) .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10345","f":"riv-01","b":"Rayons γ : 208 keV (11 %) ;","v":"113 keV (6 %)","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10346","f":"riv-01","b":"Période physique :","v":"10 j","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10347","f":"riv-01","b":"Émission α =","v":"5,9 MeV","a":".","h":"4. Radiothérapie interne ciblée sur le PSMA"}
-{"id":"riv-01-z10348","f":"riv-01","b":"Parcours =","v":"1,8 mm","a":"à vérifier : parcours α usuel ≈ 50–100 µm .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
+{"id":"riv-01-z10348","f":"riv-01","b":"Parcours =","v":"40–100 µm","a":"(< 0,1 mm ; « 1,8 mm » dans les notes : erroné) .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10349","f":"riv-01","b":"","v":"7,4 GBq/cycle","a":"( 200 mCi ) ; 6 cycles ; 1 cycle toutes les 6 à 8 semaines .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10350","f":"riv-01","b":"7,4 GBq/cycle (","v":"200 mCi","a":") ; 6 cycles ; 1 cycle toutes les 6 à 8 semaines .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
 {"id":"riv-01-z10351","f":"riv-01","b":"7,4 GBq/cycle ( 200 mCi ) ;","v":"6 cycles","a":"; 1 cycle toutes les 6 à 8 semaines .","h":"4. Radiothérapie interne ciblée sur le PSMA"}
@@ -10384,9 +10384,9 @@
 {"id":"riv-01-z10384","f":"riv-01","b":"Excrétion urinaire","v":"80 %","a":".","h":"6. Traitement palliatif des métastases osseuses"}
 {"id":"riv-01-z10385","f":"riv-01","b":"Rapport d'absorption métastase/os normal :","v":"5/1","a":".","h":"6. Traitement palliatif des métastases osseuses"}
 {"id":"riv-01-z10386","f":"riv-01","b":"Élimination urinaire","v":"40 %","a":", en fonction de l'étendue des métastases.","h":"6. Traitement palliatif des métastases osseuses"}
-{"id":"riv-01-z10387","f":"riv-01","b":"A =","v":"150 MBq","a":"( 1,5 à 2 MBq/kg ) ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
-{"id":"riv-01-z10388","f":"riv-01","b":"A = 150 MBq (","v":"1,5 à 2 MBq/kg","a":") ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
-{"id":"riv-01-z10389","f":"riv-01","b":"A =","v":"1,29 MBq/kg","a":"à vérifier : activité usuelle ≈ 1 295 MBq (35 mCi) au total ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
+{"id":"riv-01-z10387","f":"riv-01","b":"A =","v":"150 MBq","a":"( 1,5 à 2,2 MBq/kg ) ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
+{"id":"riv-01-z10388","f":"riv-01","b":"A = 150 MBq (","v":"1,5 à 2,2 MBq/kg","a":") ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
+{"id":"riv-01-z10389","f":"riv-01","b":"A =","v":"1 295 MBq","a":"(35 mCi), activité fixe (« 1,29 MBq/kg » dans les notes : erroné) ; D = —","h":"6. Traitement palliatif des métastases osseuses"}
 {"id":"riv-01-z10390","f":"riv-01","b":"↓ de la douleur dans","v":"80 %","a":"; ↓ de la masse tumorale osseuse.","h":"6. Traitement palliatif des métastases osseuses"}
 {"id":"riv-01-z10391","f":"riv-01","b":"↓ de la douleur de","v":"60 à 80 %","a":".","h":"6. Traitement palliatif des métastases osseuses"}
 {"id":"riv-01-z10392","f":"riv-01","b":"Exacerbation de la douleur pendant","v":"48 h","a":".","h":"6. Traitement palliatif des métastases osseuses"}
@@ -10403,9 +10403,9 @@
 {"id":"riv-01-z10403","f":"riv-01","b":"Émission β⁻ : Emax = 2,27 MeV ; Emoy =","v":"0,94 MeV","a":".","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
 {"id":"riv-01-z10404","f":"riv-01","b":"Parcours =","v":"3,6 mm","a":"? / 11 mm .","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
 {"id":"riv-01-z10405","f":"riv-01","b":"Parcours = 3,6 mm ? /","v":"11 mm","a":".","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
-{"id":"riv-01-z10406","f":"riv-01","b":"","v":"11 à 14 MBq/kg","a":"; IV lente pendant 10 min ( 1 mL/min ).","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
-{"id":"riv-01-z10407","f":"riv-01","b":"11 à 14 MBq/kg ; IV lente pendant","v":"10 min","a":"( 1 mL/min ).","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
-{"id":"riv-01-z10408","f":"riv-01","b":"11 à 14 MBq/kg ; IV lente pendant 10 min (","v":"1 mL/min","a":").","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
+{"id":"riv-01-z10406","f":"riv-01","b":"","v":"11 à 15 MBq/kg","a":"; IV lente pendant 10 min ( 1 mL/min ).","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
+{"id":"riv-01-z10407","f":"riv-01","b":"11 à 15 MBq/kg ; IV lente pendant","v":"10 min","a":"( 1 mL/min ).","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
+{"id":"riv-01-z10408","f":"riv-01","b":"11 à 15 MBq/kg ; IV lente pendant 10 min (","v":"1 mL/min","a":").","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
 {"id":"riv-01-z10409","f":"riv-01","b":"Réactions anaphylactiques dans","v":"< 1 %","a":"des cas.","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
 {"id":"riv-01-z10410","f":"riv-01","b":"Réponse globale dans","v":"94 %","a":"des cas, avec 58 % de réponse complète.","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
 {"id":"riv-01-z10411","f":"riv-01","b":"Réponse globale dans 94 % des cas, avec","v":"58 %","a":"de réponse complète.","h":"7. Radio-immunothérapie pour le lymphome non hodgkinien"}
@@ -10418,7 +10418,7 @@
 {"id":"riv-01-z10418","f":"riv-01","b":"IPP recommandés pendant","v":"6 semaines","a":".","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
 {"id":"riv-01-z10419","f":"riv-01","b":"Scintigraphie après","v":"1 h","a":"= planaire + SPECT abdominale, afin de calculer le shunt , rechercher un éventuel passage des MAA dans le pancréas,…","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
 {"id":"riv-01-z10420","f":"riv-01","b":"Foie ciblé","v":"< 70 %","a":"du foie total .","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
-{"id":"riv-01-z10421","f":"riv-01","b":"","v":"> 105 Gy","a":": microsphères de verre .","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
+{"id":"riv-01-z10421","f":"riv-01","b":"","v":"≥ 205 Gy","a":": microsphères de verre .","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
 {"id":"riv-01-z10422","f":"riv-01","b":"","v":"> 120 Gy","a":": microsphères de résine .","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
 {"id":"riv-01-z10423","f":"riv-01","b":"Rares (","v":"< 1 %","a":") → pancréatite…","h":"8. Radioembolisation des tumeurs hépatiques malignes : SIRT"}
 {"id":"riv-01-z10424","f":"riv-01","b":"Si échec thérapeutique après","v":"6 mois","a":"de traitement médical à dose maximale associé à des infiltrations de CTC.","h":"B. Indications"}
@@ -10436,12 +10436,12 @@
 {"id":"riv-01-z10436","f":"riv-01","b":"3 mCi 2 mCi 1–2 mCi 3,7 mCi","v":"1 mCi","a":"2 mCi","h":"D. Radiopharmaceutiques"}
 {"id":"riv-01-z10437","f":"riv-01","b":"3 mCi 2 mCi 1–2 mCi 3,7 mCi 1 mCi","v":"2 mCi","a":"","h":"D. Radiopharmaceutiques"}
 {"id":"riv-01-z10438","f":"riv-01","b":"P =","v":"1,2 mm","a":"; T = 5–10 nm","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10439","f":"riv-01","b":"β =","v":"0,3 MeV","a":"; γ = 80 keV à vérifier : 169 Er quasi β⁻ pur (γ négligeable)","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10440","f":"riv-01","b":"β = 0,3 MeV ; γ =","v":"80 keV","a":"à vérifier : 169 Er quasi β⁻ pur (γ négligeable)","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10441","f":"riv-01","b":"","v":"0,6 µCi","a":"à vérifier : probablement 0,6 mCi 0,5 mCi 0,4 mCi","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10442","f":"riv-01","b":"0,6 µCi à vérifier : probablement 0,6 mCi","v":"0,5 mCi","a":"0,4 mCi","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10443","f":"riv-01","b":"0,6 µCi à vérifier : probablement 0,6 mCi 0,5 mCi","v":"0,4 mCi","a":"","h":"D. Radiopharmaceutiques"}
-{"id":"riv-01-z10444","f":"riv-01","b":"P =","v":"0,3 µm","a":"à vérifier : parcours usuel ≈ 0,3 mm ; T = 10 nm","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10439","f":"riv-01","b":"β =","v":"0,3 MeV","a":"; quasi β⁻ pur, γ négligeable (« γ = 80 keV » dans les notes : erroné)","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10440","f":"riv-01","b":"β = 0,3 MeV ;","v":"quasi β⁻ pur","a":", γ négligeable (« γ = 80 keV » dans les notes : erroné)","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10441","f":"riv-01","b":"","v":"0,6 mCi","a":"(≈ 22 MBq ; « 0,6 µCi » dans les notes : erreur d'unité) 0,5 mCi 0,4 mCi","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10442","f":"riv-01","b":"0,6 mCi (≈ 22 MBq ; « 0,6 µCi » dans les notes : erreur d'unité)","v":"0,5 mCi","a":"0,4 mCi","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10443","f":"riv-01","b":"0,6 mCi (≈ 22 MBq ; « 0,6 µCi » dans les notes : erreur d'unité) 0,5 mCi","v":"0,4 mCi","a":"","h":"D. Radiopharmaceutiques"}
+{"id":"riv-01-z10444","f":"riv-01","b":"P =","v":"0,3 mm","a":"(moyen ; max ≈ 1 mm ; « 0,3 µm » dans les notes : erroné) ; T = 10 nm","h":"D. Radiopharmaceutiques"}
 {"id":"riv-01-z10445","f":"riv-01","b":"Arthroscopie ou chirurgie articulaire :","v":"6 semaines","a":".","h":"E. Procédure"}
 {"id":"riv-01-z10446","f":"riv-01","b":"Nouvelle RSO : minimum","v":"6 mois","a":".","h":"E. Procédure"}
 {"id":"riv-01-z10447","f":"riv-01","b":"Ponction articulaire :","v":"2 semaines","a":".","h":"E. Procédure"}

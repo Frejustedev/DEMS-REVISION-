@@ -677,11 +677,11 @@
 {"id":"tep-02-q7","f":"tep-02","q":"Effet d'une hyperglycémie liée aux corticoïdes ?","a":"Décharge d'insuline → hyperfixation musculaire du FDG."}
 {"id":"tep-02-q8","f":"tep-02","q":"Citer des causes de faux positifs.","a":"Thymus, MO, chirurgie, adénome parathyroïdien, thyroïde, infection/inflammation, graisse brune."}
 {"id":"tep-03-q1","f":"tep-03","q":"Quels lymphomes imposent une TEP initiale ?","a":"LH, LBDGC et LF (fondamentale et indispensable) ; recommandée pour les autres lymphomes FDG-avides."}
-{"id":"tep-03-q2","f":"tep-03","q":"Quels lymphomes fixent faiblement le FDG ?","a":"Zone marginale extranodale (53–67 %), MALT (54–81 %)."}
+{"id":"tep-03-q2","f":"tep-03","q":"Quels lymphomes fixent faiblement le FDG ?","a":"Zone marginale splénique (53–67 %), MALT = zone marginale extranodale (54–81 %)."}
 {"id":"tep-03-q3","f":"tep-03","q":"Définir les scores 3, 4 et 5 de Deauville.","a":"3 : médiastin &lt; fixation ≤ foie ; 4 : &gt; foie ; 5 : ≫ foie et/ou progression/nouvelle lésion."}
 {"id":"tep-03-q4","f":"tep-03","q":"Seuils du Deauville modifié (AHL 2011) ?","a":"Score 4 : SUVmax ≥ 140 % du foie ; score 5 : ≥ 200 %."}
 {"id":"tep-03-q5","f":"tep-03","q":"Formule et seuils du ΔSUV ?","a":"100 × (SUV T0 − SUV T1)/SUV T0 ; TEP (−) si &gt; 66 % à 2 cures, &gt; 70 % à 4 cures."}
-{"id":"tep-03-q6","f":"tep-03","q":"Quand faire la TEP de fin de traitement ?","a":"≥ 3 semaines après la chimiothérapie, de préférence 6–8 semaines après l'irradiation (selon les notes)."}
+{"id":"tep-03-q6","f":"tep-03","q":"Quand faire la TEP de fin de traitement ?","a":"≥ 3 semaines (de préférence 6–8) après la chimiothérapie ; 8–12 semaines après la radiothérapie (« 6–8 semaines après l'irradiation » dans les notes : trop tôt)."}
 {"id":"tep-03-q7","f":"tep-03","q":"Signification d'un hypermétabolisme médullaire diffus sans lésion focale dans le LH ?","a":"Hyperplasie réactionnelle."}
 {"id":"tep-03-q8","f":"tep-03","q":"Critères de l'IPI ?","a":"Âge &gt; 60 ans, stade III–IV, ECOG ≥ 2, ≥ 2 sites extraganglionnaires, LDH &gt; N."}
 {"id":"tep-04-q1","f":"tep-04","q":"Pourquoi la désescalade thérapeutique est-elle recherchée chez l'enfant ?","a":"LH chimio- et radiosensible, mais séquelles : cancers du sein, de la thyroïde… radio- ou chimio-induits."}
@@ -1329,7 +1329,7 @@
 {"id":"nb-01-q6","f":"nb-01","q":"Causes de faux négatifs de la scintigraphie MIBG ?","a":"Petite taille, nécrose, turnover/relargage rapide, peu de granules, déficit uptake I, interférence médicamenteuse, volume partiel, résolution."}
 {"id":"nb-01-q7","f":"nb-01","q":"Principe du score de Curie modifié ?","a":"9 segments osseux + 1 extra-osseux, cotés 0 (pas de fixation), 1 (1 lésion), 2 (&gt; 1 lésion), 3 (envahissement &gt; 50 %)."}
 {"id":"nb-01-q8","f":"nb-01","q":"Performances de la TEP à la <sup>18</sup>F-DOPA et mécanisme ?","a":"Se 100 %, Sp 92 %, VPN ≈ 100 %, VPP 96 % ; entrée par LAT1 puis décarboxylation en dopamine par l'AADC."}
-{"id":"riv-01-q1","f":"riv-01","q":"Quel est le mécanisme de passage transmembranaire prédominant de la mIBG ?","a":"Selon les notes, l'uptake II : diffusion passive, Na⁺- et ATP-indépendante, non saturable, insensible à l'ouabaïne (à vérifier : la captation spécifique tumorale repose surtout sur l'uptake I/NET)."}
+{"id":"riv-01-q1","f":"riv-01","q":"Quel est le mécanisme de passage transmembranaire prédominant de la mIBG ?","a":"L'uptake I : transport actif par le transporteur de la noradrénaline (NET), Na⁺- et ATP-dépendant, saturable, de haute affinité, sensible à l'ouabaïne ; l'uptake II (diffusion passive, non saturable, insensible à l'ouabaïne) n'est qu'une voie accessoire, non spécifique."}
 {"id":"riv-01-q2","f":"riv-01","q":"Quelles activités de <sup>131</sup>I-mIBG pour un neuroblastome et pour un phéochromocytome/paragangliome ?","a":"444 MBq/kg (12 mCi/kg) ; 3,7 à 18,5 GBq (100–500 mCi)."}
 {"id":"riv-01-q3","f":"riv-01","q":"Comment protège-t-on le rein lors de la radiothérapie des TNE ?","a":"Acides aminés chargés positivement (25 g arginine/lysine) perfusés 4–6 h, débutés 30–60 min avant : inhibition compétitive de la réabsorption tubulaire proximale."}
 {"id":"riv-01-q4","f":"riv-01","q":"Schéma d'administration du <sup>177</sup>Lu-DOTATATE ?","a":"7,4 GBq/cycle, 4 cycles espacés de 8 semaines ; dose limitante 2 Gy à la moelle."}
