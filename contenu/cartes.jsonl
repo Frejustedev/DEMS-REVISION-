@@ -140,7 +140,7 @@
 {"id":"traceurs-09-q1","f":"traceurs-09","q":"Sur quels mécanismes repose la scintigraphie aux leucocytes marqués ?","a":"Diapédèse et chimiotactisme des PN vers le foyer."}
 {"id":"traceurs-09-q2","f":"traceurs-09","q":"Pourquoi associer une scintigraphie médullaire aux colloïdes ?","a":"La moelle active fixe aussi les leucocytes ; absence de congruence = infection."}
 {"id":"traceurs-09-q3","f":"traceurs-09","q":"Comment distinguer moelle et foyer infectieux sur les images tardives ?","a":"Moelle : fixation qui diminue ; infection : fixation stable ou croissante."}
-{"id":"traceurs-09-q4","f":"traceurs-09","q":"Délais d'acquisition des leucocytes-HMPAO et <sup>111</sup>In (notes) ?","a":"1–4 h (voire 24 h) ; 48–72 h (classiquement 4 h et 24 h pour l'<sup>111</sup>In)."}
+{"id":"traceurs-09-q4","f":"traceurs-09","q":"Délais d'acquisition des leucocytes-HMPAO et <sup>111</sup>In (notes) ?","a":"1–4 h (voire 24 h) ; <sup>111</sup>In : 4 h et 24 h (± 48 h ; « 48–72 h » dans les notes)."}
 {"id":"traceurs-09-q5","f":"traceurs-09","q":"Différence entre LeukoScan et Scintimun ?","a":"Fab anti-NCA 90 vs IgG entière anti-NCA 95 (HAMA : une fois dans la vie)."}
 {"id":"traceurs-09-q6","f":"traceurs-09","q":"Précaution avant un anticorps murin ?","a":"Test HAMA ; prémédication antiallergique s'il est positif."}
 {"id":"traceurs-09-q7","f":"traceurs-09","q":"Mécanisme du <sup>67</sup>Ga ?","a":"Analogue du fer : transferrine, lactoferrine, sidérophores bactériens."}
@@ -165,7 +165,7 @@
 {"id":"traceurs-11-q2","f":"traceurs-11","q":"Conduite à tenir selon la glycémie capillaire avant FDG ?","a":"&lt; 1,25 g/L : injecter ; 1,25–2 g/L : attendre et hydrater ; &gt; 2 g/L : reprogrammer."}
 {"id":"traceurs-11-q3","f":"traceurs-11","q":"Délais entre traitement et TEP FDG ?","a":"1 mois (6 semaines) après chirurgie/chimiothérapie ; 4–6 mois (2–3) après RT ; insuline 2–3 h (4–6 h) avant."}
 {"id":"traceurs-11-q4","f":"traceurs-11","q":"Dose efficace du FDG ?","a":"19 µSv/MBq (≈ 5,3 mSv pour 280 MBq)."}
-{"id":"traceurs-11-q5","f":"traceurs-11","q":"Citer 5 faux négatifs du FDG.","a":"Hyperglycémie, lésion &lt; 5–10 mm, ADK mucineux, carcinome lobulaire/in situ, CHC, prostate, LF/MALT, cerveau."}
+{"id":"traceurs-11-q5","f":"traceurs-11","q":"Citer 5 faux négatifs du FDG.","a":"Hyperglycémie, lésion &lt; 5–10 mm, ADK mucineux, carcinome lobulaire/in situ, CHC, prostate, MALT, cerveau."}
 {"id":"traceurs-11-q6","f":"traceurs-11","q":"Comment supprimer la fixation myocardique du FDG (sarcoïdose, endocardite) ?","a":"Régime pauvre en glucides et riche en lipides, jeûne ≥ 12 h, héparine non fractionnée 50 UI/kg."}
 {"id":"traceurs-11-q7","f":"traceurs-11","q":"Qu'est-ce que le PSMA ?","a":"Glutamate carboxypeptidase II, glycoprotéine transmembranaire de type II surexprimée × 100–1 000 dans 94 % des cancers de la prostate."}
 {"id":"traceurs-11-q8","f":"traceurs-11","q":"Taux de détection de la TEP PSMA en récidive biochimique ?","a":"≈ 75 % à PSA 1 ng/mL ; 95 % à 2 ng/mL ; supérieure à la choline, surtout si PSA &lt; 0,5."}
