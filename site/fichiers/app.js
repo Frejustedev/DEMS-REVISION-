@@ -2275,12 +2275,12 @@
   function showAuth(mode, arg, msg) {
     document.body.classList.add('locked'); authBox.hidden = false;
     var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><b>Révision DEMS</b><span class="exam num">médecine nucléaire</span></div>';
-    mode = mode || (profils.list.length ? 'choose' : 'compte');
+    mode = mode || (profils.list.length ? 'choose' : compteDispo ? 'compte' : 'create');
     if (mode === 'choose') {
       h += '<h1>Qui révise ?</h1><p class="lede">Chaque profil garde ses fiches apprises, ses QCM, son carnet d’erreurs et ses statistiques.</p><ul class="who">' +
         profils.list.slice().sort(function (a, b) { return (b.last || '') < (a.last || '') ? -1 : 1; }).map(function (pr) {
           return '<li><button data-id="' + pr.id + '"><span class="ini">' + esc(initials(pr.nom)) + '</span><span><b>' + esc(pr.nom) + '</b><small>' + lastTxt(pr) + '</small></span></button></li>';
-        }).join('') + '</ul><div class="row"><button class="btn primary" id="acpt">Se connecter à un compte</button><button class="btn" id="anew">Profil sur cet appareil</button><label class="btn" for="aimp">Importer un profil</label><input type="file" id="aimp" accept=".json,application/json" hidden></div>';
+        }).join('') + '</ul><div class="row">' + (compteDispo ? '<button class="btn primary" id="acpt">Se connecter à un compte</button>' : '') + '<button class="btn" id="anew">Profil sur cet appareil</button><label class="btn" for="aimp">Importer un profil</label><input type="file" id="aimp" accept=".json,application/json" hidden></div>';
     } else if (mode === 'compte' || mode === 'inscription') {
       var insc = mode === 'inscription', locaux = profils.list.filter(function (x) { return !x.compte; });
       h += '<h1>' + (insc ? 'Créer un compte' : 'Connexion') + '</h1><p class="lede">' + (insc ? 'Un compte garde votre progression et vos options sur le serveur : vous la retrouvez sur tous vos appareils.' : 'Retrouvez votre progression et vos options sur tous vos appareils.') + '</p>' +
@@ -2555,5 +2555,5 @@
   loadProfils();
   if (!canStore) boot(); // stockage bloqué : pas de profils possibles, avertissement sur la page d'accueil
   else if (profils.current && profById(profils.current)) { me = profById(profils.current); boot(); }
-  else showAuth();
+  else sonderComptes().then(function () { showAuth(); });
 })();
