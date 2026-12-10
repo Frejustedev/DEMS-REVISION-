@@ -849,7 +849,7 @@
 {"id":"poumon-02-q6","f":"poumon-02","q":"Critère EANM 2009 de présence d'EP ?","a":"Mismatch V/P sur ≥ 1 segment ou 2 sous-segments, systématisé, à base pleurale."}
 {"id":"poumon-02-q7","f":"poumon-02","q":"Performances de la scintigraphie avec les critères EANM ?","a":"Se &gt; 95 %, Sp &gt; 90 %, 1–3 % d'examens non interprétables."}
 {"id":"poumon-02-q8","f":"poumon-02","q":"Démarche devant une suspicion d'EP chez la femme enceinte ?","a":"D-dimères → si &gt; 500 : écho-doppler → si négatif : scintigraphie Q/V."}
-{"id":"poumon-03-q1","f":"poumon-03","q":"Définition hémodynamique de l'HTAP (selon les notes) ?","a":"PAPm ≥ 25 mmHg au repos au cathétérisme droit (VN 14 ± 3 mmHg)."}
+{"id":"poumon-03-q1","f":"poumon-03","q":"Définition hémodynamique de l'HTAP (selon les notes) ?","a":"PAPm &gt; 20 mmHg au repos au cathétérisme droit depuis l'ESC/ERS 2022 (≥ 25 mmHg dans les notes, ancienne définition) ; VN 14 ± 3 mmHg."}
 {"id":"poumon-03-q2","f":"poumon-03","q":"Performances de la scintigraphie V/P vs angioscanner dans l'HTAP post-embolique ?","a":"Scinti : Se 90–100 %, Sp 94–100 % ; angioscanner : Se 51 %, Sp 99 %."}
 {"id":"poumon-03-q3","f":"poumon-03","q":"Aspect scintigraphique de l'HTAP post-embolique ?","a":"Défects/hypofixations moins nets, bords moins tranchés, ventilation normale."}
 {"id":"poumon-03-q4","f":"poumon-03","q":"Triade du syndrome hépato-pulmonaire ?","a":"Hépatopathie avancée, ↑ gradient alvéolo-capillaire en O<sub>2</sub> &gt; 20 mmHg, vasodilatation intrapulmonaire."}
@@ -1108,7 +1108,7 @@
 {"id":"tne-05-q1","f":"tne-05","q":"Quels marqueurs immunohistochimiques confirment le diagnostic de TNE ?","a":"Chromogranine A et synaptophysine (au moins 2 marqueurs)."}
 {"id":"tne-05-q2","f":"tne-05","q":"Seuils de Ki67 des grades G1, G2, G3 ?","a":"G1 ≤ 2 % ; G2 3–20 % ; G3 &gt; 20 %."}
 {"id":"tne-05-q3","f":"tne-05","q":"Causes de faux positifs de la chromogranine A ?","a":"IPP, insuffisance rénale, gastrite chronique atrophique (vérifier gastrinémie et créatininémie)."}
-{"id":"tne-05-q4","f":"tne-05","q":"Caractéristiques physiques de l'<sup>111</sup>In ?","a":"Cyclotron, capture électronique, T½ 2,8 j (67 h), γ 172 et 247 keV."}
+{"id":"tne-05-q4","f":"tne-05","q":"Caractéristiques physiques de l'<sup>111</sup>In ?","a":"Cyclotron, capture électronique, T½ 2,8 j (67 h), γ 171 et 245 keV."}
 {"id":"tne-05-q5","f":"tne-05","q":"Activités injectées en SRS ?","a":"Octréoscan 110–220 MBq (170 MBq) ; Tektrotyd 370–740 MBq."}
 {"id":"tne-05-q6","f":"tne-05","q":"Grades du score de Krenning et seuil pour la RIV ?","a":"0 : absence ; 1 : &lt; foie ; 2 : = foie ; 3 : &gt; foie ; 4 : &gt; rate ou reins ; RIV (PRRT) si grade ≥ 2."}
 {"id":"tne-05-q7","f":"tne-05","q":"Performances et activité de la TEP au <sup>68</sup>Ga-DOTA ?","a":"Se 93 %, Sp 95 % ; 2 MBq/kg ; acquisition 45 min–1 h ; patient non à jeun."}
@@ -1279,7 +1279,7 @@
 {"id":"prostate-01-q6","f":"prostate-01","q":"Protocole du ganglion sentinelle prostatique ?","a":"J−1 : 100 MBq de <sup>99m</sup>Tc-Nanocis dans 0,3 cc par lobe sous écho endorectale, SPECT/CT à 2 h ; J0 : sonde γ cœlioscopique + contrôle ex vivo."}
 {"id":"prostate-01-q7","f":"prostate-01","q":"Préparation de la TEP à la <sup>18</sup>F-fluorocholine ?","a":"Jeûne ≥ 4 h, hydratation, furosémide 20 mg IV ; 2 à 4 MBq/kg."}
 {"id":"prostate-01-q8","f":"prostate-01","q":"Définition de la récidive biologique après prostatectomie et après RT ?","a":"PSA &gt; 0,2 ng/mL sur 2 dosages (prostatectomie) ; PSA nadir + 2 ng/mL (RT ± hormonothérapie)."}
-{"id":"prostate-02-q1","f":"prostate-02","q":"Quelle est la Se de la TEP PSMA vs SO + TDM dans le bilan initial à haut risque ?","a":"92 % vs 65 % (atteinte ganglionnaire ou M1)."}
+{"id":"prostate-02-q1","f":"prostate-02","q":"Quelle est l'exactitude de la TEP PSMA vs SO + TDM dans le bilan initial à haut risque ?","a":"92 % vs 65 % (atteinte ganglionnaire ou M1 ; essai proPSMA) ; sensibilité 85 % vs 38 %."}
 {"id":"prostate-02-q2","f":"prostate-02","q":"Quand la TEP PSMA est-elle proposée dans le bilan d'extension initial ?","a":"Haut risque (ISUP 3, 4, 5) avant traitement curatif ; à privilégier aussi en risque intermédiaire."}
 {"id":"prostate-02-q3","f":"prostate-02","q":"Quel est le seuil de positivité du score PROMISE (miPSMA) et sa référence pour le score 3 ?","a":"Positif si ≥ 2 ; score 3 = fixation ≥ parotide."}
 {"id":"prostate-02-q4","f":"prostate-02","q":"Score PRIMARY : échelle et seuil ?","a":"1 à 5, positif si ≥ 3 ; score 5 = fixation focale très intense SUVmax ≥ 12."}

@@ -7268,9 +7268,9 @@
 {"id":"poumon-01-z7268","f":"poumon-01","b":"Dispersion ultrafine de carbone piégeant le 99m Tc ; taille","v":"0,1–0,2 µm","a":"","h":"B. MRP de la ventilation"}
 {"id":"poumon-01-z7269","f":"poumon-01","b":"Émetteur γ","v":"190 keV","a":"; T½ = 13 s","h":"B. MRP de la ventilation"}
 {"id":"poumon-01-z7270","f":"poumon-01","b":"Émetteur γ 190 keV ; T½ =","v":"13 s","a":"","h":"B. MRP de la ventilation"}
-{"id":"poumon-01-z7271","f":"poumon-01","b":"Émetteur γ","v":"81 keV","a":"; émetteur β⁻ 347 keV ; T½ = 5,4 j à vérifier : T½ usuelle du 133 Xe ≈ 5,2 j (5,25 j)","h":"B. MRP de la ventilation"}
-{"id":"poumon-01-z7272","f":"poumon-01","b":"Émetteur γ 81 keV ; émetteur β⁻","v":"347 keV","a":"; T½ = 5,4 j à vérifier : T½ usuelle du 133 Xe ≈ 5,2 j (5,25 j)","h":"B. MRP de la ventilation"}
-{"id":"poumon-01-z7273","f":"poumon-01","b":"Émetteur γ 81 keV ; émetteur β⁻ 347 keV ; T½ =","v":"5,4 j","a":"à vérifier : T½ usuelle du 133 Xe ≈ 5,2 j (5,25 j)","h":"B. MRP de la ventilation"}
+{"id":"poumon-01-z7271","f":"poumon-01","b":"Émetteur γ","v":"81 keV","a":"; émetteur β⁻ 347 keV ; T½ = 5,25 j","h":"B. MRP de la ventilation"}
+{"id":"poumon-01-z7272","f":"poumon-01","b":"Émetteur γ 81 keV ; émetteur β⁻","v":"347 keV","a":"; T½ = 5,25 j","h":"B. MRP de la ventilation"}
+{"id":"poumon-01-z7273","f":"poumon-01","b":"Émetteur γ 81 keV ; émetteur β⁻ 347 keV ; T½ =","v":"5,25 j","a":"","h":"B. MRP de la ventilation"}
 {"id":"poumon-01-z7274","f":"poumon-01","b":"Émetteur γ","v":"140 keV","a":"; T½ = 6 h","h":"B. MRP de la ventilation"}
 {"id":"poumon-01-z7275","f":"poumon-01","b":"Émetteur γ 140 keV ; T½ =","v":"6 h","a":"","h":"B. MRP de la ventilation"}
 {"id":"poumon-01-z7276","f":"poumon-01","b":"Planaire : statique centrée sur le thorax ; pré-coups : V =","v":"200–500 kcoups/image","a":", P = 400–1000 kcoups .","h":"VI. Acquisition"}
@@ -7287,8 +7287,8 @@
 {"id":"poumon-01-z7287","f":"poumon-01","b":"Post-it : Se et Sp = 80–100 % → 95 % /","v":"98 %","a":"(EANM).","h":"IX. Intérêt"}
 {"id":"poumon-01-z7288","f":"poumon-01","b":"DD pendant","v":"20 min","a":"; allaitement ; femme enceinte = ↑ diurèse, ↓ activité, compromis temps/activité (fœtus 0,06–0,09 mGy ) ; capacité…","h":"X. Mémo récapitulatif (post-it des notes)"}
 {"id":"poumon-01-z7289","f":"poumon-01","b":"DD pendant 20 min ; allaitement ; femme enceinte = ↑ diurèse, ↓ activité, compromis temps/activité (fœtus","v":"0,06–0,09 mGy","a":") ; capacité d'inhaler.","h":"X. Mémo récapitulatif (post-it des notes)"}
-{"id":"poumon-01-z7290","f":"poumon-01","b":"MAA (albumine humaine) :","v":"37 à 185 MBq","a":"→ 1–4 mCi à vérifier : 37–185 MBq = 1–5 mCi ; injection lente 30 s .","h":"X. Mémo récapitulatif (post-it des notes)"}
-{"id":"poumon-01-z7291","f":"poumon-01","b":"MAA (albumine humaine) : 37 à 185 MBq → 1–4 mCi à vérifier : 37–185 MBq = 1–5 mCi ; injection lente","v":"30 s","a":".","h":"X. Mémo récapitulatif (post-it des notes)"}
+{"id":"poumon-01-z7290","f":"poumon-01","b":"MAA (albumine humaine) :","v":"37 à 185 MBq","a":"→ 1–5 mCi (« 1–4 mCi » dans les notes : inexact) ; injection lente 30 s .","h":"X. Mémo récapitulatif (post-it des notes)"}
+{"id":"poumon-01-z7291","f":"poumon-01","b":"MAA (albumine humaine) : 37 à 185 MBq → 1–5 mCi ; injection lente","v":"30 s","a":".","h":"X. Mémo récapitulatif (post-it des notes)"}
 {"id":"poumon-01-z7292","f":"poumon-01","b":"Ventilation :","v":"18 MBq/kg","a":"(Kr) ; 40 MBq (Venticis) ; 40 MBq (Technegas).","h":"X. Mémo récapitulatif (post-it des notes)"}
 {"id":"poumon-01-z7293","f":"poumon-01","b":"Ventilation : 18 MBq/kg (Kr) ;","v":"40 MBq","a":"(Venticis) ; 40 MBq (Technegas).","h":"X. Mémo récapitulatif (post-it des notes)"}
 {"id":"poumon-01-z7294","f":"poumon-01","b":"Ventilation : 18 MBq/kg (Kr) ; 40 MBq (Venticis) ;","v":"40 MBq","a":"(Technegas).","h":"X. Mémo récapitulatif (post-it des notes)"}
@@ -7322,16 +7322,16 @@
 {"id":"poumon-02-z7322","f":"poumon-02","b":"Incidence annuelle :","v":"1 personne/1000","a":"dans le monde.","h":"2. Épidémiologie"}
 {"id":"poumon-02-z7323","f":"poumon-02","b":"Taux de mortalité de","v":"30 %","a":"dans les 3 mois suivant l'EP.","h":"2. Épidémiologie"}
 {"id":"poumon-02-z7324","f":"poumon-02","b":"Taux de mortalité abaissé à","v":"2 %","a":"sous traitement (importance du diagnostic précoce).","h":"2. Épidémiologie"}
-{"id":"poumon-02-z7325","f":"poumon-02","b":"Complique environ","v":"30 à 40 %","a":"des TVP et est fatale dans 25 % des cas sous traitement à vérifier : ≈ 25 % correspond plutôt à la mortalité de l'EP…","h":"2. Épidémiologie"}
-{"id":"poumon-02-z7326","f":"poumon-02","b":"Complique environ 30 à 40 % des TVP et est fatale dans","v":"25 %","a":"des cas sous traitement à vérifier : ≈ 25 % correspond plutôt à la mortalité de l'EP non traitée (sous traitement ≈ 2…","h":"2. Épidémiologie"}
+{"id":"poumon-02-z7325","f":"poumon-02","b":"Complique environ","v":"30 à 40 %","a":"des TVP et est fatale dans 25 % des cas en l'absence de traitement (≈ 2 % sous traitement).","h":"2. Épidémiologie"}
+{"id":"poumon-02-z7326","f":"poumon-02","b":"Complique environ 30 à 40 % des TVP et est fatale dans","v":"25 %","a":"des cas en l'absence de traitement (≈ 2 % sous traitement).","h":"2. Épidémiologie"}
 {"id":"poumon-02-z7327","f":"poumon-02","b":"Probabilité : faible =","v":"0–1","a":"; intermédiaire = 2 à 6 ; forte = ≥ 7 .","h":"1. Clinique — signes peu spécifiques"}
 {"id":"poumon-02-z7328","f":"poumon-02","b":"Probabilité : faible = 0–1 ; intermédiaire =","v":"2 à 6","a":"; forte = ≥ 7 .","h":"1. Clinique — signes peu spécifiques"}
 {"id":"poumon-02-z7329","f":"poumon-02","b":"Probabilité : faible = 0–1 ; intermédiaire = 2 à 6 ; forte =","v":"≥ 7","a":".","h":"1. Clinique — signes peu spécifiques"}
 {"id":"poumon-02-z7330","f":"poumon-02","b":"Probabilité : faible =","v":"0 à 3","a":"; intermédiaire = 4 à 10 ; forte = ≥ 11 .","h":"1. Clinique — signes peu spécifiques"}
 {"id":"poumon-02-z7331","f":"poumon-02","b":"Probabilité : faible = 0 à 3 ; intermédiaire =","v":"4 à 10","a":"; forte = ≥ 11 .","h":"1. Clinique — signes peu spécifiques"}
 {"id":"poumon-02-z7332","f":"poumon-02","b":"Probabilité : faible = 0 à 3 ; intermédiaire = 4 à 10 ; forte =","v":"≥ 11","a":".","h":"1. Clinique — signes peu spécifiques"}
-{"id":"poumon-02-z7333","f":"poumon-02","b":"Taux normal : seuil","v":"500 µg/mL","a":"à vérifier : seuil usuel 500 µg/L (= 500 ng/mL) ; cut-off ajusté à l'âge après 50 ans : VN = âge × 10.","h":"2. Biologie : D-dimères"}
-{"id":"poumon-02-z7334","f":"poumon-02","b":"Taux normal : seuil 500 µg/mL à vérifier : seuil usuel 500 µg/L (= 500 ng/mL) ; cut-off ajusté à l'âge après","v":"50 ans","a":": VN = âge × 10.","h":"2. Biologie : D-dimères"}
+{"id":"poumon-02-z7333","f":"poumon-02","b":"Taux normal : seuil","v":"500 µg/L","a":"(= 500 ng/mL) ; cut-off ajusté à l'âge après 50 ans : VN = âge × 10.","h":"2. Biologie : D-dimères"}
+{"id":"poumon-02-z7334","f":"poumon-02","b":"Taux normal : seuil 500 µg/L (= 500 ng/mL) ; cut-off ajusté à l'âge après","v":"50 ans","a":": VN = âge × 10.","h":"2. Biologie : D-dimères"}
 {"id":"poumon-02-z7335","f":"poumon-02","b":"Excellente sensibilité (","v":"97 %","a":"), faible spécificité.","h":"2. Biologie : D-dimères"}
 {"id":"poumon-02-z7336","f":"poumon-02","b":"VPN excellente (","v":"99,6 %","a":"), spécificité médiocre.","h":"2. Biologie : D-dimères"}
 {"id":"poumon-02-z7337","f":"poumon-02","b":"Ratio D-dimères/fibrinogène : si","v":"> 1000","a":"→ en faveur d'une EP.","h":"2. Biologie : D-dimères"}
@@ -7343,12 +7343,12 @@
 {"id":"poumon-02-z7343","f":"poumon-02","b":"Particules mieux calibrées (","v":"10 à 50 µm","a":") ; idéales pour l'étude des shunts D-G et de l'HTAP","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7344","f":"poumon-02","b":"Dispersion de taille","v":"10–100 µm","a":"(Ø moyen = 45 µm ) ; mal adaptés à l'étude des shunts D-G","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7345","f":"poumon-02","b":"Dispersion de taille 10–100 µm (Ø moyen =","v":"45 µm","a":") ; mal adaptés à l'étude des shunts D-G","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7346","f":"poumon-02","b":"","v":"100 à 150 µm","a":"à vérifier : les MAA mesurent habituellement 10–100 µm, aucune > 150 µm (cf. fiche précédente)","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7347","f":"poumon-02","b":"…solution de perchlorate de sodium à vérifier : il s'agit du pertechnétate de sodium ( 99m TcO 4 − ) dans un flacon contenant le MAA « plasmatique » ; agitation pendant","v":"2 min","a":"; repos 15 min ; temps de préparation global 20 min","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7348","f":"poumon-02","b":"…perchlorate de sodium à vérifier : il s'agit du pertechnétate de sodium ( 99m TcO 4 − ) dans un flacon contenant le MAA « plasmatique » ; agitation pendant 2 min ; repos","v":"15 min","a":"; temps de préparation global 20 min","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7349","f":"poumon-02","b":"…s'agit du pertechnétate de sodium ( 99m TcO 4 − ) dans un flacon contenant le MAA « plasmatique » ; agitation pendant 2 min ; repos 15 min ; temps de préparation global","v":"20 min","a":"","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7350","f":"poumon-02","b":"10 à 100 mCi dans 1 à 10 cc de solution de « perchlorate » de Na + dans un flacon contenant le MAA « plasmatique » ; agitation ; repos","v":"5 min","a":"; temps de préparation = 10 min","h":"A. Scintigraphie de perfusion"}
-{"id":"poumon-02-z7351","f":"poumon-02","b":"10 à 100 mCi dans 1 à 10 cc de solution de « perchlorate » de Na + dans un flacon contenant le MAA « plasmatique » ; agitation ; repos 5 min ; temps de préparation =","v":"10 min","a":"","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7346","f":"poumon-02","b":"","v":"10–100 µm","a":", aucune particule > 150 µm (« 100 à 150 µm » dans les notes : ce sont vraisemblablement les bornes de contrôle)","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7347","f":"poumon-02","b":"…solution de pertechnétate (99mTc) de sodium dans un flacon contenant le MAA « plasmatique » ; agitation pendant","v":"2 min","a":"; repos 15 min ; temps de préparation global 20 min","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7348","f":"poumon-02","b":"…pertechnétate (99mTc) de sodium dans un flacon contenant le MAA « plasmatique » ; agitation pendant 2 min ; repos","v":"15 min","a":"; temps de préparation global 20 min","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7349","f":"poumon-02","b":"…solution de pertechnétate (99mTc) de sodium dans un flacon contenant le MAA « plasmatique » ; agitation pendant 2 min ; repos 15 min ; temps de préparation global","v":"20 min","a":"","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7350","f":"poumon-02","b":"10 à 100 mCi dans 1 à 10 cc de solution de pertechnétate (99mTc) de sodium dans un flacon contenant le MAA « plasmatique » ; agitation ; repos","v":"5 min","a":"; temps de préparation = 10 min","h":"A. Scintigraphie de perfusion"}
+{"id":"poumon-02-z7351","f":"poumon-02","b":"10 à 100 mCi dans 1 à 10 cc de solution de pertechnétate (99mTc) de sodium dans un flacon contenant le MAA « plasmatique » ; agitation ; repos 5 min ; temps de préparation =","v":"10 min","a":"","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7352","f":"poumon-02","b":"Injection IV (patient en DD, après plusieurs cycles de respiration profonde) de","v":"0,5 à 2 MBq/kg","a":"de 99m Tc-MAA, soit 1 à 5 mCi .","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7353","f":"poumon-02","b":"Injection IV (patient en DD, après plusieurs cycles de respiration profonde) de 0,5 à 2 MBq/kg de 99m Tc-MAA, soit","v":"1 à 5 mCi","a":".","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7354","f":"poumon-02","b":"Nombre de particules :","v":"200 000 à 700 000","a":"(pas moins de 60 000 particules → risque d'hétérogénéité des images).","h":"A. Scintigraphie de perfusion"}
@@ -7367,7 +7367,7 @@
 {"id":"poumon-02-z7367","f":"poumon-02","b":"reconstruction itérative avec un faible nombre d'itérations pour diminuer le BDF : OSEM avec 2 itérations et","v":"8 sous-ensembles","a":";","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7368","f":"poumon-02","b":"CT = γ-caméra hybride : matrice","v":"512 × 512","a":"; tension ; ampérage ; pitch.","h":"A. Scintigraphie de perfusion"}
 {"id":"poumon-02-z7369","f":"poumon-02","b":"Aérosol de DTPA/colloïde marqué au 99m Tc ; taille =","v":"0,9 µm","a":"","h":"B. Scintigraphie de ventilation"}
-{"id":"poumon-02-z7370","f":"poumon-02","b":"Dispersion ultrafine de carbone piégeant le 99m Tc (","v":"30–60 µm","a":"à vérifier : particules nanométriques, ≈ 30–60 nm )","h":"B. Scintigraphie de ventilation"}
+{"id":"poumon-02-z7370","f":"poumon-02","b":"Dispersion ultrafine de carbone piégeant le 99m Tc (","v":"30–60 nm","a":")","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7371","f":"poumon-02","b":"Origine : 81 Rb ; période =","v":"13 s","a":"; émission γ = 190 keV ; transition isomérique","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7372","f":"poumon-02","b":"Origine : 81 Rb ; période = 13 s ; émission γ =","v":"190 keV","a":"; transition isomérique","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7373","f":"poumon-02","b":"Fission de l' 235 U ; période","v":"5 jours","a":"; émission mixte : β⁻ 347 keV , γ 81 keV","h":"B. Scintigraphie de ventilation"}
@@ -7390,8 +7390,8 @@
 {"id":"poumon-02-z7390","f":"poumon-02","b":"…BEHR ; matrice 256 × 256 ; acquisition statique multi-incidences ; pré-coups = 250 à 300 kcoups/image ; possibilité de SPECT : 64 projections , 15 s/projection , matrice","v":"128 × 128","a":", avec filtre peu lissant","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7391","f":"poumon-02","b":"γ-caméra mono- ou multitête ; collimateur parallèle BEHR ; matrice","v":"128 × 128","a":"; acquisition dynamique de 5 à 10 min ; incidence postérieure","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7392","f":"poumon-02","b":"γ-caméra mono- ou multitête ; collimateur parallèle BEHR ; matrice 128 × 128 ; acquisition dynamique de","v":"5 à 10 min","a":"; incidence postérieure","h":"B. Scintigraphie de ventilation"}
-{"id":"poumon-02-z7393","f":"poumon-02","b":"","v":"0,017","a":"à vérifier : valeur CIPR usuelle (adulte) ≈ 0,011 mSv/MBq","h":"B. Scintigraphie de ventilation"}
-{"id":"poumon-02-z7394","f":"poumon-02","b":"Rein :","v":"0,047","a":"à vérifier : l'organe critique du DTPA est habituellement la paroi vésicale","h":"B. Scintigraphie de ventilation"}
+{"id":"poumon-02-z7393","f":"poumon-02","b":"","v":"0,011","a":"(adulte, CIPR 80 et 128 ; « 0,017 » dans les notes)","h":"B. Scintigraphie de ventilation"}
+{"id":"poumon-02-z7394","f":"poumon-02","b":"Paroi vésicale (organe critique ; « rein » dans les notes) :","v":"0,047","a":"","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7395","f":"poumon-02","b":"","v":"0,0007","a":"à vérifier : valeur CIPR usuelle ≈ 0,000027 mSv/MBq (= 0,027 µSv/MBq, cf. fiche précédente)","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7396","f":"poumon-02","b":"Ces activités permettent d'obtenir une très faible irradiation corporelle (","v":"≈ 2,5 mSv","a":"pour 120 MBq de MAA et 30 MBq de Technegas).","h":"B. Scintigraphie de ventilation"}
 {"id":"poumon-02-z7397","f":"poumon-02","b":"Ces activités permettent d'obtenir une très faible irradiation corporelle ( ≈ 2,5 mSv pour","v":"120 MBq","a":"de MAA et 30 MBq de Technegas).","h":"B. Scintigraphie de ventilation"}
@@ -7424,8 +7424,8 @@
 {"id":"poumon-02-z7424","f":"poumon-02","b":"Dosage des D-dimères :","v":"< 500 µg/L","a":"→ pas de traitement ; > 500 µg/L → écho-doppler veineux des MI (NB : avant la scintigraphie).","h":"Embolie pulmonaire chez la femme enceinte"}
 {"id":"poumon-02-z7425","f":"poumon-02","b":"Dosage des D-dimères : < 500 µg/L → pas de traitement ;","v":"> 500 µg/L","a":"→ écho-doppler veineux des MI (NB : avant la scintigraphie).","h":"Embolie pulmonaire chez la femme enceinte"}
 {"id":"poumon-02-z7426","f":"poumon-02","b":"Les performances diagnostiques de la SP Q/V sont proches de celles de l'angioscanner, avec une dosimétrie nettement plus favorable : dose délivrée au fœtus","v":"0,06 à 0,9 mGy","a":"(0,06–0,09 mGy plus haut dans les notes).","h":"Embolie pulmonaire chez la femme enceinte"}
-{"id":"poumon-03-z7427","f":"poumon-03","b":"HTAP = PAPm","v":"≥ 25 mmHg","a":"au cathétérisme droit (VN 14 ± 3 mmHg ).","h":""}
-{"id":"poumon-03-z7428","f":"poumon-03","b":"HTAP = PAPm ≥ 25 mmHg au cathétérisme droit (VN","v":"14 ± 3 mmHg","a":").","h":""}
+{"id":"poumon-03-z7427","f":"poumon-03","b":"HTAP = PAPm","v":"> 20 mmHg","a":"au cathétérisme droit (ESC/ERS 2022 ; ≥ 25 mmHg dans l'ancienne définition ; VN 14 ± 3 mmHg ).","h":""}
+{"id":"poumon-03-z7428","f":"poumon-03","b":"HTAP = PAPm > 20 mmHg au cathétérisme droit (ESC/ERS 2022 ; VN","v":"14 ± 3 mmHg","a":").","h":""}
 {"id":"poumon-03-z7429","f":"poumon-03","b":"HTAP post-embolique chronique : scintigraphie V/P = examen clé (Se","v":"90–100 %","a":", Sp 94–100 % ) vs angioscanner (Se 51 % , Sp 99 % ) ; défects à bords moins tranchés, ventilation normale.","h":""}
 {"id":"poumon-03-z7430","f":"poumon-03","b":"HTAP post-embolique chronique : scintigraphie V/P = examen clé (Se 90–100 % , Sp","v":"94–100 %","a":") vs angioscanner (Se 51 % , Sp 99 % ) ; défects à bords moins tranchés, ventilation normale.","h":""}
 {"id":"poumon-03-z7431","f":"poumon-03","b":"HTAP post-embolique chronique : scintigraphie V/P = examen clé (Se 90–100 % , Sp 94–100 % ) vs angioscanner (Se","v":"51 %","a":", Sp 99 % ) ; défects à bords moins tranchés, ventilation normale.","h":""}
@@ -7442,10 +7442,10 @@
 {"id":"poumon-03-z7442","f":"poumon-03","b":"TEP-FDG du nodule : Se","v":"95 %","a":", Sp 86 % ; faux négatifs : < 10 mm , faible avidité (mucineux), lésions mobiles ; faux positifs : granulomatoses,…","h":""}
 {"id":"poumon-03-z7443","f":"poumon-03","b":"TEP-FDG du nodule : Se 95 % , Sp","v":"86 %","a":"; faux négatifs : < 10 mm , faible avidité (mucineux), lésions mobiles ; faux positifs : granulomatoses, sarcoïdose.","h":""}
 {"id":"poumon-03-z7444","f":"poumon-03","b":"TEP-FDG du nodule : Se 95 % , Sp 86 % ; faux négatifs : <","v":"10 mm","a":", faible avidité (mucineux), lésions mobiles ; faux positifs : granulomatoses, sarcoïdose.","h":""}
-{"id":"poumon-03-z7445","f":"poumon-03","b":"L' hypertension artérielle pulmonaire se caractérise par une PAP moyenne au repos","v":"≥ 25 mmHg","a":"lors d'un cathétérisme cardiaque droit (VN = 14 ± 3 mmHg ). à vérifier : seuil abaissé à PAPm > 20 mmHg depuis les…","h":"A. Bilan étiologique d'une HTAP"}
-{"id":"poumon-03-z7446","f":"poumon-03","b":"L' hypertension artérielle pulmonaire se caractérise par une PAP moyenne au repos ≥ 25 mmHg lors d'un cathétérisme cardiaque droit (VN =","v":"14 ± 3 mmHg","a":"). à vérifier : seuil abaissé à PAPm > 20 mmHg depuis les recommandations ESC/ERS 2022","h":"A. Bilan étiologique d'une HTAP"}
-{"id":"poumon-03-z7447","f":"poumon-03","b":"Diagnostic confirmé par le cathétérisme cardiaque droit : PAPm","v":"≥ 25 mmHg","a":".","h":"A. Bilan étiologique d'une HTAP"}
-{"id":"poumon-03-z7448","f":"poumon-03","b":"Définition : PAPm","v":"≥ 25 mmHg","a":"faisant suite à la persistance et à l'organisation fibreuse du caillot après un ou plusieurs épisodes d'EP.","h":"A. Bilan étiologique d'une HTAP"}
+{"id":"poumon-03-z7445","f":"poumon-03","b":"L' hypertension artérielle pulmonaire se caractérise par une PAP moyenne au repos","v":"> 20 mmHg","a":"lors d'un cathétérisme cardiaque droit (ESC/ERS 2022 ; ≥ 25 mmHg dans l'ancienne définition ; VN = 14 ± 3 mmHg ).","h":"A. Bilan étiologique d'une HTAP"}
+{"id":"poumon-03-z7446","f":"poumon-03","b":"L' hypertension artérielle pulmonaire se caractérise par une PAP moyenne au repos > 20 mmHg lors d'un cathétérisme cardiaque droit (VN =","v":"14 ± 3 mmHg","a":").","h":"A. Bilan étiologique d'une HTAP"}
+{"id":"poumon-03-z7447","f":"poumon-03","b":"Diagnostic confirmé par le cathétérisme cardiaque droit : PAPm","v":"> 20 mmHg","a":".","h":"A. Bilan étiologique d'une HTAP"}
+{"id":"poumon-03-z7448","f":"poumon-03","b":"Définition : PAPm","v":"> 20 mmHg","a":"faisant suite à la persistance et à l'organisation fibreuse du caillot après un ou plusieurs épisodes d'EP.","h":"A. Bilan étiologique d'une HTAP"}
 {"id":"poumon-03-z7449","f":"poumon-03","b":"Examen clé pour le diagnostic d'une origine embolique de l'HTAP ; Se =","v":"90–100 %","a":"; Sp = 94–100 %","h":"A. Bilan étiologique d'une HTAP"}
 {"id":"poumon-03-z7450","f":"poumon-03","b":"Examen clé pour le diagnostic d'une origine embolique de l'HTAP ; Se = 90–100 % ; Sp =","v":"94–100 %","a":"","h":"A. Bilan étiologique d'une HTAP"}
 {"id":"poumon-03-z7451","f":"poumon-03","b":"Performance moindre par rapport à la SP V/P ; Se =","v":"51 %","a":"; Sp = 99 %","h":"A. Bilan étiologique d'une HTAP"}
@@ -8634,7 +8634,7 @@
 {"id":"tne-01-z8634","f":"tne-01","b":"TEP 68 Ga-DOTA supérieure à l'Octreoscan : affinité, sensibilité, résolution, quantification, changement thérapeutique (","v":"32 %","a":"), RIV et dosimétrie ; sensibilité Ga-DOTA 90–80 % → PRRT.","h":""}
 {"id":"tne-01-z8635","f":"tne-01","b":"TEP 68 Ga-DOTA supérieure à l'Octreoscan : affinité, sensibilité, résolution, quantification, changement thérapeutique ( 32 % ), RIV et dosimétrie ; sensibilité Ga-DOTA","v":"90–80 %","a":"→ PRRT.","h":""}
 {"id":"tne-01-z8636","f":"tne-01","b":"FDOPA : carcinoïde grêlique sérotoninergique, insulinome ; carbidopa","v":"1 h","a":"avant la FDOPA.","h":""}
-{"id":"tne-01-z8637","f":"tne-01","b":"Mismatch « flip-flop » FDG(+) / SMS(−) : se méfier avant de traiter par RIV ; DOTA SUV >","v":"15","a":"→ mauvais pronostic à vérifier : une SUV élevée en TEP DOTA est habituellement associée à un meilleur pronostic .","h":""}
+{"id":"tne-01-z8637","f":"tne-01","b":"Mismatch « flip-flop » FDG(+) / SMS(−) : se méfier avant de traiter par RIV ; DOTA SUV >","v":"15","a":"→ mauvais pronostic (mention des notes ; une SUV élevée en TEP DOTA est en fait associée à un meilleur pronostic et à une meilleure réponse à la RIV).","h":""}
 {"id":"tne-01-z8638","f":"tne-01","b":"TEP : FDOPA – FDA (fluorodopamine) – FDG ; 68 Ga-DOTA =","v":"90–80 %","a":"→ PRRT","h":"Plan type de réponse"}
 {"id":"tne-01-z8639","f":"tne-01","b":"Survie à 5 ans :","v":"80 %","a":"– 20 % si M1.","h":"I. Généralités"}
 {"id":"tne-01-z8640","f":"tne-01","b":"Survie à 5 ans : 80 % –","v":"20 %","a":"si M1.","h":"I. Généralités"}
@@ -8644,8 +8644,8 @@
 {"id":"tne-01-z8644","f":"tne-01","b":"Pentétréotide = Octreoscan ; affinité SSTR2 +++, SSTR3 +, SSTR5 + ; images à","v":"4 h – 24 h","a":"+ TEMP/TDM","h":"II. Radiopharmaceutiques des récepteurs de la somatostatine"}
 {"id":"tne-01-z8645","f":"tne-01","b":"Changement thérapeutique (","v":"32 %","a":").","h":"1. TEP DOTA vs Octréoscan : supériorité de la TEP DOTA"}
 {"id":"tne-01-z8646","f":"tne-01","b":"Carbidopa","v":"1 h","a":"avant la FDOPA.","h":"2. TEP FDOPA"}
-{"id":"tne-01-z8647","f":"tne-01","b":"64 Cu-DOTATATE (T½ =","v":"14 h","a":"→ rapport signal/bruit de fond ↑). à vérifier : T½ du 64 Cu ≈ 12,7 h","h":"V. Perspectives"}
-{"id":"tne-01-z8648","f":"tne-01","b":"DOTA : SUV >","v":"15","a":"→ mauvais pronostic à vérifier : une SUV élevée en TEP DOTA (forte densité de SSTR) est habituellement associée à un…","h":"V. Perspectives"}
+{"id":"tne-01-z8647","f":"tne-01","b":"64 Cu-DOTATATE (T½ =","v":"12,7 h","a":"→ rapport signal/bruit de fond ↑).","h":"V. Perspectives"}
+{"id":"tne-01-z8648","f":"tne-01","b":"DOTA : SUV >","v":"15","a":"→ mauvais pronostic (mention des notes ; une SUV élevée en TEP DOTA, reflet d'une forte densité de SSTR, est en fait associée à un meilleur pronostic et à une meilleure réponse à la RIV).","h":"V. Perspectives"}
 {"id":"tne-02-z8649","f":"tne-02","b":"Neuroblastome : haut grade, enfant <","v":"5 ans","a":"; 70 % abdominal, 8–20 % thoracique ; métastases synchrones os, foie.","h":""}
 {"id":"tne-02-z8650","f":"tne-02","b":"Neuroblastome : haut grade, enfant < 5 ans ;","v":"70 %","a":"abdominal, 8–20 % thoracique ; métastases synchrones os, foie.","h":""}
 {"id":"tne-02-z8651","f":"tne-02","b":"Neuroblastome : haut grade, enfant < 5 ans ; 70 % abdominal,","v":"8–20 %","a":"thoracique ; métastases synchrones os, foie.","h":""}
@@ -8735,13 +8735,13 @@
 {"id":"tne-05-z8735","f":"tne-05","b":"Marqueurs : CgA Se 86 % / Sp","v":"66 %","a":"(faux ⊕ : IPP, insuffisance rénale, gastrite atrophique) ; 5-HIAA urinaire des 24 h Se 35 % / Sp 88 % ; NSE pour les…","h":""}
 {"id":"tne-05-z8736","f":"tne-05","b":"Marqueurs : CgA Se 86 % / Sp 66 % (faux ⊕ : IPP, insuffisance rénale, gastrite atrophique) ; 5-HIAA urinaire des 24 h Se","v":"35 %","a":"/ Sp 88 % ; NSE pour les TNE peu différenciées.","h":""}
 {"id":"tne-05-z8737","f":"tne-05","b":"Marqueurs : CgA Se 86 % / Sp 66 % (faux ⊕ : IPP, insuffisance rénale, gastrite atrophique) ; 5-HIAA urinaire des 24 h Se 35 % / Sp","v":"88 %","a":"; NSE pour les TNE peu différenciées.","h":""}
-{"id":"tne-05-z8738","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ","v":"172 et 247 keV","a":", T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8739","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½","v":"2,8 j","a":", 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8740","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½ 2,8 j ,","v":"110–220 MBq","a":", 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8741","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½ 2,8 j , 110–220 MBq ,","v":"20 mSv","a":"; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8742","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd)","v":"370–740 MBq","a":", 4,2 mSv , TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8743","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq ,","v":"4,2 mSv","a":", TEMP-TDM à 4 h .","h":""}
-{"id":"tne-05-z8744","f":"tne-05","b":"…: 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 172 et 247 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à","v":"4 h","a":".","h":""}
+{"id":"tne-05-z8738","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ","v":"171 et 245 keV","a":", T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8739","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½","v":"2,8 j","a":", 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8740","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½ 2,8 j ,","v":"110–220 MBq","a":", 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8741","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½ 2,8 j , 110–220 MBq ,","v":"20 mSv","a":"; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8742","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd)","v":"370–740 MBq","a":", 4,2 mSv , TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8743","f":"tne-05","b":"SRS : 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq ,","v":"4,2 mSv","a":", TEMP-TDM à 4 h .","h":""}
+{"id":"tne-05-z8744","f":"tne-05","b":"…: 111 In-pentétréotide (Octréoscan, SSTR2 > 5), γ 171 et 245 keV , T½ 2,8 j , 110–220 MBq , 20 mSv ; 99m Tc-EDDA/HYNIC-TOC (Tektrotyd) 370–740 MBq , 4,2 mSv , TEMP-TDM à","v":"4 h","a":".","h":""}
 {"id":"tne-05-z8745","f":"tne-05","b":"TEP 68 Ga-DOTA-TOC/TATE/NOC : Se","v":"93 %","a":", Sp 95 % ; 2 MBq/kg , patient non à jeun, acquisition 45 min–1 h , 3 mSv ; supérieure à la SRS (résolution, affinité…","h":""}
 {"id":"tne-05-z8746","f":"tne-05","b":"TEP 68 Ga-DOTA-TOC/TATE/NOC : Se 93 % , Sp","v":"95 %","a":"; 2 MBq/kg , patient non à jeun, acquisition 45 min–1 h , 3 mSv ; supérieure à la SRS (résolution, affinité SSTR2,…","h":""}
 {"id":"tne-05-z8747","f":"tne-05","b":"TEP 68 Ga-DOTA-TOC/TATE/NOC : Se 93 % , Sp 95 % ;","v":"2 MBq/kg","a":", patient non à jeun, acquisition 45 min–1 h , 3 mSv ; supérieure à la SRS (résolution, affinité SSTR2, SUVmax).","h":""}
@@ -8766,10 +8766,10 @@
 {"id":"tne-05-z8766","f":"tne-05","b":"Écho-endoscopie : Se = 82 % , Sp =","v":"95 %","a":". Investigation de choix pour localiser les TNE gastriques, duodénales, colorectales et de l'iléon terminal.","h":"VII. Imagerie morphologique"}
 {"id":"tne-05-z8767","f":"tne-05","b":"appendicectomie : si tumeur >","v":"1 cm","a":"+ séreuse ⊕.","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
 {"id":"tne-05-z8768","f":"tne-05","b":"Délai de","v":"6–8 semaines","a":"après la chirurgie (éviter la fixation au niveau du site opératoire).","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
-{"id":"tne-05-z8769","f":"tne-05","b":"γ =","v":"172 keV (90 %)","a":"et 247 keV (94 %) ; X = 23 keV (68 %) ; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
-{"id":"tne-05-z8770","f":"tne-05","b":"γ = 172 keV (90 %) et","v":"247 keV (94 %)","a":"; X = 23 keV (68 %) ; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
-{"id":"tne-05-z8771","f":"tne-05","b":"γ = 172 keV (90 %) et 247 keV (94 %) ; X =","v":"23 keV (68 %)","a":"; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
-{"id":"tne-05-z8772","f":"tne-05","b":"γ = 172 keV (90 %) et 247 keV (94 %) ; X = 23 keV (68 %) ; e⁻ =","v":"3 keV","a":".","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
+{"id":"tne-05-z8769","f":"tne-05","b":"γ =","v":"171 keV (91 %)","a":"et 245 keV (94 %) ; X = 23 keV (68 %) ; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
+{"id":"tne-05-z8770","f":"tne-05","b":"γ = 171 keV (91 %) et","v":"245 keV (94 %)","a":"; X = 23 keV (68 %) ; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
+{"id":"tne-05-z8771","f":"tne-05","b":"γ = 171 keV (91 %) et 245 keV (94 %) ; X =","v":"23 keV (68 %)","a":"; e⁻ = 3 keV .","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
+{"id":"tne-05-z8772","f":"tne-05","b":"γ = 171 keV (91 %) et 245 keV (94 %) ; X = 23 keV (68 %) ; e⁻ =","v":"3 keV","a":".","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
 {"id":"tne-05-z8773","f":"tne-05","b":"laisser reposer","v":"30 min","a":", sans [agiter ?] ;","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
 {"id":"tne-05-z8774","f":"tne-05","b":"contrôle qualité : PRC >","v":"90 %","a":".","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
 {"id":"tne-05-z8775","f":"tne-05","b":"Ajouter","v":"1 ml","a":"d'eau pour préparation injectable au flacon II (EDDA).","h":"1. Scintigraphie des récepteurs de la somatostatine (SRS)"}
@@ -8849,7 +8849,7 @@
 {"id":"tne-05-z8849","f":"tne-05","b":"Paramètres du CT (TDM) (complétés p. 29) : 1. tension 120 kV ; 2. ampérage 80 mA ; 3. pitch 1,5 ; 4. coupe 0,5 ; 5. matrice","v":"512 × 512","a":".","h":"Indications"}
 {"id":"tne-05-z8850","f":"tne-05","b":"CE (corps entier) :","v":"1024 × 256 × 16","a":".","h":"Indications"}
 {"id":"tne-05-z8851","f":"tne-05","b":"Analogues froids de la SMS : dans les TNE peu évolutives sécrétantes → ↓ effets périphériques des hormones sécrétées ; réponse symptomatique dans","v":"70 %","a":"; amélioration significative de la qualité de vie.","h":"Indications"}
-{"id":"tne-05-z8852","f":"tne-05","b":"TNE de grade 3 ou Ki67 >","v":"10 %","a":"","h":"XII. Stratégie diagnostique"}
+{"id":"tne-05-z8852","f":"tne-05","b":"FDG en complément de l'imagerie SSTR (valeur pronostique) pour une TNE G2 à Ki67 >","v":"10 %","a":"","h":"XII. Stratégie diagnostique"}
 {"id":"tne-05-z8853","f":"tne-05","b":"FDG : valeur pronostique ; peut être ⊕ même si Ki67 <","v":"10 %","a":"→ mismatch « flip-flop » (FDG ⊕ / SRS ⊖).","h":"XII. Stratégie diagnostique"}
 {"id":"tne-05-z8854","f":"tne-05","b":"Si CTC [calcitonine] >","v":"150 ng/L","a":": FDOPA > FDG > SRS et MIBG","h":"XII. Stratégie diagnostique"}
 {"id":"tne-05-z8855","f":"tne-05","b":"Dosimétrie :","v":"3 vs 5","a":"[mSv ?].","h":"5. Supériorité de la TEP 68 Ga-DOTA sur la SRS"}
@@ -8860,7 +8860,7 @@
 {"id":"tne-06-z8860","f":"tne-06","b":"90 Y : β⁻ 2,27 MeV , parcours 12 mm , T½ 64 h ; 177 Lu : β⁻ 497 keV , γ","v":"113 et 208 keV","a":"(imagerie), parcours 2 mm , T½ 6,7 j .","h":""}
 {"id":"tne-06-z8861","f":"tne-06","b":"90 Y : β⁻ 2,27 MeV , parcours 12 mm , T½ 64 h ; 177 Lu : β⁻ 497 keV , γ 113 et 208 keV (imagerie), parcours","v":"2 mm","a":", T½ 6,7 j .","h":""}
 {"id":"tne-06-z8862","f":"tne-06","b":"90 Y : β⁻ 2,27 MeV , parcours 12 mm , T½ 64 h ; 177 Lu : β⁻ 497 keV , γ 113 et 208 keV (imagerie), parcours 2 mm , T½","v":"6,7 j","a":".","h":""}
-{"id":"tne-06-z8863","f":"tne-06","b":"177 Lu-DOTATATE (Lutathera®) : TNE bien différenciées du midgut métastatiques ou inopérables, SSTR2 ⊕, Ki67 <","v":"20 %","a":", progressives ; fixation tumorale > foie (Krenning ≥ 2 selon les notes).","h":""}
+{"id":"tne-06-z8863","f":"tne-06","b":"177 Lu-DOTATATE (Lutathera®) : TNE bien différenciées du midgut métastatiques ou inopérables, SSTR2 ⊕, Ki67 <","v":"20 %","a":", progressives ; fixation tumorale ≥ foie (Krenning ≥ 2).","h":""}
 {"id":"tne-06-z8864","f":"tne-06","b":"Protocole :","v":"7,4 GBq (200 mCi)","a":"× 4 cycles à 6–12 semaines ; arrêt des analogues LP 6 semaines avant ; acides aminés 25 g en 4 h (néphroprotection) ;…","h":""}
 {"id":"tne-06-z8865","f":"tne-06","b":"Protocole : 7,4 GBq (200 mCi) ×","v":"4 cycles","a":"à 6–12 semaines ; arrêt des analogues LP 6 semaines avant ; acides aminés 25 g en 4 h (néphroprotection) ; antiémétique.","h":""}
 {"id":"tne-06-z8866","f":"tne-06","b":"Protocole : 7,4 GBq (200 mCi) × 4 cycles à","v":"6–12 semaines","a":"; arrêt des analogues LP 6 semaines avant ; acides aminés 25 g en 4 h (néphroprotection) ; antiémétique.","h":""}
@@ -8877,10 +8877,10 @@
 {"id":"tne-06-z8877","f":"tne-06","b":"Efficacité : SSP 30 mois , contrôle tumoral 90 % (réponse objective","v":"20–40 %","a":", stabilisation 50–70 % ).","h":""}
 {"id":"tne-06-z8878","f":"tne-06","b":"Efficacité : SSP 30 mois , contrôle tumoral 90 % (réponse objective 20–40 % , stabilisation","v":"50–70 %","a":").","h":""}
 {"id":"tne-06-z8879","f":"tne-06","b":"CI : insuffisance cardiaque, insuffisance rénale, insuffisance hépatique, espérance de vie <","v":"3 mois","a":", aplasie, grossesse, allaitement.","h":"III. Les analogues de la somatostatine utilisés pour la RIV"}
-{"id":"tne-06-z8880","f":"tne-06","b":"X →","v":"25 keV","a":"γ → 245 keV – 173 keV e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
-{"id":"tne-06-z8881","f":"tne-06","b":"X → 25 keV γ →","v":"245 keV","a":"– 173 keV e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
-{"id":"tne-06-z8882","f":"tne-06","b":"X → 25 keV γ → 245 keV –","v":"173 keV","a":"e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
-{"id":"tne-06-z8883","f":"tne-06","b":"X → 25 keV γ → 245 keV – 173 keV e⁻ Auger →","v":"3 keV","a":"? (19 keV ?)","h":"IV. Radionucléides"}
+{"id":"tne-06-z8880","f":"tne-06","b":"X →","v":"23 et 26 keV","a":"γ → 245 keV – 171 keV e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
+{"id":"tne-06-z8881","f":"tne-06","b":"X → 23 et 26 keV γ →","v":"245 keV","a":"– 171 keV e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
+{"id":"tne-06-z8882","f":"tne-06","b":"X → 23 et 26 keV γ → 245 keV –","v":"171 keV","a":"e⁻ Auger → 3 keV ? (19 keV ?)","h":"IV. Radionucléides"}
+{"id":"tne-06-z8883","f":"tne-06","b":"X → 23 et 26 keV γ → 245 keV – 171 keV e⁻ Auger →","v":"3 keV","a":"? (19 keV ?)","h":"IV. Radionucléides"}
 {"id":"tne-06-z8884","f":"tne-06","b":"2,8 jours (","v":"67 h","a":")","h":"IV. Radionucléides"}
 {"id":"tne-06-z8885","f":"tne-06","b":"","v":"12 mm","a":"(lésion centimétrique)","h":"IV. Radionucléides"}
 {"id":"tne-06-z8886","f":"tne-06","b":"2,7 jours (","v":"64 h","a":")","h":"IV. Radionucléides"}
@@ -9824,7 +9824,7 @@
 {"id":"prostate-01-z9824","f":"prostate-01","b":"SO : 8–10 MBq/kg 99m Tc-HMDP, images à","v":"2–4 h","a":"; indiquée si risque intermédiaire/élevé ; positivité prédite par PSA ≥ 20 et Gleason ≥ 7 .","h":""}
 {"id":"prostate-01-z9825","f":"prostate-01","b":"SO : 8–10 MBq/kg 99m Tc-HMDP, images à 2–4 h ; indiquée si risque intermédiaire/élevé ; positivité prédite par PSA ≥","v":"20","a":"et Gleason ≥ 7 .","h":""}
 {"id":"prostate-01-z9826","f":"prostate-01","b":"SO : 8–10 MBq/kg 99m Tc-HMDP, images à 2–4 h ; indiquée si risque intermédiaire/élevé ; positivité prédite par PSA ≥ 20 et Gleason ≥","v":"7","a":".","h":""}
-{"id":"prostate-01-z9827","f":"prostate-01","b":"ProstaScint ( 111 In-capromab pendétide, Ac anti-PSMA) :","v":"5–6 mCi","a":", images à J4, pics 173 et 245 keV ; Se et Sp ↓↓.","h":""}
+{"id":"prostate-01-z9827","f":"prostate-01","b":"ProstaScint ( 111 In-capromab pendétide, Ac anti-PSMA) :","v":"5–6 mCi","a":", images à J4, pics 171 et 245 keV ; Se et Sp ↓↓.","h":""}
 {"id":"prostate-01-z9828","f":"prostate-01","b":"Ganglion sentinelle :","v":"100 MBq","a":"99m Tc-Nanocis/lobe à J−1, SPECT/CT à 2 h, sonde γ cœlioscopique à J0.","h":""}
 {"id":"prostate-01-z9829","f":"prostate-01","b":"TEP 18 F-choline : jeûne","v":"4 h","a":", furosémide 20 mg, 2–4 MBq/kg ; indication principale = récidive biochimique ; FP : inflammation, adénome…","h":""}
 {"id":"prostate-01-z9830","f":"prostate-01","b":"TEP 18 F-choline : jeûne 4 h , furosémide 20 mg,","v":"2–4 MBq/kg","a":"; indication principale = récidive biochimique ; FP : inflammation, adénome parathyroïdien.","h":""}
@@ -9870,15 +9870,15 @@
 {"id":"prostate-01-z9870","f":"prostate-01","b":"γ-caméra hybride ;","v":"512 × 512","a":"; 80 mA ; 120 kV","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9871","f":"prostate-01","b":"γ-caméra hybride ; 512 × 512 ;","v":"80 mA","a":"; 120 kV","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9872","f":"prostate-01","b":"γ-caméra hybride ; 512 × 512 ; 80 mA ;","v":"120 kV","a":"","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9873","f":"prostate-01","b":"111 In : produit au cyclotron = bombardement protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T =","v":"67 h","a":"; émissions γ = 173 et 245 keV à vérifier : valeur usuelle 171 et 245 keV ; X = 23 keV ; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9874","f":"prostate-01","b":"111 In : produit au cyclotron = bombardement protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ =","v":"173 et 245 keV","a":"à vérifier : valeur usuelle 171 et 245 keV ; X = 23 keV ; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9875","f":"prostate-01","b":"…protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ = 173 et 245 keV à vérifier : valeur usuelle 171 et 245 keV ; X =","v":"23 keV","a":"; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9876","f":"prostate-01","b":"…stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ = 173 et 245 keV à vérifier : valeur usuelle 171 et 245 keV ; X = 23 keV ; e⁻ Auger =","v":"3 keV","a":".","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9873","f":"prostate-01","b":"111 In : produit au cyclotron = bombardement protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T =","v":"67 h","a":"; émissions γ = 171 et 245 keV ; X = 23 keV ; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9874","f":"prostate-01","b":"111 In : produit au cyclotron = bombardement protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ =","v":"171 et 245 keV","a":"; X = 23 keV ; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9875","f":"prostate-01","b":"…protonique de cadmium stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ = 171 et 245 keV ; X =","v":"23 keV","a":"; e⁻ Auger = 3 keV .","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9876","f":"prostate-01","b":"…stable 112 Cd ; décroissance par capture électronique ; T = 67 h ; émissions γ = 171 et 245 keV ; X = 23 keV ; e⁻ Auger =","v":"3 keV","a":".","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9877","f":"prostate-01","b":"Injection de","v":"5 à 6 mCi","a":"de 111 In-ProstaScint en IV.","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9878","f":"prostate-01","b":"Acquisition des images à","v":"J4","a":"post-injection.","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9879","f":"prostate-01","b":"BCE : matrice","v":"1024 × 256","a":".","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9880","f":"prostate-01","b":"Spectrométrie : 2 pics →","v":"173 et 245 keV","a":", fenêtre de 20 % .","h":"A. Volet diagnostique"}
-{"id":"prostate-01-z9881","f":"prostate-01","b":"Spectrométrie : 2 pics → 173 et 245 keV , fenêtre de","v":"20 %","a":".","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9880","f":"prostate-01","b":"Spectrométrie : 2 pics →","v":"171 et 245 keV","a":", fenêtre de 20 % .","h":"A. Volet diagnostique"}
+{"id":"prostate-01-z9881","f":"prostate-01","b":"Spectrométrie : 2 pics → 171 et 245 keV , fenêtre de","v":"20 %","a":".","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9882","f":"prostate-01","b":"a. Injection de","v":"100 MBq","a":"de 99m Tc-Nanocis dans 0,3 cc à chaque lobe prostatique sous repérage échographique endorectal (patient sous anesthésie…","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9883","f":"prostate-01","b":"a. Injection de 100 MBq de 99m Tc-Nanocis dans","v":"0,3 cc","a":"à chaque lobe prostatique sous repérage échographique endorectal (patient sous anesthésie locale).","h":"A. Volet diagnostique"}
 {"id":"prostate-01-z9884","f":"prostate-01","b":"b. Acquisition SPECT/CT centrée sur la région abdomino-pelvienne à","v":"2 h","a":"post-injection ( 64 projections de 30 s /projection, matrice 128 × 128 ).","h":"A. Volet diagnostique"}
@@ -9916,8 +9916,8 @@
 {"id":"prostate-01-z9916","f":"prostate-01","b":"Dosimétrie :","v":"3 à 6 mSv","a":"⇒ dose efficace.","h":"A. Volet diagnostique"}
 {"id":"prostate-02-z9917","f":"prostate-02","b":"PSMA : glycoprotéine transmembranaire surexprimée (× 100 à 1000) dans","v":"94 %","a":"des cancers, corrélée à l'agressivité ; 5–10 % des patients ne l'expriment pas.","h":""}
 {"id":"prostate-02-z9918","f":"prostate-02","b":"PSMA : glycoprotéine transmembranaire surexprimée (× 100 à 1000) dans 94 % des cancers, corrélée à l'agressivité ;","v":"5–10 %","a":"des patients ne l'expriment pas.","h":""}
-{"id":"prostate-02-z9919","f":"prostate-02","b":"Technique de référence : upstaging N/M dans","v":"15–30 %","a":"; Se 92 % vs 65 % pour SO + TDM (haut risque) ; stratégie modifiée 2 × plus.","h":""}
-{"id":"prostate-02-z9920","f":"prostate-02","b":"Technique de référence : upstaging N/M dans 15–30 % ; Se","v":"92 % vs 65 %","a":"pour SO + TDM (haut risque) ; stratégie modifiée 2 × plus.","h":""}
+{"id":"prostate-02-z9919","f":"prostate-02","b":"Technique de référence : upstaging N/M dans","v":"15–30 %","a":"; exactitude 92 % vs 65 % pour SO + TDM (haut risque ; sensibilité 85 % vs 38 %) ; stratégie modifiée 2 × plus.","h":""}
+{"id":"prostate-02-z9920","f":"prostate-02","b":"Technique de référence : upstaging N/M dans 15–30 % ; exactitude","v":"92 % vs 65 %","a":"pour SO + TDM (haut risque ; sensibilité 85 % vs 38 %) ; stratégie modifiée 2 × plus.","h":""}
 {"id":"prostate-02-z9921","f":"prostate-02","b":"Récidive : PSMA > choline quel que soit le PSA (PSMA > choline si PSA <","v":"0,5 ng/mL","a":") ; PSA 1 ng/mL → 75 % positifs, 2 ng/mL → 95 % .","h":""}
 {"id":"prostate-02-z9922","f":"prostate-02","b":"Récidive : PSMA > choline quel que soit le PSA (PSMA > choline si PSA < 0,5 ng/mL ) ; PSA 1 ng/mL →","v":"75 %","a":"positifs, 2 ng/mL → 95 % .","h":""}
 {"id":"prostate-02-z9923","f":"prostate-02","b":"Récidive : PSMA > choline quel que soit le PSA (PSMA > choline si PSA < 0,5 ng/mL ) ; PSA 1 ng/mL → 75 % positifs, 2 ng/mL →","v":"95 %","a":".","h":""}
@@ -9929,7 +9929,7 @@
 {"id":"prostate-02-z9929","f":"prostate-02","b":"Réponse : évaluation à 3 mois (RECIP) ; progression = volume ↑ > 20 % + nouvelle lésion ; RP = ↓","v":"30 %","a":"sans nouvelle lésion.","h":""}
 {"id":"prostate-02-z9930","f":"prostate-02","b":"RIV : 177 Lu (6,7 j, β⁻ 0,49 MeV, γ 208 keV), 225 Ac (10 j, α, xérostomie +++), 161 Tb (6,9 j) ; CI si ECOG ≥","v":"2","a":".","h":""}
 {"id":"prostate-02-z9931","f":"prostate-02","b":"","v":"5 à 10 %","a":"des patients ne surexpriment pas le PSMA.","h":"1. Le PSMA"}
-{"id":"prostate-02-z9932","f":"prostate-02","b":"Haut risque : Se ↑↑ par rapport à SO + TDM (atteinte ganglionnaire ou M1) :","v":"92 % vs 65 %","a":".","h":"2. Place de la TEP PSMA dans le bilan d'extension initial"}
+{"id":"prostate-02-z9932","f":"prostate-02","b":"Haut risque : exactitude ↑↑ par rapport à SO + TDM (atteinte ganglionnaire ou M1) :","v":"92 % vs 65 %","a":".","h":"2. Place de la TEP PSMA dans le bilan d'extension initial"}
 {"id":"prostate-02-z9933","f":"prostate-02","b":"⇒ Modifie la stratégie thérapeutique","v":"2 × plus","a":".","h":"2. Place de la TEP PSMA dans le bilan d'extension initial"}
 {"id":"prostate-02-z9934","f":"prostate-02","b":"PSA >","v":"10 ng/mL","a":"ou ascension ↑ ⇒ TDM ± SO.","h":"3. Place dans la récidive biologique"}
 {"id":"prostate-02-z9935","f":"prostate-02","b":"Après prostatectomie totale (PT) : PSA <","v":"1 ng/mL","a":"⇒ ∅ ; PSA > 1 ng/mL ⇒ TEP choline ou TEP PSMA.","h":"3. Place dans la récidive biologique"}
@@ -9952,7 +9952,7 @@
 {"id":"prostate-02-z9952","f":"prostate-02","b":"Le taux de PSA est corrélé à la positivité du PSMA : ex. PSA à 1 ng/mL → PSMA+ dans 75 % ; PSA à 2 ng/mL →","v":"95 %","a":".","h":"9. Intérêts de la TEP PSMA (recommandations 2025)"}
 {"id":"prostate-02-z9953","f":"prostate-02","b":"β⁻ =","v":"0,49 MeV","a":"; γ = 208 keV","h":"10. Radionucléides de la RIV"}
 {"id":"prostate-02-z9954","f":"prostate-02","b":"β⁻ = 0,49 MeV ; γ =","v":"208 keV","a":"","h":"10. Radionucléides de la RIV"}
-{"id":"prostate-02-z9955","f":"prostate-02","b":"","v":"1,8 µm","a":"à vérifier : parcours usuel des α ≈ 40–100 µm","h":"10. Radionucléides de la RIV"}
+{"id":"prostate-02-z9955","f":"prostate-02","b":"","v":"≈ 40–100 µm","a":"(« 1,8 µm » dans les notes : erroné)","h":"10. Radionucléides de la RIV"}
 {"id":"prostate-02-z9956","f":"prostate-02","b":"β⁻ (valeur non notée) ; e⁻ Auger ; γ =","v":"48 keV","a":"","h":"10. Radionucléides de la RIV"}
 {"id":"prostate-02-z9957","f":"prostate-02","b":"ECOG : échelle de performance utilisée en oncologie pour évaluer l'état général d'un patient (0 → actif, à 5 → décès) ; si ≥","v":"2","a":"⇒ contre-indication à la RIV à vérifier : RIV au 177 Lu-PSMA habituellement admise jusqu'à ECOG 2 (CI si ECOG ≥ 3) .","h":"11. ECOG et effets secondaires de la RIV"}
 {"id":"prostate-02-z9958","f":"prostate-02","b":"Glande = 3 zones : zone périphérique (=","v":"70 %","a":"des cancers) ; zone centrale ; zone transitionnelle.","h":"2. Rappel anatomique"}
