@@ -1,0 +1,229 @@
+
+
+<div class="cle">
+<h2>À retenir</h2>
+<ul>
+<li>TEP = imagerie fonctionnelle mesurant la distribution <b>tridimensionnelle</b> d'une molécule marquée par un émetteur de positons (β⁺).</li>
+<li>Principaux émetteurs β⁺ : <sup>18</sup>F (T½ <span class="v">110 min</span>), <sup>11</sup>C (<span class="v">20 min</span>), <sup>13</sup>N (<span class="v">10 min</span>), <sup>15</sup>O (<span class="v">2 min</span>).</li>
+<li>Énergie maximale des positons : <sup>18</sup>F <span class="v">633 keV</span> → parcours <span class="v">0,6 mm</span> ; <sup>15</sup>O <span class="v">1720 keV</span> → <span class="v">2,5 mm</span>.</li>
+<li>Annihilation positon–électron → <span class="v">2 photons γ de 511 keV</span> émis à <span class="v">180°</span> (antiparallèles).</li>
+<li>Production au <b>cyclotron</b> (bombardement par des protons) : 2 électro-aimants (champ magnétique axial) + 2 « Dées » (champ électrique alternatif haute fréquence), sous vide.</li>
+<li>Cristal le plus répandu : <b>BGO</b> ; détecteur le plus utilisé : <b>bloc détecteur</b> (matrice de cristaux couplée à des PM).</li>
+<li>Détection en coïncidence : fenêtre temporelle (<span class="v">6 à 15 ms</span> selon les notes) + fenêtre en énergie ; événements parasites = coïncidences fortuites et diffusées.</li>
+<li>Reconstruction : rétroprojection filtrée ou itérative (<b>OSEM</b> le plus utilisé).</li>
+<li>SUV = fixation (Bq/mL) / [activité injectée corrigée de la décroissance (Bq) / poids (g)] ; unité <span class="v">g/mL</span>.</li>
+</ul>
+</div>
+<h2>I. Introduction</h2>
+<ul>
+<li>La <span class="def">TEP (tomographie par émission de positons)</span> est une modalité d'imagerie médicale fonctionnelle qui mesure la distribution <b>tridimensionnelle</b> d'une molécule marquée par un émetteur de positons.</li>
+<li>L'intérêt des émetteurs de positons : ce sont des isotopes pouvant facilement être incorporés aux molécules <b>sans altérer leurs propriétés biologiques</b>.</li>
+<li>Principaux radionucléides émetteurs β⁺ :
+      <ul>
+<li><sup>18</sup>F (T½ = <span class="v">110 min</span>)</li>
+<li><sup>11</sup>C (T½ = <span class="v">20 min</span>)</li>
+<li><sup>13</sup>N (T½ = <span class="v">10 min</span>)</li>
+<li><sup>15</sup>O (T½ = <span class="v">2 min</span>)</li>
+</ul>
+</li>
+</ul>
+<h2>II. Caractéristiques des RN et RP utilisés</h2>
+<ol>
+<li>Noyaux présentant un <b>excès de charges positives</b> : émetteurs β⁺.
+      <ul>
+<li>Équation (notée avec un « ? » dans les notes) : <sup>A</sup><sub>Z</sub>X → <sup>A−1</sup><sub>Z−1</sub>Y + <sup>1</sup><sub>1</sub>p + ν <span class="chk" id="tep-01-chk1">à vérifier : écriture usuelle <sup>A</sup><sub>Z</sub>X → <sup>A</sup><sub>Z−1</sub>Y + β⁺ + ν (A conservé)</span></li>
+<li>Au niveau du nucléon : <sup>1</sup><sub>1</sub>p → <sup>1</sup><sub>0</sub>n + <sup>0</sup><sub>+1</sub>β + ν</li>
+</ul>
+</li>
+<li>Se désintègrent en un état stable par <b>transformation d'un proton en neutron</b> avec émission d'un positon + neutrino.</li>
+<li>Une fois émis, le positon parcourt <b>quelques millimètres</b> dans les tissus, au cours desquels il perd toute son énergie cinétique.</li>
+<li>Une fois au repos, il interagit avec un électron du milieu suivant une <b>réaction d'annihilation</b> avec émission de <span class="v">2 photons γ de 511 keV</span> chacun, à <span class="v">180°</span> l'un de l'autre (antiparallèles).</li>
+<li>Ils ont une demi-vie de l'ordre de la minute pour certains (<sup>11</sup>C, <sup>13</sup>N, <sup>15</sup>O), nécessitant une <b>production sur le lieu de l'imagerie</b>.</li>
+<li>Pour le <sup>18</sup>F : demi-vie relativement plus longue ⇒ possibilité de mettre en place un <b>réseau de distribution</b>.</li>
+<li><b>Énergie maximale des positons</b> : définit le libre parcours moyen, ainsi que la distance parcourue avant l'annihilation.</li>
+<li><b>Chimie</b> :
+      <ol>
+<li>β⁺ « standard » : faible encombrement stérique ⇒ marquage facile : F, C, N, O.</li>
+<li>β⁺ « métalliques » : fort encombrement stérique ⇒ le marquage peut être influencé : <sup>68</sup>Ga, <sup>64</sup>Cu, <sup>89</sup>Zr.</li>
+</ol>
+</li>
+<li><b>Pureté de désintégration</b> : le pourcentage de désintégrations autres que β⁺ doit être le plus faible possible.</li>
+<li>Les radiopharmaceutiques obtenus doivent avoir :
+      <ol>
+<li>une stabilité chimique ;</li>
+<li>une haute affinité, une stabilité ;</li>
+<li>une pharmacocinétique adaptée ;</li>
+<li>une toxicité nulle ;</li>
+<li>un passage de la BHE si exploration du cerveau.</li>
+</ol>
+</li>
+</ol>
+<h3>Exemples de RP (émetteurs β⁺)</h3>
+<table>
+<thead><tr><th>Radionucléide</th><th>T½</th><th>Énergie max (β⁺)</th><th>Parcours</th><th>Produit de désintégration</th></tr></thead>
+<tbody>
+<tr><td>Fluor 18 (<sup>18</sup>F)</td><td><span class="v">110 min</span></td><td><span class="v">633 keV</span></td><td><span class="v">0,6 mm</span></td><td><sup>18</sup>O</td></tr>
+<tr><td>Carbone 11 (<sup>11</sup>C)</td><td><span class="v">20 min</span></td><td><span class="v">960 keV</span></td><td><span class="v">1,1 mm</span></td><td><sup>11</sup>B (bore)</td></tr>
+<tr><td>Azote 13 (<sup>13</sup>N)</td><td><span class="v">10 min</span></td><td><span class="v">1190 keV</span></td><td><span class="v">1,5 mm</span></td><td><sup>13</sup>C</td></tr>
+<tr><td>Oxygène 15 (<sup>15</sup>O)</td><td><span class="v">2 min</span></td><td><span class="v">1720 keV</span></td><td><span class="v">2,5 mm</span></td><td><sup>15</sup>N (azote)</td></tr>
+</tbody>
+</table>
+<h2>III. La production des radiopharmaceutiques</h2>
+<ul>
+<li>Ce sont des produits du <b>cyclotron médical</b>, qui est un accélérateur électromagnétique de haute fréquence ↳ il accélère les particules chargées confinées dans un espace restreint.</li>
+<li>Particules chargées utilisées : <b>protons</b>.</li>
+</ul>
+<h3>1. Constituants</h3>
+<ol>
+<li><b>2 électro-aimants</b> produisant un intense <b>champ magnétique axial</b>.</li>
+<li>Une <b>zone d'accélération</b> à laquelle est appliqué un <b>champ électrique radial</b>, constituée de 2 demi-cylindres, les « <b>Dées</b> », espacés d'un intervalle au centre duquel se place la source de particules chargées.</li>
+<li>L'ensemble est fermé <b>hermétiquement</b> et <b>sous vide</b>.</li>
+</ol>
+<figure class="croquis"><img alt="Croquis des notes" loading="lazy" src="fichiers/figs/TEP_p002_1.jpg"/><figcaption>Schéma des notes : cyclotron — deux Dées reliés à une tension alternative haute fréquence, électro-aimants de part et d'autre (champ magnétique), particule à accélérer injectée au centre, trajectoire en spirale jusqu'à l'éjection vers le détecteur de particules accélérées → cible (bombardement).</figcaption></figure>
+<h3>2. Fonctionnement du cyclotron</h3>
+<ol>
+<li>La tension appliquée aux Dées génère un <b>champ électrique</b> dans l'intervalle ⇒ responsable d'une <b>accélération</b> des particules chargées se trouvant parallèlement au champ électrique.</li>
+<li>Le <b>champ magnétique</b>, appliqué perpendiculairement aux Dées et aux particules chargées, est à l'origine :
+      <ul>
+<li>d'un cheminement <b>courbé</b> sans modification de la vitesse initiale ;</li>
+<li>d'un <b>confinement</b> dans l'espace restreint du cyclotron.</li>
+</ul>
+</li>
+</ol>
+<p><b>Ainsi</b>, les particules chargées sont :</p>
+<ul>
+<li>accélérées par le champ électrique ;</li>
+<li>déplacées sous l'effet du champ magnétique selon une <b>trajectoire circulaire dont le rayon augmente à chaque accélération</b>, jusqu'à l'éjection hors du cyclotron vers une cible, avec une vitesse qui dépend du diamètre du dernier rayon parcouru.</li>
+</ul>
+<p><b>Dans la cible</b> a lieu la réaction nucléaire productrice de l'isotope ⇒ marquage des molécules vectrices.</p>
+<div class="nb"><b>Principe de fonctionnement (fiche récapitulative des notes)</b> — Les particules chargées sont accélérées par le champ électrique et se déplacent sous l'effet du champ magnétique selon une trajectoire circulaire dont le rayon augmente à chaque accélération, jusqu'à l'éjection hors du cyclotron vers une cible avec une <b>vitesse bien définie</b>. Au niveau de la cible se produit la réaction nucléaire donnant naissance au <b>RN émetteur β⁺</b>.</div>
+<h2>IV. Détection en TEP</h2>
+<p><b>Constituants d'une TEP</b> : série de couronnes de détecteurs élémentaires répartis en anneau.</p>
+<ul>
+<li>Les détecteurs sont constitués d'un ou plusieurs <b>cristaux scintillateurs</b> couplés à un ou plusieurs <b>tubes PM</b>, répartis en anneau autour du patient, associés à une <b>électronique adaptée</b>.</li>
+</ul>
+<h3>1. Caractéristiques des cristaux scintillateurs</h3>
+<p>Le scintillateur idéal pour la TEP doit avoir :</p>
+<ol>
+<li>une <b>densité élevée</b> (bonne efficacité de détection à <span class="v">511 keV</span>) ;</li>
+<li>une efficacité de conversion lumineuse élevée ;</li>
+<li>une bonne transparence par rapport aux photons de scintillation ;</li>
+<li>une constante de décroissance basse ;</li>
+<li>un spectre d'émission des photons compatible avec la bande d'émission des PM.</li>
+</ol>
+<p><b>Inconvénients</b> :</p>
+<ol>
+<li>hygroscopique : absorbe l'humidité de l'air ;</li>
+<li>thermosensible ;</li>
+<li>faiblement usinable ;</li>
+<li>coût ↑.</li>
+</ol>
+<table>
+<thead><tr><th>Cristal</th><th>Nature</th></tr></thead>
+<tbody>
+<tr><td><b>BGO</b></td><td>Germanate de bismuth ⇒ le plus répandu</td></tr>
+<tr><td>GSO</td><td>Orthosilicate de gadolinium</td></tr>
+<tr><td>LSO</td><td>Orthosilicate de lutécium</td></tr>
+<tr><td>NaI(Tl)</td><td>Iodure de sodium dopé au thallium</td></tr>
+<tr><td>LuAP</td><td>Lutécium aluminium pérovskite</td></tr>
+</tbody>
+</table>
+<h3>2. Photomultiplicateurs (PM)</h3>
+<ul>
+<li><b>Photocathode</b> : conversion du signal lumineux en signal électrique ↳ signal lumineux → signal électronique.</li>
+<li><b>Dynodes</b> : amplification des électrons.</li>
+<li><b>Anode collectrice</b> : transforme le signal électronique en … (phrase inachevée dans les notes).</li>
+</ul>
+<h3>3. Guide de lumière</h3>
+<p>(Rubrique sans contenu dans les notes.)</p>
+<h3>4. Électronique associée</h3>
+<p>Principaux couples scintillateurs – PM :</p>
+<ul>
+<li>1 scintillateur → 1 PM ⇒ TEP de 1<sup>re</sup> génération ;</li>
+<li>1 scintillateur → diode à avalanche ⇒ ↓ efficacité (pas en TEP humaine) ;</li>
+<li><b>Bloc détecteur</b> : couplage matrice de cristaux et quelques PM ↳ <b>le plus utilisé</b> ;</li>
+<li>Monocristal NaI(Tl) + plusieurs PM : principe d'Anger.</li>
+</ul>
+<h3>Information temps de vol</h3>
+<ul>
+<li>C'est l'<b>écart de temps d'arrivée</b> des 2 photons γ sur les 2 détecteurs.</li>
+<li>Connaissant ce temps et la vitesse de la lumière, il est possible de déterminer le <b>lieu d'annihilation le long de la ligne de réponse (LOR)</b>.</li>
+</ul>
+<h3>La détection des coïncidences</h3>
+<ul>
+<li>Toute désintégration d'un positon se caractérise par l'émission de 2 photons γ de <span class="v">511 keV</span> dans des directions opposées.</li>
+<li>Cette propriété est utilisée par la TEP afin de déterminer le lieu de l'annihilation au moyen d'un circuit fondé sur :
+      <ul>
+<li>une <b>fenêtre temporelle</b> : <span class="v">6 à 15 ms</span> <span class="chk" id="tep-01-chk2">à vérifier : fenêtre de coïncidence usuelle de l'ordre de quelques nanosecondes (≈ 6–15 ns)</span> ;</li>
+<li>une <b>fenêtre en énergie</b>.</li>
+</ul>
+      On mesure ainsi les <b>coïncidences vraies</b>.
+    </li>
+<li>En raison des imperfections en résolution énergétique et temporelle, le circuit des coïncidences enregistre des <b>événements parasites</b> :
+      <ul>
+<li>les coïncidences <b>fortuites</b> ;</li>
+<li>les coïncidences <b>diffusées</b>.</li>
+</ul>
+</li>
+</ul>
+<h2>V. Mode d'acquisition et reconstruction tomographique</h2>
+<p>L'obtention d'une image en TEP se fait en 2 étapes :</p>
+<ol>
+<li><b>Acquisition</b> : mesure des projections rangées dans une matrice appelée <b>sinogramme</b>.</li>
+<li><b>Reconstruction tomographique</b> : calculer la distribution de la radioactivité au sein du plan de coupe en utilisant l'ensemble des informations rangées dans le sinogramme :
+      <ul>
+<li>rétroprojection filtrée ;</li>
+<li>reconstruction itérative : algorithme le plus utilisé = <b>OSEM</b> → ↑ temps de calcul, ↓ artéfacts en étoile.</li>
+</ul>
+</li>
+</ol>
+<h2>VI. Correction des phénomènes physiques</h2>
+<ul>
+<li>Soustraction des coïncidences aléatoires et diffusées.</li>
+<li>Effet de volume partiel.</li>
+<li>Correction d'atténuation.</li>
+<li>Correction des mouvements : synchronisation ECG, respiratoire.</li>
+</ul>
+<h2>VII. Quantification</h2>
+<ul>
+<li>La quantification absolue requiert une <b>calibration du tomographe</b>, effectuée à l'aide d'un <b>fantôme cylindrique</b> dont la concentration radioactive est parfaitement connue.</li>
+<li>Ce qui permet de convertir les <b>coups/pixel en Bq/mL</b>.</li>
+<li>La concentration ainsi obtenue doit être <b>normalisée</b> en tenant compte de l'activité injectée et de la morphologie du patient.</li>
+</ul>
+<h3>SUV (Standardized Uptake Value)</h3>
+<p><b>SUV = Fixation (Bq/mL) / [Activité (Bq) / Volume (mL)]</b></p>
+<ul>
+<li>Activité = activité injectée <b>corrigée par la décroissance</b>.</li>
+<li>Volume du patient remplacé par le <b>poids en g</b>.</li>
+<li>SUVmax = Activité (Bq/mL) / [Activité (Bq) / masse (g)] → unité <span class="v">g/mL</span>.</li>
+</ul>
+<p><b>Intérêt</b> :</p>
+<ul>
+<li>comparer deux examens chez le même patient ;</li>
+<li>comparer deux patients.</li>
+</ul>
+<p><b>Signification</b> :</p>
+<ul>
+<li>SUV = <span class="v">1</span> : concentration identique à celle d'une dilution uniforme du traceur ;</li>
+<li>SUV = <span class="v">10</span> : concentration 10 × celle d'une dilution uniforme du traceur.</li>
+</ul>
+<p><b>Autres paramètres</b> :</p>
+<ul>
+<li>SUVmax – SUL – SUVpeak – SUV moyenne ;</li>
+<li>MTV – TLG ⇒ volume métabolique ; Dmax (noté « Δmax ») ;</li>
+<li>critères EORTC (tumeurs solides).</li>
+</ul>
+<p><b>Intérêt de l'imagerie hybride</b> → TEMP/TDM, TEP/TDM.</p>
+<div class="autotest">
+<h2>Testez-vous</h2>
+<table class="qr"><tbody>
+<tr><td>Demi-vies de <sup>18</sup>F, <sup>11</sup>C, <sup>13</sup>N, <sup>15</sup>O ?</td><td>110 min, 20 min, 10 min, 2 min.</td></tr>
+<tr><td>Énergie max et parcours du positon du <sup>18</sup>F ?</td><td>633 keV ; 0,6 mm (produit : <sup>18</sup>O).</td></tr>
+<tr><td>Que produit l'annihilation ?</td><td>2 photons γ de 511 keV émis à 180° l'un de l'autre.</td></tr>
+<tr><td>Rôle des champs électrique et magnétique dans le cyclotron ?</td><td>Électrique (Dées, tension alternative HF) : accélération ; magnétique (axial) : trajectoire courbée + confinement.</td></tr>
+<tr><td>Qualités d'un scintillateur idéal pour la TEP ?</td><td>Densité élevée, bonne conversion lumineuse, bonne transparence, constante de décroissance basse, spectre compatible avec les PM.</td></tr>
+<tr><td>Quels événements parasites enregistre le circuit de coïncidences ?</td><td>Coïncidences fortuites et coïncidences diffusées.</td></tr>
+<tr><td>Algorithme de reconstruction le plus utilisé et ses effets ?</td><td>OSEM (itératif) : ↑ temps de calcul, ↓ artéfacts en étoile.</td></tr>
+<tr><td>Formule du SUV ?</td><td>Fixation (Bq/mL) / [activité injectée corrigée de la décroissance (Bq) / poids (g)] ; en g/mL.</td></tr>
+</tbody></table>
+</div>

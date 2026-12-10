@@ -1,0 +1,12 @@
+{
+ "np": 13,
+ "title": "TEP : FDG, PSMA, DOTA, DOPA, choline, NaF",
+ "th": "TEP : FDG, PSMA, DOTA, DOPA, choline, NaF",
+ "sub": "Chapitre B — paramètres d'acquisition. Bases communes de la TEP, puis protocoles par traceur et par indication (oncologie, cœur, prostate, TNE, os).",
+ "theme": "acquisition",
+ "cat": "c1",
+ "group": null,
+ "src": "Synthèse transversale",
+ "pages": "synthèse",
+ "pdf": "fichiers/pdf/fiches/acquisition-08.pdf"
+}

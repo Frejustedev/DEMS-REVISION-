@@ -1,0 +1,1693 @@
+{
+ "built": "2026-10-20",
+ "cats": [
+  {
+   "id": "c1",
+   "name": "À apprendre une seule fois",
+   "themes": [
+    {
+     "id": "rappels",
+     "name": "Rappels anatomiques et physiologiques",
+     "short": "Rappels",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "rappels-01",
+        "rappels-02",
+        "rappels-03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "traceurs",
+     "name": "Radiotraceurs",
+     "short": "Radiotraceurs",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "traceurs-01",
+        "traceurs-02",
+        "traceurs-03",
+        "traceurs-04",
+        "traceurs-05",
+        "traceurs-06",
+        "traceurs-07",
+        "traceurs-08",
+        "traceurs-09",
+        "traceurs-10",
+        "traceurs-11",
+        "traceurs-12"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acquisition",
+     "name": "Paramètres d'acquisition",
+     "short": "Paramètres d'acquisition",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "acquisition-01",
+        "acquisition-02",
+        "acquisition-03",
+        "acquisition-04",
+        "acquisition-05",
+        "acquisition-06",
+        "acquisition-07",
+        "acquisition-08",
+        "acquisition-09",
+        "acquisition-10",
+        "acquisition-11",
+        "acquisition-12"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indications",
+     "name": "Indications des examens",
+     "short": "Indications",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "indications-01",
+        "indications-02",
+        "indications-03",
+        "indications-04",
+        "indications-05",
+        "indications-06",
+        "indications-07",
+        "indications-08",
+        "indications-09",
+        "indications-10",
+        "indications-11",
+        "indications-12",
+        "indications-13",
+        "indications-14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "communs",
+     "name": "Éléments communs à tous les chapitres",
+     "short": "Éléments communs",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "communs-01",
+        "communs-02",
+        "communs-03",
+        "communs-04",
+        "communs-05",
+        "communs-06",
+        "communs-07",
+        "communs-08",
+        "communs-09",
+        "communs-10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "Bases physiques et instrumentation",
+   "themes": [
+    {
+     "id": "gamma",
+     "name": "Gamma-caméra, contrôle qualité et SPECT/CT",
+     "short": "Gamma-caméra et SPECT-CT",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "gamma-01",
+        "gamma-02",
+        "gamma-03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rp",
+     "name": "Radionucléides et radiopharmaceutiques",
+     "short": "Radionucléides",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "rp-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mn",
+     "name": "Médecine nucléaire : notions de base",
+     "short": "Notions de base",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "mn-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ria",
+     "name": "Radio-immunologie (RIA)",
+     "short": "Radio-immunologie (RIA)",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "ria-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tep",
+     "name": "TEP",
+     "short": "TEP",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "tep-01",
+        "tep-02",
+        "tep-03",
+        "tep-04"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": "Cardiologie et pneumologie",
+   "themes": [
+    {
+     "id": "coeur",
+     "name": "Cardiologie nucléaire",
+     "short": "Cardiologie nucléaire",
+     "groups": [
+      {
+       "name": "Perfusion myocardique (TSM)",
+       "fiches": [
+        "coeur-01",
+        "coeur-02",
+        "coeur-03",
+        "coeur-05",
+        "coeur-06",
+        "coeur-16",
+        "coeur-17"
+       ]
+      },
+      {
+       "name": "Traceurs et caméras CZT",
+       "fiches": [
+        "coeur-04",
+        "coeur-14"
+       ]
+      },
+      {
+       "name": "Fonction ventriculaire et viabilité",
+       "fiches": [
+        "coeur-07",
+        "coeur-08",
+        "coeur-15"
+       ]
+      },
+      {
+       "name": "Amylose, sarcoïdose, infections",
+       "fiches": [
+        "coeur-09",
+        "coeur-10",
+        "coeur-13"
+       ]
+      },
+      {
+       "name": "MIBG et TEP cardiaque",
+       "fiches": [
+        "coeur-11",
+        "coeur-12",
+        "coeur-18",
+        "coeur-19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "poumon",
+     "name": "Pneumologie",
+     "short": "Pneumologie",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "poumon-01",
+        "poumon-02",
+        "poumon-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "name": "Ostéo-articulaire",
+   "themes": [
+    {
+     "id": "os",
+     "name": "Système ostéo-articulaire",
+     "short": "Système ostéo-articulaire",
+     "groups": [
+      {
+       "name": "Exploration et scintigraphie osseuse",
+       "fiches": [
+        "os-01",
+        "os-02"
+       ]
+      },
+      {
+       "name": "Tumeurs osseuses malignes et bénignes",
+       "fiches": [
+        "os-03",
+        "os-04"
+       ]
+      },
+      {
+       "name": "Dégénératif et métabolique",
+       "fiches": [
+        "os-05",
+        "os-06",
+        "os-07",
+        "os-08",
+        "os-09",
+        "os-10"
+       ]
+      },
+      {
+       "name": "Inflammatoire, orthopédique, infectieux",
+       "fiches": [
+        "os-11",
+        "os-12",
+        "os-13"
+       ]
+      },
+      {
+       "name": "Pathologies osseuses de l'enfant",
+       "fiches": [
+        "os-14"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "name": "Endocrinologie",
+   "themes": [
+    {
+     "id": "cdt",
+     "name": "Thyroïde : cancers différenciés et hyperthyroïdie",
+     "short": "Thyroïde",
+     "groups": [
+      {
+       "name": "CDT - bases et prise en charge",
+       "fiches": [
+        "cdt-01",
+        "cdt-02",
+        "cdt-03",
+        "cdt-13"
+       ]
+      },
+      {
+       "name": "CDT - récidives, métastases, réfractaires",
+       "fiches": [
+        "cdt-04",
+        "cdt-05",
+        "cdt-08",
+        "cdt-09",
+        "cdt-10"
+       ]
+      },
+      {
+       "name": "CDT - imagerie et thyroglobuline",
+       "fiches": [
+        "cdt-06",
+        "cdt-11",
+        "cdt-12"
+       ]
+      },
+      {
+       "name": "CDT de l'enfant",
+       "fiches": [
+        "cdt-07"
+       ]
+      },
+      {
+       "name": "Hyperthyroïdie",
+       "fiches": [
+        "cdt-14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pth",
+     "name": "Parathyroïdes",
+     "short": "Parathyroïdes",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "pth-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ctc",
+     "name": "Corticosurrénales",
+     "short": "Corticosurrénales",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "ctc-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tne",
+     "name": "Tumeurs neuroendocrines et phéochromocytome",
+     "short": "TNE et phéochromocytome",
+     "groups": [
+      {
+       "name": "Tumeurs neuroendocrines",
+       "fiches": [
+        "tne-01",
+        "tne-05",
+        "tne-06"
+       ]
+      },
+      {
+       "name": "Phéochromocytome, paragangliome et MIBG",
+       "fiches": [
+        "tne-02",
+        "tne-03",
+        "tne-04"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "name": "Néphro-urologie",
+   "themes": [
+    {
+     "id": "rein",
+     "name": "Néphro-urologie",
+     "short": "Néphro-urologie",
+     "groups": [
+      {
+       "name": "Traceurs et fonction rénale",
+       "fiches": [
+        "rein-01",
+        "rein-04"
+       ]
+      },
+      {
+       "name": "Uro-pédiatrie",
+       "fiches": [
+        "rein-02",
+        "rein-03",
+        "rein-05"
+       ]
+      },
+      {
+       "name": "Transplant rénal et HTA rénovasculaire",
+       "fiches": [
+        "rein-06",
+        "rein-07"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "name": "Digestif, glandes salivaires et rate",
+   "themes": [
+    {
+     "id": "dig",
+     "name": "Appareil digestif",
+     "short": "Appareil digestif",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "dig-01",
+        "dig-02",
+        "dig-03",
+        "dig-04"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "slv",
+     "name": "Glandes salivaires",
+     "short": "Glandes salivaires",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "slv-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spln",
+     "name": "Rate",
+     "short": "Rate",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "spln-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "name": "Neurologie et LCR",
+   "themes": [
+    {
+     "id": "cer",
+     "name": "Neurologie",
+     "short": "Neurologie",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "cer-01",
+        "cer-02",
+        "cer-03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lcr",
+     "name": "LCR (cisternoscintigraphie)",
+     "short": "LCR",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "lcr-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "name": "Système lymphatique et oncologie",
+   "themes": [
+    {
+     "id": "lympho",
+     "name": "Lymphoscintigraphie",
+     "short": "Lymphoscintigraphie",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "lympho-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gg",
+     "name": "Ganglion sentinelle",
+     "short": "Ganglion sentinelle",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "gg-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sein",
+     "name": "Sein",
+     "short": "Sein",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "sein-01"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prostate",
+     "name": "Prostate",
+     "short": "Prostate",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "prostate-01",
+        "prostate-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "name": "Infection",
+   "themes": [
+    {
+     "id": "inf",
+     "name": "Infection et inflammation",
+     "short": "Infection",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "inf-01",
+        "inf-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "name": "Pédiatrie",
+   "themes": [
+    {
+     "id": "ped",
+     "name": "Pédiatrie",
+     "short": "Pédiatrie",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "ped-01",
+        "ped-02",
+        "ped-03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nb",
+     "name": "Neuroblastome",
+     "short": "Neuroblastome",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "nb-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "name": "Radiothérapie interne vectorisée",
+   "themes": [
+    {
+     "id": "riv",
+     "name": "Radiothérapie interne vectorisée",
+     "short": "Radiothérapie interne vectorisée",
+     "groups": [
+      {
+       "name": null,
+       "fiches": [
+        "riv-01",
+        "riv-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "name": "Compléments et actualités",
+   "themes": [
+    {
+     "id": "add",
+     "name": "Compléments et actualités",
+     "short": "Compléments et actualités",
+     "groups": [
+      {
+       "name": "TEP",
+       "fiches": [
+        "add-01",
+        "add-02",
+        "add-03",
+        "add-04",
+        "add-05",
+        "add-06"
+       ]
+      },
+      {
+       "name": "Thyroïde",
+       "fiches": [
+        "add-10",
+        "add-11",
+        "add-12",
+        "add-13",
+        "add-14",
+        "add-15",
+        "add-16"
+       ]
+      },
+      {
+       "name": "Os",
+       "fiches": [
+        "add-17",
+        "add-18",
+        "add-19"
+       ]
+      },
+      {
+       "name": "Prostate et sein",
+       "fiches": [
+        "add-20",
+        "add-21"
+       ]
+      },
+      {
+       "name": "Activités injectées, protocoles et dosimétrie",
+       "fiches": [
+        "add-08",
+        "add-22"
+       ]
+      },
+      {
+       "name": "Divers",
+       "fiches": [
+        "add-07",
+        "add-09"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "order": [
+  "rappels-01",
+  "rappels-02",
+  "rappels-03",
+  "traceurs-01",
+  "traceurs-02",
+  "traceurs-03",
+  "traceurs-04",
+  "traceurs-05",
+  "traceurs-06",
+  "traceurs-07",
+  "traceurs-08",
+  "traceurs-09",
+  "traceurs-10",
+  "traceurs-11",
+  "traceurs-12",
+  "acquisition-01",
+  "acquisition-02",
+  "acquisition-03",
+  "acquisition-04",
+  "acquisition-05",
+  "acquisition-06",
+  "acquisition-07",
+  "acquisition-08",
+  "acquisition-09",
+  "acquisition-10",
+  "acquisition-11",
+  "acquisition-12",
+  "indications-01",
+  "indications-02",
+  "indications-03",
+  "indications-04",
+  "indications-05",
+  "indications-06",
+  "indications-07",
+  "indications-08",
+  "indications-09",
+  "indications-10",
+  "indications-11",
+  "indications-12",
+  "indications-13",
+  "indications-14",
+  "communs-01",
+  "communs-02",
+  "communs-03",
+  "communs-04",
+  "communs-05",
+  "communs-06",
+  "communs-07",
+  "communs-08",
+  "communs-09",
+  "communs-10",
+  "coeur-01",
+  "coeur-02",
+  "coeur-03",
+  "coeur-04",
+  "coeur-05",
+  "coeur-06",
+  "coeur-07",
+  "coeur-08",
+  "coeur-09",
+  "coeur-10",
+  "coeur-11",
+  "coeur-12",
+  "coeur-13",
+  "coeur-14",
+  "coeur-15",
+  "coeur-16",
+  "coeur-17",
+  "coeur-18",
+  "coeur-19",
+  "cdt-01",
+  "cdt-02",
+  "cdt-03",
+  "cdt-04",
+  "cdt-05",
+  "cdt-06",
+  "cdt-07",
+  "cdt-08",
+  "cdt-09",
+  "cdt-10",
+  "cdt-11",
+  "cdt-12",
+  "cdt-13",
+  "cdt-14",
+  "add-10",
+  "add-11",
+  "add-12",
+  "add-13",
+  "add-14",
+  "add-15",
+  "add-16",
+  "os-01",
+  "os-02",
+  "os-03",
+  "os-04",
+  "os-05",
+  "os-06",
+  "os-07",
+  "os-08",
+  "os-09",
+  "os-10",
+  "os-11",
+  "os-12",
+  "os-13",
+  "os-14",
+  "add-17",
+  "add-18",
+  "add-19",
+  "tne-01",
+  "tne-02",
+  "tne-03",
+  "tne-04",
+  "tne-05",
+  "tne-06",
+  "rein-01",
+  "rein-02",
+  "rein-03",
+  "rein-04",
+  "rein-05",
+  "rein-06",
+  "rein-07",
+  "tep-01",
+  "tep-02",
+  "tep-03",
+  "tep-04",
+  "add-01",
+  "add-02",
+  "add-04",
+  "add-05",
+  "add-06",
+  "poumon-01",
+  "poumon-02",
+  "poumon-03",
+  "add-03",
+  "add-07",
+  "riv-01",
+  "riv-02",
+  "pth-01",
+  "ctc-01",
+  "prostate-01",
+  "prostate-02",
+  "add-20",
+  "sein-01",
+  "add-21",
+  "gg-01",
+  "lympho-01",
+  "add-09",
+  "dig-01",
+  "dig-02",
+  "dig-03",
+  "dig-04",
+  "inf-01",
+  "inf-02",
+  "ped-01",
+  "ped-02",
+  "ped-03",
+  "nb-01",
+  "cer-01",
+  "cer-02",
+  "cer-03",
+  "lcr-01",
+  "slv-01",
+  "spln-01",
+  "gamma-01",
+  "gamma-02",
+  "gamma-03",
+  "mn-01",
+  "rp-01",
+  "add-08",
+  "add-22",
+  "ria-01"
+ ],
+ "fiches_ordre": [
+  "rappels-01",
+  "rappels-02",
+  "rappels-03",
+  "traceurs-01",
+  "traceurs-02",
+  "traceurs-03",
+  "traceurs-04",
+  "traceurs-05",
+  "traceurs-06",
+  "traceurs-07",
+  "traceurs-08",
+  "traceurs-09",
+  "traceurs-10",
+  "traceurs-11",
+  "traceurs-12",
+  "acquisition-01",
+  "acquisition-02",
+  "acquisition-03",
+  "acquisition-04",
+  "acquisition-05",
+  "acquisition-06",
+  "acquisition-07",
+  "acquisition-08",
+  "acquisition-09",
+  "acquisition-10",
+  "acquisition-11",
+  "acquisition-12",
+  "indications-01",
+  "indications-02",
+  "indications-03",
+  "indications-04",
+  "indications-05",
+  "indications-06",
+  "indications-07",
+  "indications-08",
+  "indications-09",
+  "indications-10",
+  "indications-11",
+  "indications-12",
+  "indications-13",
+  "indications-14",
+  "communs-01",
+  "communs-02",
+  "communs-03",
+  "communs-04",
+  "communs-05",
+  "communs-06",
+  "communs-07",
+  "communs-08",
+  "communs-09",
+  "communs-10",
+  "gamma-01",
+  "gamma-02",
+  "gamma-03",
+  "rp-01",
+  "mn-01",
+  "ria-01",
+  "tep-01",
+  "tep-02",
+  "tep-03",
+  "tep-04",
+  "coeur-01",
+  "coeur-02",
+  "coeur-03",
+  "coeur-04",
+  "coeur-05",
+  "coeur-06",
+  "coeur-07",
+  "coeur-08",
+  "coeur-09",
+  "coeur-10",
+  "coeur-11",
+  "coeur-12",
+  "coeur-13",
+  "coeur-14",
+  "coeur-15",
+  "coeur-16",
+  "coeur-17",
+  "coeur-18",
+  "coeur-19",
+  "poumon-01",
+  "poumon-02",
+  "poumon-03",
+  "os-01",
+  "os-02",
+  "os-03",
+  "os-04",
+  "os-05",
+  "os-06",
+  "os-07",
+  "os-08",
+  "os-09",
+  "os-10",
+  "os-11",
+  "os-12",
+  "os-13",
+  "os-14",
+  "cdt-01",
+  "cdt-02",
+  "cdt-03",
+  "cdt-04",
+  "cdt-05",
+  "cdt-06",
+  "cdt-07",
+  "cdt-08",
+  "cdt-09",
+  "cdt-10",
+  "cdt-11",
+  "cdt-12",
+  "cdt-13",
+  "cdt-14",
+  "pth-01",
+  "ctc-01",
+  "tne-01",
+  "tne-02",
+  "tne-03",
+  "tne-04",
+  "tne-05",
+  "tne-06",
+  "rein-01",
+  "rein-02",
+  "rein-03",
+  "rein-04",
+  "rein-05",
+  "rein-06",
+  "rein-07",
+  "dig-01",
+  "dig-02",
+  "dig-03",
+  "dig-04",
+  "slv-01",
+  "spln-01",
+  "cer-01",
+  "cer-02",
+  "cer-03",
+  "lcr-01",
+  "lympho-01",
+  "gg-01",
+  "sein-01",
+  "prostate-01",
+  "prostate-02",
+  "inf-01",
+  "inf-02",
+  "ped-01",
+  "ped-02",
+  "ped-03",
+  "nb-01",
+  "riv-01",
+  "riv-02",
+  "add-01",
+  "add-02",
+  "add-03",
+  "add-04",
+  "add-05",
+  "add-06",
+  "add-07",
+  "add-08",
+  "add-09",
+  "add-10",
+  "add-11",
+  "add-12",
+  "add-13",
+  "add-14",
+  "add-15",
+  "add-16",
+  "add-17",
+  "add-18",
+  "add-19",
+  "add-20",
+  "add-21",
+  "add-22"
+ ],
+ "pdf": {
+  "themes": {
+   "traceurs": "fichiers/pdf/themes/traceurs.pdf",
+   "acquisition": "fichiers/pdf/themes/acquisition.pdf",
+   "indications": "fichiers/pdf/themes/indications.pdf",
+   "communs": "fichiers/pdf/themes/communs.pdf",
+   "gamma": "fichiers/pdf/themes/gamma.pdf",
+   "rp": "fichiers/pdf/themes/rp.pdf",
+   "mn": "fichiers/pdf/themes/mn.pdf",
+   "ria": "fichiers/pdf/themes/ria.pdf",
+   "tep": "fichiers/pdf/themes/tep.pdf",
+   "coeur": "fichiers/pdf/themes/coeur.pdf",
+   "poumon": "fichiers/pdf/themes/poumon.pdf",
+   "os": "fichiers/pdf/themes/os.pdf",
+   "cdt": "fichiers/pdf/themes/cdt.pdf",
+   "pth": "fichiers/pdf/themes/pth.pdf",
+   "ctc": "fichiers/pdf/themes/ctc.pdf",
+   "tne": "fichiers/pdf/themes/tne.pdf",
+   "rein": "fichiers/pdf/themes/rein.pdf",
+   "dig": "fichiers/pdf/themes/dig.pdf",
+   "slv": "fichiers/pdf/themes/slv.pdf",
+   "spln": "fichiers/pdf/themes/spln.pdf",
+   "cer": "fichiers/pdf/themes/cer.pdf",
+   "lcr": "fichiers/pdf/themes/lcr.pdf",
+   "lympho": "fichiers/pdf/themes/lympho.pdf",
+   "gg": "fichiers/pdf/themes/gg.pdf",
+   "sein": "fichiers/pdf/themes/sein.pdf",
+   "prostate": "fichiers/pdf/themes/prostate.pdf",
+   "inf": "fichiers/pdf/themes/inf.pdf",
+   "ped": "fichiers/pdf/themes/ped.pdf",
+   "nb": "fichiers/pdf/themes/nb.pdf",
+   "riv": "fichiers/pdf/themes/riv.pdf",
+   "add": "fichiers/pdf/themes/add.pdf",
+   "rappels": "fichiers/pdf/themes/rappels.pdf"
+  },
+  "all": "fichiers/pdf/toutes-les-fiches.pdf",
+  "qcm": "fichiers/pdf/cahier-qcm.pdf",
+  "sujets": "fichiers/pdf/sujets-redactionnels.pdf"
+ },
+ "programmes": [
+  {
+   "id": "reins",
+   "titre": "Soirée néphro-urologie",
+   "court": "Soirée reins",
+   "debut": "2026-10-25",
+   "intro": "Tout le rein et les voies urinaires en une soirée, dans l'ordre logique : rappels, traceurs, technique et préparation, mesure de la fonction rénale, pathologies de l'enfant puis de l'adulte, synthèse des indications, puis les passages rénaux des chapitres transversaux et un examen blanc.",
+   "motif": "\\breins?\\b|r[ée]na(l|le|les|ux)\\b|n[ée]phr|\\buro|infection urinaire|voies urinaires|appareil urinaire|DMSA|MAG ?3|DTPA|cystograph|\\bRVU\\b|reflux v[ée]sico|transplant|greffon|\\bDFG\\b|filtration glom|hydron[ée]phros|captopril|r[ée]nogramme|n[ée]phrogramme|EDTA|py[ée]lo|furos[ée]mide|\\bSRD\\b|jonction py",
+   "exclu": "a[ée]rosol|cistern|\\bLCR\\b|Technegas|ventilation",
+   "fort": "\\breins?\\b|r[ée]na(l|le|les|ux)\\b|n[ée]phr|\\buro|infection urinaire|voies urinaires|MAG ?3|DMSA|cystograph|\\bRVU\\b|transplant|\\bDFG\\b|hydron[ée]phros|captopril|r[ée]nogramme",
+   "ignore": "surr[ée]na\\w*",
+   "jours": [
+    {
+     "titre": "Tout le rein : des rappels aux indications, puis examen blanc",
+     "conseil": "Suivez l'ordre de la liste : chaque fiche s'appuie sur la précédente. Commencez par les rappels d'anatomie et de physiologie (ils expliquent le comportement de chaque traceur), puis pour chaque fiche lisez l'encadré « À retenir », la fiche entière, et faites ses questions. Les extraits des chapitres transversaux (préparation, dosimétrie, médicaments, artefacts) sont surlignés dans la fiche. Finissez par les QCM du jour, les questions ouvertes et l'examen blanc.",
+     "examen": true,
+     "items": [
+      {
+       "f": "rappels-01"
+      },
+      {
+       "f": "rein-01"
+      },
+      {
+       "f": "traceurs-04"
+      },
+      {
+       "f": "traceurs-02",
+       "sec": "cystographie isotopique directe",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-05"
+      },
+      {
+       "f": "communs-02",
+       "sec": "6. Néphro-urologie",
+       "partiel": true
+      },
+      {
+       "f": "rein-04"
+      },
+      {
+       "f": "communs-09",
+       "sec": "III. Néphro-urologie",
+       "partiel": true
+      },
+      {
+       "f": "rein-02"
+      },
+      {
+       "f": "rein-03"
+      },
+      {
+       "f": "inf-01",
+       "sec": "5. Scintigraphie au 99mTc-DMSA",
+       "partiel": true
+      },
+      {
+       "f": "rein-05"
+      },
+      {
+       "f": "ped-01",
+       "sec": "3. Scintigraphie rénale en pédiatrie",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-12",
+       "sec": "1. Os et appareil urinaire",
+       "partiel": true
+      },
+      {
+       "f": "rein-07"
+      },
+      {
+       "f": "rein-06"
+      },
+      {
+       "f": "indications-01"
+      },
+      {
+       "f": "add-08",
+       "sec": "I. Scintigraphies osseuse et néphro-urologiques",
+       "partiel": true
+      },
+      {
+       "f": "add-22",
+       "partiel": true
+      },
+      {
+       "f": "communs-01",
+       "partiel": true
+      },
+      {
+       "f": "communs-03",
+       "partiel": true
+      },
+      {
+       "f": "communs-04",
+       "partiel": true
+      },
+      {
+       "f": "communs-06",
+       "partiel": true
+      },
+      {
+       "f": "communs-10",
+       "partiel": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "titre": "Semaine ostéo-articulaire",
+   "court": "Semaine os",
+   "debut": "2026-10-26",
+   "intro": "Quatre jours sur l'os, dans l'ordre logique : rappels, traceurs et technique, puis la pathologie tumorale et la RIV osseuse, la pathologie bénigne non tumorale et la synoviorthèse, enfin l'infection, l'enfant, la synthèse des indications et un examen blanc.",
+   "motif": "\\bos\\b|osseu|ost[ée]o|squelet|biphosphon|HMDP|\\bHDP\\b|\\bMDP\\b|\\bDPD\\b|\\bNaF\\b|fluorure|Paget|algodystroph|\\bSDRC\\b|arthr|synovi|fractur|rachi|vert[ée]br|super ?scan|radium|223 ?Ra|Ra ?223|samarium|153 ?Sm|strontium|89 ?Sr|Lodwick|spondyl|t[êe]te f[ée]morale|Perthes|Silverman|p[ée]rost|proth[èe]s|hanche|genou|pied diab|3 temps|trois temps|leucocyt|ost[ée]ite|ost[ée]omy[ée]lite|spondylodiscite|amylose|hyperparathyro|ost[ée]ite fibreuse",
+   "exclu": "thyro|parathyro|\\brein|r[ée]nal|myocard|amylose|survie",
+   "fort": "osseu|squelet|biphosphon|ost[ée]o|Paget|algodystroph|fractur|super ?scan|3 temps|trois temps|synovi",
+   "jours": [
+    {
+     "titre": "Rappels, traceurs, technique de la scintigraphie osseuse",
+     "conseil": "Commencez par les rappels : la fiche courte de vos notes, puis la fiche de rappels détaillée (structure de l'os, remodelage, vascularisation, mécanisme de fixation des traceurs). Ensuite la fiche complète sur la scintigraphie osseuse aux biphosphonates, socle de toute la semaine, la carte d'identité des traceurs osseux, les paramètres d'acquisition (3 temps, TEMP/TDM), la préparation, la TEP au NaF et les passages surlignés des chapitres transversaux.",
+     "items": [
+      {
+       "f": "os-01"
+      },
+      {
+       "f": "rappels-02"
+      },
+      {
+       "f": "traceurs-03"
+      },
+      {
+       "f": "os-02"
+      },
+      {
+       "f": "acquisition-02"
+      },
+      {
+       "f": "communs-02",
+       "sec": "3. Os, articulations et infection",
+       "partiel": true
+      },
+      {
+       "f": "add-02"
+      },
+      {
+       "f": "acquisition-08",
+       "sec": "TEP au 18F-NaF",
+       "partiel": true
+      },
+      {
+       "f": "communs-07",
+       "partiel": true
+      },
+      {
+       "f": "communs-06",
+       "partiel": true
+      },
+      {
+       "f": "add-08",
+       "sec": "I. Scintigraphies osseuse et néphro-urologiques",
+       "partiel": true
+      },
+      {
+       "f": "add-22",
+       "partiel": true
+      }
+     ]
+    },
+    {
+     "titre": "Pathologie tumorale osseuse et RIV des métastases osseuses",
+     "conseil": "Refaites d'abord les QCM ratés hier (carnet d'erreurs). Puis les tumeurs malignes primitives, les métastases et les hémopathies, la classification de Lodwick, les tumeurs bénignes ; enfin le traitement des métastases osseuses par RIV (radium 223, samarium, strontium).",
+     "items": [
+      {
+       "f": "os-03"
+      },
+      {
+       "f": "communs-08",
+       "sec": "Os tumoral",
+       "partiel": true
+      },
+      {
+       "f": "prostate-01",
+       "partiel": true
+      },
+      {
+       "f": "add-20",
+       "partiel": true
+      },
+      {
+       "f": "add-21",
+       "partiel": true
+      },
+      {
+       "f": "os-04"
+      },
+      {
+       "f": "traceurs-12",
+       "sec": "RIV des métastases osseuses",
+       "partiel": true
+      },
+      {
+       "f": "riv-01",
+       "sec": "5. RIV dans le traitement des métastases osseuses",
+       "partiel": true
+      },
+      {
+       "f": "riv-01",
+       "sec": "6. Traitement palliatif des métastases osseuses",
+       "partiel": true
+      },
+      {
+       "f": "riv-02",
+       "sec": "Douleur osseuse métastatique",
+       "partiel": true
+      },
+      {
+       "f": "indications-14",
+       "sec": "Palliation des métastases osseuses",
+       "partiel": true
+      },
+      {
+       "f": "add-18"
+      }
+     ]
+    },
+    {
+     "titre": "Pathologie bénigne non tumorale et synoviorthèse",
+     "conseil": "Beaucoup de petites fiches : pour chacune, retenez l'aspect scintigraphique typique et le temps où il apparaît. Puis la synoviorthèse isotopique et les scores et critères ostéo-articulaires.",
+     "items": [
+      {
+       "f": "os-05"
+      },
+      {
+       "f": "os-06"
+      },
+      {
+       "f": "add-17"
+      },
+      {
+       "f": "os-07"
+      },
+      {
+       "f": "os-08"
+      },
+      {
+       "f": "os-09"
+      },
+      {
+       "f": "os-10"
+      },
+      {
+       "f": "pth-01",
+       "partiel": true
+      },
+      {
+       "f": "os-11"
+      },
+      {
+       "f": "os-12"
+      },
+      {
+       "f": "traceurs-12",
+       "sec": "Radiosynoviorthèse (RSO)",
+       "partiel": true
+      },
+      {
+       "f": "riv-01",
+       "sec": "III. Hyperthyroïdie – Radiosynoviorthèse",
+       "partiel": true
+      },
+      {
+       "f": "indications-14",
+       "sec": "Radiosynoviorthèse",
+       "partiel": true
+      },
+      {
+       "f": "communs-09",
+       "sec": "IV. Os, articulations et infection",
+       "partiel": true
+      }
+     ]
+    },
+    {
+     "titre": "Infection, enfant, amylose, synthèse des indications, examen blanc",
+     "conseil": "Le matin : infection ostéo-articulaire (scintigraphie osseuse, leucocytes marqués, TEP) et pathologies de l'enfant. L'après-midi : la scintigraphie osseuse dans l'amylose cardiaque, la synthèse des indications ostéo-articulaires, les passages surlignés (grossesse, médicaments, dosimétrie, artefacts), puis l'examen blanc et un sujet rédactionnel en temps limité.",
+     "examen": true,
+     "items": [
+      {
+       "f": "os-13"
+      },
+      {
+       "f": "traceurs-09",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-10",
+       "partiel": true
+      },
+      {
+       "f": "inf-01",
+       "partiel": true
+      },
+      {
+       "f": "inf-02"
+      },
+      {
+       "f": "indications-13",
+       "partiel": true
+      },
+      {
+       "f": "os-14"
+      },
+      {
+       "f": "add-19"
+      },
+      {
+       "f": "ped-01",
+       "sec": "1. Scintigraphie osseuse en pédiatrie",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-12",
+       "sec": "1. Os et appareil urinaire",
+       "partiel": true
+      },
+      {
+       "f": "coeur-09",
+       "sec": "Place de la scintigraphie osseuse",
+       "partiel": true
+      },
+      {
+       "f": "indications-02"
+      },
+      {
+       "f": "communs-01",
+       "partiel": true
+      },
+      {
+       "f": "communs-03",
+       "partiel": true
+      },
+      {
+       "f": "communs-04",
+       "partiel": true
+      },
+      {
+       "f": "communs-10",
+       "partiel": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tne",
+   "titre": "Week-end TNE, MIBG et surrénales",
+   "court": "Week-end TNE",
+   "debut": "2026-10-30",
+   "intro": "Trois jours sur les tumeurs neuroendocrines et la crête neurale, dans l'ordre logique : généralités et traceurs (récepteurs de la somatostatine, DOPA, MIBG, norcholestérol) avec la technique, puis les pathologies (TNE, phéochromocytome et paragangliome, neuroblastome, corticosurrénales), enfin la thérapie (MIBG, RIV des TNE), la MIBG cardiaque, la synthèse des indications et un examen blanc.",
+   "motif": "\\bTNE\\b|neuro-?endocr|m?IBG|somatostatin|\\bSSTR|octr[ée]o|DOTA|DOPA|Lutathera|177 ?Lu|\\bPRRT|ph[ée]ochromocytom|paragangliom|neuroblastom|surr[ée]na|m[ée]dullo|norchol|carcino[ïi]d|Krenning|Curie|SIOPEN|chromogranine|5-HIAA|insulinom|gastrinom|cat[ée]cholamin|m[ée]tan[ée]phrin|\\bNEM\\b|Cushing|\\bConn\\b|hyperaldost|incidentalome|innervation|Octr[ée]oscan|Tektrotyd|HYNIC|th[ée]ranost|dosim[ée]trie|radioprotection|hospitalis",
+   "exclu": "parathyro|thyro[ïi]d|\\bCDT\\b",
+   "fort": "\\bTNE\\b|m?IBG|somatostatin|DOTA|DOPA|ph[ée]ochromo|paragangli|neuroblastom|surr[ée]na",
+   "jours": [
+    {
+     "titre": "Généralités, traceurs et technique",
+     "conseil": "Commencez par le plan du cours et les définitions (surrénales, tumeurs neuroectodermiques), puis la fiche de rappels (anatomie des surrénales, crête neurale, catécholamines, récepteurs de la somatostatine : ils expliquent chaque traceur), puis la grande fiche sur les TNE (classifications OMS, marqueurs, imagerie). Apprenez ensuite les cartes d'identité des traceurs, leurs paramètres d'acquisition et la préparation (arrêt des analogues froids, médicaments interférant avec la MIBG, blocage thyroïdien).",
+     "items": [
+      {
+       "f": "tne-01"
+      },
+      {
+       "f": "tne-02"
+      },
+      {
+       "f": "rappels-03"
+      },
+      {
+       "f": "tne-05"
+      },
+      {
+       "f": "traceurs-10",
+       "sec": "TNE : imagerie des récepteurs de la somatostatine",
+       "partiel": true
+      },
+      {
+       "f": "traceurs-10",
+       "sec": "DOPA (",
+       "partiel": true
+      },
+      {
+       "f": "traceurs-10",
+       "sec": "IV. Médullosurrénale",
+       "partiel": true
+      },
+      {
+       "f": "traceurs-10",
+       "sec": "III. Corticosurrénales",
+       "partiel": true
+      },
+      {
+       "f": "traceurs-11",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-07",
+       "sec": "V. Récepteurs de la somatostatine",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-07",
+       "sec": "IV. Scintigraphie à la MIBG",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-07",
+       "sec": "III. Corticosurrénales",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-06",
+       "sec": "VI. Corticosurrénales",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-08",
+       "sec": "TNE et crête neurale",
+       "partiel": true
+      },
+      {
+       "f": "communs-02",
+       "sec": "4. Thyroïde, parathyroïdes, surrénales et TNE",
+       "partiel": true
+      },
+      {
+       "f": "communs-03",
+       "partiel": true
+      },
+      {
+       "f": "add-08",
+       "sec": "II. Imagerie neuro-endocrine",
+       "partiel": true
+      },
+      {
+       "f": "add-22",
+       "partiel": true
+      }
+     ]
+    },
+    {
+     "titre": "Phéochromocytome, paragangliome, neuroblastome, corticosurrénales",
+     "conseil": "Refaites d'abord les QCM ratés hier. Puis le phéochromocytome et le paragangliome, le neuroblastome (stadification, score de Curie / SIOPEN), la MIBG et la DOPA chez l'enfant, et enfin les corticosurrénales au norcholestérol avec leurs critères.",
+     "items": [
+      {
+       "f": "tne-03"
+      },
+      {
+       "f": "nb-01"
+      },
+      {
+       "f": "ped-01",
+       "sec": "6. Scintigraphie à la mIBG",
+       "partiel": true
+      },
+      {
+       "f": "ped-01",
+       "sec": "TEP à la 18F-DOPA",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-12",
+       "sec": "3. Neuroblastome et TEP de l'enfant",
+       "partiel": true
+      },
+      {
+       "f": "ctc-01"
+      },
+      {
+       "f": "indications-06",
+       "sec": "II. Corticosurrénales",
+       "partiel": true
+      },
+      {
+       "f": "communs-09",
+       "sec": "Scintigraphie corticosurrénalienne",
+       "partiel": true
+      },
+      {
+       "f": "communs-08",
+       "sec": "V. Tumeurs neuroendocrines, phéochromocytome, neuroblastome",
+       "partiel": true
+      }
+     ]
+    },
+    {
+     "titre": "Thérapie (MIBG, RIV des TNE), MIBG cardiaque, indications, examen blanc",
+     "conseil": "Le matin : la thérapie à l'131I-MIBG puis la RIV des TNE (177Lu-DOTATATE : sélection des patients, protocole, effets secondaires, radioprotection, imagerie post-thérapeutique). Ensuite la MIBG cardiaque. L'après-midi : la synthèse des indications, les passages surlignés (grossesse, dosimétrie, artefacts), puis l'examen blanc et un sujet rédactionnel en temps limité.",
+     "examen": true,
+     "items": [
+      {
+       "f": "tne-04"
+      },
+      {
+       "f": "traceurs-12",
+       "sec": "MIBG thérapeutique",
+       "partiel": true
+      },
+      {
+       "f": "riv-01",
+       "sec": "2. mIBG thérapeutique",
+       "partiel": true
+      },
+      {
+       "f": "tne-06"
+      },
+      {
+       "f": "traceurs-12",
+       "sec": "Radiothérapie interne vectorisée des TNE",
+       "partiel": true
+      },
+      {
+       "f": "riv-01",
+       "sec": "analogues de la somatostatine",
+       "partiel": true
+      },
+      {
+       "f": "riv-02",
+       "partiel": true
+      },
+      {
+       "f": "indications-14",
+       "sec": "IV. Tumeurs neuroendocrines et neuroblastome",
+       "partiel": true
+      },
+      {
+       "f": "acquisition-11",
+       "partiel": true
+      },
+      {
+       "f": "communs-05",
+       "partiel": true
+      },
+      {
+       "f": "coeur-11"
+      },
+      {
+       "f": "indications-07"
+      },
+      {
+       "f": "communs-01",
+       "partiel": true
+      },
+      {
+       "f": "communs-04",
+       "partiel": true
+      },
+      {
+       "f": "communs-10",
+       "partiel": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

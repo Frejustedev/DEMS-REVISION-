@@ -1,0 +1,292 @@
+
+
+
+<div class="cle">
+<h2>À retenir</h2>
+<ul>
+<li>Chaîne de détection : <b>blindage → collimateur → cristal NaI(Tl) → guide optique → PM (gain ≈ <span class="v">10⁶</span>) → amplificateur → circuit X, Y</b> ; pas de collimateur en TEP (coïncidence) ; CZT = détection directe.</li>
+<li>Collimateur choisi selon l'énergie : <b>BE</b> <span class="v">70–150 keV</span> (<sup>99m</sup>Tc, <sup>201</sup>Tl, <sup>123</sup>I), <b>ME</b> <span class="v">150–300 keV</span> (<sup>111</sup>In), <b>HE</b> <span class="v">300–600 keV</span> (<sup>131</sup>I) ; sténopé (pinhole) = petits organes ; fan-beam = cerveau.</li>
+<li>Fenêtre : <span class="v">20 %</span> centrée sur le pic (<span class="v">140 keV ± 10 %</span> pour le <sup>99m</sup>Tc) ; <span class="v">30 %</span> pour l'<sup>131</sup>I (364 keV) et le pic X du <sup>201</sup>Tl ; <span class="v">5 %</span> en double isotope.</li>
+<li>Matrices : dynamique <span class="v">64 × 64</span> (128), statique <span class="v">256 × 256</span>, corps entier <span class="v">1024 × 256</span>, TEMP <span class="v">128 × 128</span> (cœur <span class="v">64 × 64</span>, zoom <span class="v">1,2–1,5</span>), TDM <span class="v">512 × 512</span>.</li>
+<li>Image arrêtée en <b>pré-temps</b> (min) ou en <b>pré-coups</b> (kcoups) : SO du squelette axial <span class="v">700–1000 kcoups</span> ; perfusion pulmonaire <span class="v">400–1000 kcoups</span>.</li>
+<li>Balayage corps entier : <span class="v">10–15 cm/min</span> (SO tardive), <span class="v">10 cm/min</span> (lymphoscintigraphie), <span class="v">8 cm/min</span> (<sup>131</sup>I, MIBG).</li>
+<li>TEMP : <span class="v">32–64 projections</span> de <span class="v">10–40 s</span>, 360° en général, <b>180° (OAD → OPG) pour le cœur</b> ; reconstruction FBP ou itérative (OSEM).</li>
+<li>Synchronisation ECG : <span class="v">8–16</span> intervalles (gated SPECT), <span class="v">16–32</span> (MUGA), fenêtre <span class="v">20 %</span> (RR ± 10 %), <span class="v">≥ 400 kcoups</span>/intervalle.</li>
+<li>Dynamique : temps vasculaire = <span class="v">60 images de 1 s</span> ; rein = <span class="v">60 × 1 s + 80 × 15 s</span> ; lymphoscintigraphie = <span class="v">40 × 1 min</span>.</li>
+<li>TEMP/TDM : TDM <span class="v">120–140 kV</span>, <span class="v">80 mAs</span> (correction d'atténuation) vs <span class="v">300–350 mAs</span> (diagnostique), pitch <span class="v">1,5</span> ; Se/Sp planaire <span class="v">80/70 %</span> → TEMP <span class="v">90/80 %</span> → TEMP/TDM <span class="v">95/95 %</span>.</li>
+<li>TEP : 2 γ de <span class="v">511 keV</span> en coïncidence, temps de vol, OSEM, corrections (aléatoires, diffusé, atténuation, volume partiel, mouvement), SUV ; <sup>18</sup>F-NaF <span class="v">1–2 min/pas</span> en 3D.</li>
+<li>CQ : <b>journalier</b> pic – uniformité – sensibilité ; <b>hebdomadaire</b> centre de rotation – linéarité – résolution.</li>
+</ul>
+</div>
+<h2>I. Les règles d'or (tableau à apprendre par cœur)</h2>
+<table class="compact">
+<thead><tr><th>N°</th><th>Paramètre</th><th>Règle d'or</th><th>Exemples tirés des fiches</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>Collimateur ↔ énergie</b></td><td>Plus le photon est énergétique, plus les septas sont épais : BE <span class="v">70–150 keV</span> (fins) ; ME <span class="v">150–300 keV</span> (intermédiaires) ; HE <span class="v">300–600 keV</span> (épais).</td><td><sup>99m</sup>Tc, <sup>201</sup>Tl, <sup>123</sup>I → BEHR ; <sup>111</sup>In → ME ; <sup>131</sup>I → HE.</td></tr>
+<tr><td>2</td><td><b>Résolution ↔ sensibilité</b></td><td>Petits trous = haute résolution (BEHR) ; larges trous = haute sensibilité (tout usage, haute sensibilité) quand chaque image est très courte.</td><td>Premier passage, ventriculographie de stress, RGO (LEAP), cystographie (« all purpose »).</td></tr>
+<tr><td>3</td><td><b>Petit organe superficiel</b></td><td>Sténopé (pinhole) : meilleure résolution, image agrandie ; mais déformation selon l'axe et champ réduit.</td><td>Thyroïde (enfant +++), DMSA, hanche de l'enfant (Perthes), parathyroïdes.</td></tr>
+<tr><td>4</td><td><b>Cerveau</b></td><td>Collimateur en éventail (fan-beam) si disponible (résolution +++), à défaut BEHR.</td><td>TEMP HMPAO/ECD, DaTSCAN.</td></tr>
+<tr><td>5</td><td><b>Fenêtre en énergie</b></td><td><span class="v">20 %</span> centrée sur le photopic (= ± 10 %) ; <span class="v">30 %</span> pour <sup>131</sup>I et pour le pic X du <sup>201</sup>Tl ; <span class="v">5 %</span> (fenêtres étroites) en double isotope.</td><td>140 keV ± 10 % ; 364 keV 30 % ; 80 keV 30 % + 167 keV 20 % (Tl) ; 140 et 159 keV à 5 % (soustraction).</td></tr>
+<tr><td>6</td><td><b>Matrice</b></td><td>Plus l'image est courte, plus la matrice est petite : dynamique <span class="v">64²</span> (128²) ; statique <span class="v">256²</span> ; corps entier <span class="v">1024 × 256</span> ; TEMP <span class="v">128²</span> (cœur <span class="v">64²</span>) ; TDM <span class="v">512²</span>.</td><td>SO, SRD, salivaire, lymphoscintigraphie, BPT.</td></tr>
+<tr><td>7</td><td><b>Image statique</b></td><td>Arrêt sur pré-coups (kcoups) ou sur pré-temps (min).</td><td>SO axiale <span class="v">700–1000 kcoups</span> ; DMSA <span class="v">250–300 kcoups</span> ou <span class="v">10 min</span> ; BPT <span class="v">200 kcoups</span> ou <span class="v">10–15 min</span>.</td></tr>
+<tr><td>8</td><td><b>Corps entier</b></td><td>Matrice 1024 × 256, faces antérieure + postérieure ; vitesse d'autant plus lente que le comptage est faible.</td><td>SO tardive <span class="v">10–15 cm/min</span> ; lympho <span class="v">10 cm/min</span> ; <sup>131</sup>I et MIBG <span class="v">8 cm/min</span>.</td></tr>
+<tr><td>9</td><td><b>Temps vasculaire</b></td><td><span class="v">1 image/s pendant 60 s</span> (bolus concomitant au démarrage).</td><td>SO 3 temps, SRD, prothèse, hémorragie digestive (facultatif).</td></tr>
+<tr><td>10</td><td><b>Rein dynamique</b></td><td><span class="v">60 × 1 s</span> (vasculaire) puis <span class="v">80 × 15 s</span> (captation–excrétion).</td><td>Toutes les SRD (adulte, enfant, transplant, furosémide, IEC).</td></tr>
+<tr><td>11</td><td><b>TEMP</b></td><td>Orbite 360°, <span class="v">64 projections</span>, <span class="v">10–40 s</span>/projection, 128² ; cœur : 180° OAD → OPG, <span class="v">32 projections de 25 s</span>, 64².</td><td>Os, poumon, cerveau, MIBG, SRS, BPT ; TSM.</td></tr>
+<tr><td>12</td><td><b>Synchronisation ECG</b></td><td>Onde R ; fenêtre <span class="v">20 %</span> (RR ± 10 %) ; <span class="v">8 ou 16</span> intervalles (TSM), <span class="v">16 ou 32</span> (MUGA) ; <span class="v">≥ 400 kcoups</span> par intervalle.</td><td>Gated SPECT, ventriculographie.</td></tr>
+<tr><td>13</td><td><b>TEMP/TDM</b></td><td>TEMP puis TDM immédiate : <span class="v">120 kV</span>, <span class="v">80 mAs</span>, pitch <span class="v">1,5</span>, 512² ; surcoût <span class="v">1,5–2 mSv</span> par champ.</td><td>Os, parathyroïdes, SRS, <sup>131</sup>I, GS, hémorragie digestive.</td></tr>
+<tr><td>14</td><td><b>TEP</b></td><td>2 × 511 keV en coïncidence, pas de collimateur ; <sup>18</sup>F-FDG à <span class="v">60 min</span>, base du crâne → mi-cuisses ; OSEM + corrections + SUV.</td><td>FDG, NaF, DOPA, PSMA, <sup>68</sup>Ga-DOTA, <sup>82</sup>Rb.</td></tr>
+<tr><td>15</td><td><b>Toujours</b></td><td>CQ journalier de la caméra ; patient immobile, pièces métalliques retirées, vessie vide ; contrôle du mouvement en mode ciné / sinogramme.</td><td>TSM, TEMP cérébrale, MUGA (ciné + histogramme RR).</td></tr>
+</tbody>
+</table>
+<div class="nb"><b>Moyen mnémotechnique</b> — « <b>150 – 300</b> » : les deux frontières BE / ME / HE. « <b>20 – 30 – 5</b> » : fenêtre standard / iode 131 et Tl / double isotope. « <b>64 – 256 – 1024</b> » : dynamique / statique / corps entier. « <b>15 – 10 – 8</b> cm/min » : Tc tardif / lympho / iode. « <b>60 × 1 s, 80 × 15 s</b> » : le rein.</div>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-01">Gamma caméra</a>, <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a>, <a class="srcf" href="#/fiche/gamma-03">Apport de l'imagerie hybride (SPECT/CT) en médecine nucléaire</a>, <a class="srcf" href="#/fiche/tep-01">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/rein-04">Méthodes isotopiques d'évaluation de la fonction rénale</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a></p>
+<h2>II. La chaîne de détection (ce qui conditionne tous les réglages)</h2>
+<table>
+<thead><tr><th>Élément</th><th>Rôle</th><th>Conséquence pratique pour l'acquisition</th></tr></thead>
+<tbody>
+<tr><td>Blindage (plomb)</td><td>Protège le détecteur du rayonnement hors champ (murs, sol…).</td><td>—</td></tr>
+<tr><td>Collimateur (plomb ; tungstène en CZT)</td><td>Sélection géométrique des γ : définit le champ de vue, élimine les photons selon leur angle d'incidence, détermine <b>sensibilité et résolution</b>.</td><td>Choisi selon l'énergie et le compromis sensibilité/résolution (§ III).</td></tr>
+<tr><td>Cristal NaI(Tl)</td><td>Transforme le γ en lumière ; bon pouvoir d'arrêt ; champ ≈ <span class="v">50 × 40 cm</span>.</td><td>Fixe le champ de vue utile (corps entier par balayage).</td></tr>
+<tr><td>Guide optique</td><td>Adapte l'indice de réfraction cristal / PM.</td><td>—</td></tr>
+<tr><td>Photomultiplicateurs</td><td>Photocathode + <span class="v">10–15</span> dynodes ; gain ≈ <span class="v">10⁶</span>.</td><td>—</td></tr>
+<tr><td>Amplificateur</td><td>Signal × <span class="v">10 à 100</span> → tri des informations, <b>spectrométrie</b>.</td><td>Permet la fenêtre en énergie (§ IV).</td></tr>
+<tr><td>Circuit de positionnement</td><td>Coordonnées X, Y de la scintillation.</td><td>Image accumulée en <b>pré-temps</b> ou en <b>pré-coups</b> (§ VI).</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b>Résolution spatiale totale</b> : R<sub>t</sub> = √(R<sub>c</sub>² + R<sub>i</sub>²) ; R<sub>i</sub> (intrinsèque) fixe ≈ <span class="v">3–4 mm</span> ; R<sub>c</sub> (collimateur) dépend de la distance source–collimateur <span class="ref">→ d'où la règle : détecteur toujours au plus près du patient (orbite elliptique ou à contour en TEMP)</span>.</li>
+<li><b>Caméra CZT</b> (semi-conducteur cadmium–zinc–tellure) : détection directe (photon → e⁻), collimateur en tungstène, 10 à 20 détecteurs ; sensibilité × <span class="v">5–10</span>, résolution × <span class="v">2</span> → temps ÷ <span class="v">10</span> (≈ <span class="v">5 min</span>) ou activité ÷ <span class="v">2</span> ; mode liste (dynamique de quelques secondes), double isotope.</li>
+<li><b>TEP</b> : couronnes de détecteurs (BGO le plus répandu ; LSO, GSO, LuAP…) en anneau, <b>pas de collimateur</b> : la direction est donnée par la coïncidence (ligne de réponse, LOR).</li>
+<li><b>Sonde peropératoire</b> (DIPO) : NaI(Tl) + collimateur + PM de <span class="v">14 mm</span> ; spectrométrie <span class="v">140–511 keV</span> ; signal en coups/s + signal sonore.</li>
+</ul>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-01">Gamma caméra</a>, <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a>, <a class="srcf" href="#/fiche/coeur-14">Caméras CZT (semi-conducteurs)</a>, <a class="srcf" href="#/fiche/tep-01">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/add-06">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/os-04">Affections tumorales bénignes</a></p>
+<h2>III. Choisir le collimateur</h2>
+<table class="compact">
+<thead><tr><th>Collimateur</th><th>Énergie / principe</th><th>Utilisations relevées dans les fiches</th><th>À savoir</th></tr></thead>
+<tbody>
+<tr><td><b>BEHR</b> (= LEHR) parallèle</td><td>Basse énergie <span class="v">70–150 keV</span>, septas fins, petits trous</td><td>Quasi tous les examens au <sup>99m</sup>Tc : SO, SRD, DMSA, V/P, TSM, MUGA, GR marqués, Meckel, salivaire, lymphoscintigraphie et GS (LEHR), parathyroïdes, mammoscintigraphie, SRS au Tektrotyd, cisternographie au Tc ; <sup>123</sup>I-MIBG du neuroblastome ; <sup>201</sup>Tl en TSM (coeur-06).</td><td>Collimateur « par défaut » ; grand champ pour la SO et le rein.</td></tr>
+<tr><td><b>BE tout usage</b> (LEAP, « all purpose ») / <b>haute sensibilité</b></td><td>Basse énergie, trous plus larges → sensibilité ↑</td><td>RGO (LEAP), cystographie (« all purpose »), vidange gastrique, MUGA tomographique (LEGP), ventriculographie de stress et angiographie de premier passage (tout usage ou haute sensibilité).</td><td>Favoriser la sensibilité quand l'image est très courte (premier passage : images de 40–50 ms). <span class="ref">LEAP = Low Energy All Purpose = BE tout usage.</span></td></tr>
+<tr><td><b>Moyenne énergie</b> (MEGP)</td><td><span class="v">150–300 keV</span></td><td><sup>111</sup>In : Octreoscan, ProstaScint (ME tout usage), cisternographie à l'<sup>111</sup>In, vidange gastrique des liquides à l'<sup>111</sup>In ; <sup>123</sup>I-mIBG cardiaque (« moyenne énergie, ou LE ? », valeurs de référence données pour le LEHR) ; <sup>201</sup>Tl en gated SPECT selon coeur-07 <span class="chk" id="acquisition-01-chk1">à vérifier : pour le <sup>201</sup>Tl on utilise habituellement un collimateur basse énergie (LEHR/LEAP)</span>.</td><td><span class="ref">L'<sup>123</sup>I émet quelques % de photons de haute énergie (&gt; 400 keV) responsables de pénétration septale en BE : d'où l'intérêt du ME pour la quantification mIBG. Le <sup>67</sup>Ga (93–185–300 keV) s'image aussi en ME.</span></td></tr>
+<tr><td><b>Haute énergie</b> (HEGP)</td><td><span class="v">300–600 keV</span>, septas épais</td><td><sup>131</sup>I : BPT/BDT (parallèle, grand champ), <sup>131</sup>I-MIBG, <sup>131</sup>I-norcholestérol (HE à champ large).</td><td>364 keV → HE obligatoire.</td></tr>
+<tr><td><b>Sténopé</b> (pinhole)</td><td>Un seul trou ; agrandissement</td><td>Thyroïde de l'enfant (BEHR parallèle ou sténopé), DMSA (« idéalement »), Perthes (« pin-hole indispensable », centré sur chaque hanche, position normale puis abduction), SO de l'enfant, parathyroïdes (au choix), CZT NM 530c (sténopés focalisés sur 18 cm autour du cœur).</td><td>Avantage : meilleure résolution ; inconvénients : déformation selon l'axe, champ réduit. <span class="ref">Sensibilité faible, agrandissement variable avec la distance (objet à placer au plus près).</span></td></tr>
+<tr><td><b>Éventail</b> (fan-beam)</td><td>Trous convergents dans un plan</td><td>TEMP cérébrale de perfusion (« si disponible, résolution +++ »), DaTSCAN (« de préférence, à défaut BEHR »).</td><td>Réservé à la tête.</td></tr>
+<tr><td><span class="ref"><b>Convergent</b> (cone-beam) / divergent</span></td><td><span class="ref">Trous convergents dans les 2 plans (agrandissement) / divergents (réduction)</span></td><td><span class="ref">Non cités dans les notes ; convergent = petits organes (meilleur compromis résolution–sensibilité), au prix d'un champ réduit.</span></td><td>—</td></tr>
+</tbody>
+</table>
+<div class="nb"><b>NB</b> — Un collimateur à grand nombre de trous de grand diamètre donne une grande sensibilité au détriment de la résolution spatiale (CQ de la γ-caméra). En TEP, la « collimation » est électronique (coïncidence) : pas de collimateur physique.</div>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-01">Gamma caméra</a>, <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/os-14">Pathologies osseuses en pédiatrie</a>, <a class="srcf" href="#/fiche/rein-04">Méthodes isotopiques d'évaluation de la fonction rénale</a>, <a class="srcf" href="#/fiche/rein-05">Place des explorations scintigraphiques dans le RVU</a>, <a class="srcf" href="#/fiche/dig-03">Exploration de la motricité digestive</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/coeur-07">Gated SPECT (TEMPs) — Tomographie myocardique synchronisée au signal ECG</a>, <a class="srcf" href="#/fiche/coeur-11">Scintigraphie myocardique à la ¹²³I-mIBG : innervation sympathique cardiaque</a>, <a class="srcf" href="#/fiche/coeur-14">Caméras CZT (semi-conducteurs)</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/cer-01">Scintigraphie cérébrale de perfusion</a>, <a class="srcf" href="#/fiche/cer-03">Exploration de la neurotransmission dopaminergique (DaTSCAN)</a>, <a class="srcf" href="#/fiche/lcr-01">Transit isotopique du LCR (cisternographie isotopique)</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/ctc-01">Scintigraphie des corticosurrénales à l'¹³¹I-norcholestérol</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/ped-02">Hypothyroïdie congénitale</a></p>
+<h2>IV. Fenêtres en énergie (photopic ± %)</h2>
+<table class="compact">
+<thead><tr><th>Radionucléide</th><th>Pic(s) utilisé(s)</th><th>Fenêtre notée</th><th>Exemples</th></tr></thead>
+<tbody>
+<tr><td><sup>99m</sup>Tc</td><td><span class="v">140 keV</span> (140,5)</td><td><span class="v">20 %</span> (= ± 10 %) ; 15–20 % au réglage du pic ; <span class="v">15 %</span> (parathyroïdes) ; <span class="v">5 %</span> en double isotope</td><td>SO, SRD, DMSA, V/P, TSM, GS, Meckel, salivaire, MIBI sein, soustraction parathyroïdienne.</td></tr>
+<tr><td><sup>201</sup>Tl</td><td>X <span class="v">69–83 keV</span> (« 80 keV ») + γ <span class="v">167 keV</span> (135–167)</td><td><span class="v">30 %</span> sur 80 keV + <span class="v">20 %</span> sur 167 keV ; 167 keV ± 10 % en double isotope avec l'<sup>123</sup>I <span class="chk" id="acquisition-01-chk2">à vérifier : le pic principal du <sup>201</sup>Tl est à ≈ 70 keV (X), 167 keV étant minoritaire</span></td><td>TSM, double isotope Tl/mIBG.</td></tr>
+<tr><td><sup>123</sup>I</td><td><span class="v">159 keV</span></td><td>± <span class="v">15 %</span> (mIBG cardiaque) ; <span class="v">20 %</span> (MIBG du neuroblastome) ; ± 10 % (double isotope avec Tl) ; <span class="v">5 %</span> (soustraction avec le Tc)</td><td>mIBG, thyroïde, parathyroïdes.</td></tr>
+<tr><td><sup>131</sup>I</td><td><span class="v">364 keV</span></td><td><span class="v">30 %</span></td><td>BPT/BDT, <sup>131</sup>I-MIBG.</td></tr>
+<tr><td><sup>111</sup>In</td><td>2 pics <span class="v">173 et 245 keV</span> <span class="chk" id="acquisition-01-chk3">à vérifier : valeur usuelle 171 et 245 keV</span></td><td><span class="v">20 %</span> sur chaque pic</td><td>ProstaScint (Octreoscan : collimateur ME, fenêtres non détaillées).</td></tr>
+<tr><td><sup>67</sup>Ga</td><td>93, 185 et 300 keV</td><td><span class="ref">en pratique 2 à 3 fenêtres (93, 185 ± 300 keV)</span></td><td>Infection (planaire).</td></tr>
+<tr><td><sup>177</sup>Lu</td><td>γ <span class="v">113 et 208 keV</span></td><td>(non précisée)</td><td>Imagerie post-thérapeutique (CE + TEMP/TDM).</td></tr>
+<tr><td><sup>81m</sup>Kr / <sup>133</sup>Xe</td><td><span class="v">190 keV</span> (Kr) / <span class="ref">81 keV (Xe)</span></td><td>(non précisée)</td><td>Ventilation ; Kr + Tc = double isotope V/P simultané.</td></tr>
+<tr><td>Émetteurs β⁺</td><td><span class="v">511 keV</span></td><td>Fenêtre en énergie du circuit de coïncidence</td><td>TEP ; sonde peropératoire : spectrométrie 140–511 keV.</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b>Réglage quotidien du pic</b> : seringue de <span class="v">1 mCi</span> de <sup>99m</sup>Tc donnant un taux de comptage <span class="v">≤ 20 kcoups/s</span> ; repérage du pic à 140 keV, fenêtre 15–20 %.</li>
+<li><b>Pourquoi une fenêtre ?</b> Effet photoélectrique = le photon cède toute son énergie ⇒ mesure précise pour identifier le MRP ; la fenêtre rejette le diffusé Compton (énergie dégradée). <span class="ref">Fenêtre 20 % sur 140 keV = 126–154 keV.</span></li>
+<li><b>Double isotope</b> : fenêtres <b>étroites</b> pour éviter le chevauchement (5 % sur 140 et 5 % sur 159 keV en soustraction parathyroïdienne) ; limiter le diffusé Compton de l'<sup>123</sup>I dans la fenêtre du <sup>201</sup>Tl (TEMP Tl/mIBG). La CZT, grâce à sa meilleure résolution en énergie, rend le double isotope plus facile.</li>
+</ul>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a>, <a class="srcf" href="#/fiche/coeur-02">Tomoscintigraphie myocardique de perfusion</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/coeur-11">Scintigraphie myocardique à la ¹²³I-mIBG : innervation sympathique cardiaque</a>, <a class="srcf" href="#/fiche/coeur-14">Caméras CZT (semi-conducteurs)</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/tne-06">La radiothérapie interne vectorisée (RIV) des TNE</a>, <a class="srcf" href="#/fiche/poumon-01">Explorations radio-isotopiques de l'appareil respiratoire</a>, <a class="srcf" href="#/fiche/rp-01">Tableau des radionucléides : production, désintégration, émissions, période</a>, <a class="srcf" href="#/fiche/inf-01">Place de la médecine nucléaire dans la prise en charge des pathologies infectieuses</a>, <a class="srcf" href="#/fiche/os-04">Affections tumorales bénignes</a></p>
+<h2>V. Matrice, zoom et taille du pixel</h2>
+<table class="compact">
+<thead><tr><th>Type d'acquisition</th><th>Matrice (notes)</th><th>Zoom</th><th>Exemples</th></tr></thead>
+<tbody>
+<tr><td><b>Dynamique</b></td><td><span class="v">64 × 64</span> ou <span class="v">128 × 128</span></td><td>1 (rein 1 à 2 ; salivaire : champ de 25 cm)</td><td>Temps vasculaire SO (64/128), SRD (128 ; 64 ou 128 chez l'enfant), cystographie (64/128), salivaire (64), lymphoscintigraphie (64), Meckel (128), <sup>133</sup>Xe (128), milk scan et vidange gastrique (64).</td></tr>
+<tr><td><b>Statique planaire</b></td><td><span class="v">256 × 256</span> (parfois 128 × 128)</td><td>1 à 2 (DMSA)</td><td>Statiques osseuses, DMSA, perfusion pulmonaire (256 ou 128), thyroïde, MIBI sein, GS, parathyroïdes, BPT, MIBG (<sup>123</sup>I 256 ; <sup>131</sup>I 128).</td></tr>
+<tr><td><b>Corps entier</b></td><td><span class="v">1024 × 256</span> (256 × 1024)</td><td>1</td><td>SO, BPT, MIBG, ProstaScint, parathyroïdes (balayage).</td></tr>
+<tr><td><b>TEMP</b></td><td><span class="v">128 × 128</span> ; <span class="v">64 × 64</span> pour le cœur (ou 128) ; cerveau 128 ou 64</td><td>Cœur <span class="v">1,2–1,5</span></td><td>Os, poumon, SRS, BPT, GS prostate ; TSM (pixel <span class="v">5–7 mm</span>).</td></tr>
+<tr><td><b>Synchronisée</b> (gated, MUGA)</td><td><span class="v">64 × 64</span></td><td>1,2–1,5 (TSM)</td><td>Gated SPECT, ventriculographie planaire et tomographique.</td></tr>
+<tr><td><b>TDM</b> (TEMP/TDM, TEP/TDM)</td><td><span class="v">512 × 512</span></td><td>—</td><td>Tous les examens hybrides.</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Logique : une image dynamique contient peu de coups → petite matrice (moins de bruit par pixel) ; une statique longue → grande matrice (résolution).</li>
+<li><span class="ref">Taille du pixel = champ de vue / (matrice × zoom) ; elle doit rester ≤ 1/2 (idéalement 1/3) de la résolution du système (critère de Nyquist) — d'où le zoom 1,2–1,5 en 64 × 64 pour le cœur.</span></li>
+</ul>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-03">Apport de l'imagerie hybride (SPECT/CT) en médecine nucléaire</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/coeur-02">Tomoscintigraphie myocardique de perfusion</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/rein-02">Place des explorations scintigraphiques dans la stratégie de PEC de l'hydronéphrose néonatale</a>, <a class="srcf" href="#/fiche/rein-04">Méthodes isotopiques d'évaluation de la fonction rénale</a>, <a class="srcf" href="#/fiche/rein-05">Place des explorations scintigraphiques dans le RVU</a>, <a class="srcf" href="#/fiche/slv-01">La scintigraphie salivaire</a>, <a class="srcf" href="#/fiche/dig-02">Diverticule de Meckel</a>, <a class="srcf" href="#/fiche/dig-03">Exploration de la motricité digestive</a>, <a class="srcf" href="#/fiche/lympho-01">Lymphoscintigraphie des membres</a>, <a class="srcf" href="#/fiche/poumon-02">Place de la scintigraphie pulmonaire de perfusion et de ventilation dans le diagnostic de l'embolie pulmonaire</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/cer-01">Scintigraphie cérébrale de perfusion</a></p>
+<h2>VI. Pré-temps ou pré-coups : la statistique de comptage</h2>
+<p>L'image scintigraphique est obtenue en accumulant, pendant un <b>temps donné (pré-temps)</b> ou jusqu'à un <b>nombre donné de scintillations valides (pré-coups)</b>, les événements sur un support mémoire. <span class="ref">Le bruit relatif d'un comptage vaut 1/√N (statistique de Poisson) : il faut quadrupler les coups pour diviser le bruit par 2.</span></p>
+<table class="compact">
+<thead><tr><th>Examen</th><th>Pré-coups</th><th>Pré-temps</th></tr></thead>
+<tbody>
+<tr><td>SO, statiques</td><td><span class="v">150–250 kcoups</span> (articulations distales) ; <span class="v">250–400 kcoups</span> (articulations intermédiaires, crâne) ; <span class="v">700–1000 kcoups</span> (squelette thoraco-abdomino-pelvien) ; <span class="v">250 kcoups</span> (prostate)</td><td>Tissulaire <span class="v">3–5 min</span>/image ; tardif <span class="v">4–10 min</span>/image</td></tr>
+<tr><td>Poumon</td><td>Perfusion <span class="v">400–1000 kcoups</span> ; ventilation <span class="v">200–500 kcoups</span> (aérosols : 250–300)</td><td>—</td></tr>
+<tr><td>DMSA</td><td><span class="v">250–300 kcoups</span></td><td><span class="v">10 min</span></td></tr>
+<tr><td>Meckel / salivaire</td><td><span class="v">300–500 kcoups</span> / <span class="v">300 kcoups</span></td><td>—</td></tr>
+<tr><td>Cisternographie</td><td><span class="v">250 kcoups</span></td><td>ou <span class="v">5 min</span></td></tr>
+<tr><td>Mammoscintigraphie MIBI</td><td><span class="v">250 kcoups</span></td><td><span class="v">10 min</span></td></tr>
+<tr><td>Parathyroïdes (statiques)</td><td>—</td><td><span class="v">10–15 min</span> (au minimum antérieure 10 min)</td></tr>
+<tr><td>GS (sein)</td><td>—</td><td><span class="v">5–10 min</span> par incidence</td></tr>
+<tr><td>BPT <sup>131</sup>I</td><td><span class="v">200 kcoups</span></td><td><span class="v">10–15 min</span></td></tr>
+<tr><td>MIBG (neuroblastome) / mIBG cardiaque</td><td>—</td><td><span class="v">10–15 min</span> (statiques préférables au CE) / <span class="v">10 min</span></td></tr>
+<tr><td>Octreoscan / <sup>131</sup>I-norcholestérol</td><td>—</td><td><span class="v">10 min</span> (J0), <span class="v">15 min</span> (J1) / <span class="v">15 min</span> par incidence</td></tr>
+<tr><td>Gated SPECT / MUGA</td><td><span class="v">≥ 400 kcoups</span> par intervalle / <span class="v">400 kcoups</span> (16 images), <span class="v">600 kcoups</span> (analyse de Fourier)</td><td>—</td></tr>
+</tbody>
+</table>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-01">Gamma caméra</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/poumon-01">Explorations radio-isotopiques de l'appareil respiratoire</a>, <a class="srcf" href="#/fiche/poumon-02">Place de la scintigraphie pulmonaire de perfusion et de ventilation dans le diagnostic de l'embolie pulmonaire</a>, <a class="srcf" href="#/fiche/rein-04">Méthodes isotopiques d'évaluation de la fonction rénale</a>, <a class="srcf" href="#/fiche/dig-02">Diverticule de Meckel</a>, <a class="srcf" href="#/fiche/slv-01">La scintigraphie salivaire</a>, <a class="srcf" href="#/fiche/lcr-01">Transit isotopique du LCR (cisternographie isotopique)</a>, <a class="srcf" href="#/fiche/sein-01">Place de la médecine nucléaire dans la prise en charge du cancer du sein</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/gg-01">Ganglion sentinelle</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/coeur-11">Scintigraphie myocardique à la ¹²³I-mIBG : innervation sympathique cardiaque</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/ctc-01">Scintigraphie des corticosurrénales à l'¹³¹I-norcholestérol</a>, <a class="srcf" href="#/fiche/coeur-07">Gated SPECT (TEMPs) — Tomographie myocardique synchronisée au signal ECG</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a></p>
+<h2>VII. Corps entier : vitesse de balayage</h2>
+<table>
+<thead><tr><th>Examen</th><th>Vitesse</th><th>Remarque</th></tr></thead>
+<tbody>
+<tr><td>SO, temps tissulaire (précoce)</td><td><span class="v">25–30 cm/min</span> (mémo : CE à 30 cm/min)</td><td>Valeur marquée « à vérifier » dans les notes elles-mêmes.</td></tr>
+<tr><td>SO, temps osseux tardif</td><td><span class="v">10–15 cm/min</span> (mémo : 15 cm/min ; neuroblastome 15 ; prostate 10–15)</td><td>Chez l'enfant, statiques à la place du CE possibles. On peut optimiser l'image en jouant sur la vitesse et sur le délai injection–acquisition.</td></tr>
+<tr><td>Lymphoscintigraphie</td><td><span class="v">10 cm/min</span></td><td>Distribution de l'activité (MI, bassin, région thoraco-abdominale).</td></tr>
+<tr><td>Octreoscan (<sup>111</sup>In)</td><td><span class="dev" id="acquisition-01-dev1" title="Lecture déduite du contexte (écriture peu lisible)">12 cm/min</span></td><td>Lecture déduite.</td></tr>
+<tr><td>BPT <sup>131</sup>I</td><td><span class="v">8 cm/min</span> (8–12 cm/min selon cdt-11)</td><td>+ statiques cervico-thoraciques systématiques.</td></tr>
+<tr><td>MIBG <sup>123</sup>I / <sup>131</sup>I</td><td><span class="v">8 cm/min</span> (« ? » dans les notes pour l'<sup>131</sup>I)</td><td>Statiques préférables (effet de bord du CE).</td></tr>
+</tbody>
+</table>
+<div class="nb"><b>Logique</b> — La vitesse diminue quand le taux de comptage baisse : précoce Tc (sang + os, beaucoup d'activité) &gt; tardif Tc &gt; lympho (petite activité injectée) &gt; iode 131 / MIBG (faible activité, collimateur HE).</div>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/lympho-01">Lymphoscintigraphie des membres</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/cdt-02">Prise en charge du cancer différencié de la thyroïde</a>, <a class="srcf" href="#/fiche/cdt-11">Apport de l'imagerie hybride dans les CDT</a>, <a class="srcf" href="#/fiche/add-22">Tableaux récapitulatifs : activités injectées, protocoles et dosimétrie</a></p>
+<h2>VIII. TEMP (SPECT) : orbite, projections, temps par pas, reconstruction</h2>
+<p><b>Règle générale</b> (TEMP/TDM) : matrice <span class="v">128 × 128</span> ; orbite circulaire ou elliptique de <span class="v">180° ou 360°</span> ; <span class="v">32 à 64 projections</span> de <span class="v">10 à 40 s</span> ; reconstruction FBP (rétroprojection filtrée) ou itérative ; acquisition en « step and shoot », γ-caméra mono- ou multi-têtes.</p>
+<table class="compact">
+<thead><tr><th>Examen</th><th>Orbite</th><th>Projections × temps</th><th>Matrice</th><th>Reconstruction / filtre</th></tr></thead>
+<tbody>
+<tr><td>SO (TEMP/TDM)</td><td>360° (180° ou 360° : prostate, NB)</td><td>64 × <span class="v">10–30 s</span> (30 s : prostate, NB)</td><td>128²</td><td>OSEM <span class="v">3–5 itérations, 8–10 sous-ensembles</span> + CA, diffusé, PSF ; post-filtre gaussien (FWHM 4–10 mm) ou Butterworth (10 / 0,5)</td></tr>
+<tr><td>TSM</td><td><b>180° OAD (+45°) → OPG (−45°)</b> ou 360°</td><td><span class="v">32 × 25 s</span> ; ou 64 × 25–40 s</td><td>64² (128²), zoom 1,2–1,5</td><td>FBP ou itérative ; Butterworth, Hanning, Hamming</td></tr>
+<tr><td>V/P pulmonaire</td><td>180° par tête (ou 360°)</td><td>64 (EANM) ; P <span class="v">5 s</span>, V <span class="v">10 s</span>/proj. (variantes 15–30 s)</td><td>128² (64² ?)</td><td>OSEM <span class="v">2 itérations, 8 sous-ensembles</span> (peu d'itérations → ↓ BDF) ; filtre peu lissant</td></tr>
+<tr><td>Perfusion cérébrale</td><td>360°</td><td>64 ; durée totale <span class="v">30–45 min</span> (jamais &lt; 20 min)</td><td>128² ou 64²</td><td>FBP ou itérative ; Butterworth ; CA indispensable pour NGC/hippocampe</td></tr>
+<tr><td>DaTSCAN</td><td>360°</td><td>durée <span class="v">25 min</span></td><td>—</td><td>Correction d'atténuation ; quantification possible</td></tr>
+<tr><td>MIBG <sup>123</sup>I / <sup>131</sup>I</td><td>—</td><td><span class="v">64 × 30 s</span> / <span class="v">32 × 1 min</span></td><td>—</td><td>—</td></tr>
+<tr><td>SRS <sup>111</sup>In / Tektrotyd</td><td>—</td><td>60 (64 ?) × <span class="v">30–60 s</span></td><td>128²</td><td>OSEM 6 it. × 8 sous-ens. (<sup>111</sup>In) / 5 it. × 10 sous-ens. (Tc)</td></tr>
+<tr><td>BPT <sup>131</sup>I</td><td>360°</td><td><span class="v">64 × 30 s</span></td><td>128²</td><td>Itérative, filtre de Gauss</td></tr>
+<tr><td>Parathyroïdes</td><td>180–360° (−90° à +90°)</td><td>60 images de 30 s ; ou 64–120 proj. de <span class="dev" id="acquisition-01-dev2" title="Lecture déduite du contexte (écriture peu lisible)">20 s</span> (30 s pour la tardive)</td><td>128²</td><td>FBP ou itérative ; coupes transverses, coronales, sagittales, 3D</td></tr>
+<tr><td>GS prostate</td><td>—</td><td><span class="v">64 × 30 s</span></td><td>128²</td><td>—</td></tr>
+<tr><td>MUGA tomographique</td><td>180°</td><td><span class="v">32 pas de 50–60 s</span></td><td>64²</td><td>Synchronisée 8–16 intervalles</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b>180° ou 360° ?</b> 180° pour un organe excentré en avant et à gauche (cœur). 360° : moins de distorsion géométrique, répartition plus homogène, mais acquisition plus longue (risque de mouvement), ↓ résolution et ↓ rapport signal/bruit pour le cœur.</li>
+<li><b>Orbite</b> circulaire ou elliptique ; en TSM, éviter d'éloigner le détecteur de l'apex (artéfact antéro-apical).</li>
+<li><b>Itératif (OSEM)</b> vs FBP : ↓ bruit (↓ artéfacts en étoile), intègre correction d'atténuation et du diffusé → ↑ S/BDF, mais ↑ temps de calcul. <b>Filtre trop lissant</b> → ↓ sévérité et étendue des anomalies (perte d'information).</li>
+<li>Contrôle obligatoire du <b>centre de rotation</b> (CQ hebdomadaire) ; rechercher un mouvement sur le sinogramme et en mode ciné.</li>
+</ul>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-03">Apport de l'imagerie hybride (SPECT/CT) en médecine nucléaire</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/nb-01">Place de la médecine nucléaire dans la prise en charge du neuroblastome</a>, <a class="srcf" href="#/fiche/coeur-02">Tomoscintigraphie myocardique de perfusion</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/coeur-07">Gated SPECT (TEMPs) — Tomographie myocardique synchronisée au signal ECG</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/poumon-01">Explorations radio-isotopiques de l'appareil respiratoire</a>, <a class="srcf" href="#/fiche/poumon-02">Place de la scintigraphie pulmonaire de perfusion et de ventilation dans le diagnostic de l'embolie pulmonaire</a>, <a class="srcf" href="#/fiche/cer-01">Scintigraphie cérébrale de perfusion</a>, <a class="srcf" href="#/fiche/cer-03">Exploration de la neurotransmission dopaminergique (DaTSCAN)</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/cdt-11">Apport de l'imagerie hybride dans les CDT</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a></p>
+<h2>IX. Synchronisation (gating)</h2>
+<table class="compact">
+<thead><tr><th>Paramètre</th><th>Gated SPECT (TSM)</th><th>Ventriculographie à l'équilibre (MUGA)</th><th>Premier passage</th></tr></thead>
+<tbody>
+<tr><td>Signal</td><td colspan="2">ECG, 3 électrodes ; synchronisation sur l'onde R, qui doit être ≈ 3 × plus ample que T et P (inverser les électrodes si QRS négatifs)</td><td>Pas de gating : sommation des cycles du passage du bolus</td></tr>
+<tr><td>Intervalles par RR</td><td><span class="v">8</span> (meilleure cinétique, meilleur S/B) ou <span class="v">16</span> (précision FEVG et VTS)</td><td><span class="v">16</span> (standard) ou <span class="v">32</span> (fonction diastolique)</td><td>Images de <span class="v">40–50 ms</span> pendant 30–60 s</td></tr>
+<tr><td>Fenêtre d'acceptation</td><td><span class="v">20 %</span> (RR ± 10 %), élargissable à 100 % (RR ± 50 %) si FC variable ; cycles rejetés &lt; 20 %</td><td><span class="v">10–20 %</span> de l'histogramme RR ; jusqu'à 10–15 % de cycles irréguliers acceptables</td><td>—</td></tr>
+<tr><td>Statistique</td><td><span class="v">≥ 400 kcoups</span>/intervalle (allonger le temps si 16 intervalles)</td><td><span class="v">400 kcoups</span> (16 images) ; <span class="v">600 kcoups</span> si Fourier</td><td>Bolus &lt; 5 s, mode liste</td></tr>
+<tr><td>Limites</td><td>CI : FA irrégulière, extrasystoles &gt; 1/6 des cycles</td><td>Arythmies (FA, ESV, PM) : évaluation moins précise</td><td>Qualité du bolus</td></tr>
+</tbody>
+</table>
+<p>En TEP : correction des mouvements par <b>synchronisation ECG</b> (cœur, endocardite) et <b>respiratoire</b> (lésions pulmonaires mobiles).</p>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/coeur-02">Tomoscintigraphie myocardique de perfusion</a>, <a class="srcf" href="#/fiche/coeur-06">Tomoscintigraphie myocardique de perfusion (suite)</a>, <a class="srcf" href="#/fiche/coeur-07">Gated SPECT (TEMPs) — Tomographie myocardique synchronisée au signal ECG</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/tep-01">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/coeur-13">Infections cardiovasculaires : TEP et pathologies infectieuses</a>, <a class="srcf" href="#/fiche/poumon-03">Place de la médecine nucléaire dans la prise en charge des maladies pulmonaires non thrombo-emboliques</a></p>
+<h2>X. Acquisitions dynamiques : cadences d'images</h2>
+<table class="compact">
+<thead><tr><th>Phénomène étudié</th><th>Cadence</th><th>Durée totale</th><th>Examens</th></tr></thead>
+<tbody>
+<tr><td>Premier passage cardiaque</td><td><span class="v">40–50 ms</span>/image</td><td>30–60 s</td><td>Angiographie isotopique, shunts (Qp/Qs).</td></tr>
+<tr><td>Arrivée vasculaire</td><td><span class="v">1 s</span>/image (1–2 s)</td><td><span class="v">60 s</span> (30–60 images)</td><td>SO temps vasculaire, prothèse, SRD, transplant, hémorragie digestive (phase angiographique facultative).</td></tr>
+<tr><td>Perfusion salivaire</td><td><span class="v">2 s</span>/image (30 images)</td><td>1 min, puis <span class="v">19 × 1 min</span></td><td>Scintigraphie salivaire (stimulation à 10–20 min).</td></tr>
+<tr><td>Reflux vésico-urétéral</td><td><span class="v">1–5 s</span>/image</td><td>Remplissage → vidange (× 3 cycles)</td><td>Cystographie directe et indirecte.</td></tr>
+<tr><td>Fonction rénale</td><td><span class="v">15 s</span>/image (80 images)</td><td>≈ 20 min (30 min en SRD de base sous IEC)</td><td>SRD.</td></tr>
+<tr><td>Transit / reflux œsophagien</td><td><span class="v">30 s</span>/image</td><td>10 min (transit) ; 15–60 min (RGO) ; milk scan 10–30 s/image sur 60 min</td><td>Motricité digestive.</td></tr>
+<tr><td>Saignement digestif</td><td><span class="v">30 s ou 60 s</span>/image</td><td>≈ <span class="dev" id="acquisition-01-dev3" title="Lecture déduite du contexte (écriture peu lisible)">20 min</span> puis statiques tardives</td><td>GR marqués : 30 s = meilleure localisation ; 60 s = meilleure statistique (saignements lents).</td></tr>
+<tr><td>Meckel</td><td>30 images de 1 min (« 2 s/image » également noté) ; 30 à 60 s (add-22)</td><td>30 min puis statiques (tardive 90 min)</td><td>Pertechnétate.</td></tr>
+<tr><td>Vidange gastrique</td><td><span class="v">30–60 s</span>/image</td><td>90 min puis statiques de 1 min jusqu'à 3–4 h</td><td>Repas marqué.</td></tr>
+<tr><td>Drainage lymphatique</td><td><span class="v">1 min</span>/image (40 images)</td><td><span class="v">40 min</span> (mouvements les 20 dernières min)</td><td>Lymphoscintigraphie.</td></tr>
+<tr><td>Parathyroïdes (AFSD)</td><td>30 s (ou 2 min)/image</td><td>5–30 min (ou 20 min)</td><td>Analyse factorielle (supplantée par la SPECT/CT).</td></tr>
+<tr><td>Ventilation <sup>133</sup>Xe</td><td>Phases</td><td>Remplissage (apnée 15 s), équilibre 5 min, vidange 5–10 min</td><td>Ventilation dynamique.</td></tr>
+<tr><td>TEP <sup>82</sup>Rb / CZT</td><td>Mode liste, quelques secondes</td><td>Démarrée pendant l'injection</td><td>Quantification de la réserve coronaire.</td></tr>
+</tbody>
+</table>
+<div class="nb"><b>Règle</b> — Plus le phénomène est rapide, plus l'image est courte et la matrice petite ; le prix à payer est un faible nombre de coups par image (compromis résolution temporelle / statistique, bien illustré par le choix 30 s vs 60 s dans les hémorragies digestives).</div>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/os-12">Atteintes orthopédiques</a>, <a class="srcf" href="#/fiche/rein-04">Méthodes isotopiques d'évaluation de la fonction rénale</a>, <a class="srcf" href="#/fiche/rein-05">Place des explorations scintigraphiques dans le RVU</a>, <a class="srcf" href="#/fiche/rein-07">Rôle de la scintigraphie rénale dynamique dans l'exploration de l'HTA d'origine rénovasculaire</a>, <a class="srcf" href="#/fiche/slv-01">La scintigraphie salivaire</a>, <a class="srcf" href="#/fiche/dig-01">Exploration isotopique des hémorragies digestives</a>, <a class="srcf" href="#/fiche/dig-02">Diverticule de Meckel</a>, <a class="srcf" href="#/fiche/dig-03">Exploration de la motricité digestive</a>, <a class="srcf" href="#/fiche/lympho-01">Lymphoscintigraphie des membres</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/poumon-02">Place de la scintigraphie pulmonaire de perfusion et de ventilation dans le diagnostic de l'embolie pulmonaire</a>, <a class="srcf" href="#/fiche/coeur-12">TEP en cardiologie</a>, <a class="srcf" href="#/fiche/coeur-14">Caméras CZT (semi-conducteurs)</a>, <a class="srcf" href="#/fiche/add-22">Tableaux récapitulatifs : activités injectées, protocoles et dosimétrie</a></p>
+<h2>XI. TEMP/TDM (SPECT/CT)</h2>
+<table class="compact">
+<thead><tr><th>Paramètre TDM</th><th>Règle générale</th><th>SO</th><th>Autres fiches</th></tr></thead>
+<tbody>
+<tr><td>Moment</td><td colspan="3">TDM immédiatement après la TEMP, sans bouger le patient (caméra TEMP multi-têtes + TDM spiralée multibarrettes)</td></tr>
+<tr><td>Tension</td><td><span class="v">120–140 kV</span></td><td>120 kV</td><td>130 kV (SRS) ; 120 kV (SO prostate, TEP FDG)</td></tr>
+<tr><td>Charge</td><td><span class="v">80 mAs</span> (correction d'atténuation) ; <span class="v">300–350 mAs</span> (diagnostique)</td><td>50–200 mA (80 en moyenne)</td><td>80 mA (SRS, SO prostate, TEP FDG TNE) ; 60 mA (BPT)</td></tr>
+<tr><td>Pitch</td><td><span class="v">1,5</span></td><td>1 à 2</td><td>1,5 (SRS, TNE) ; 2 (?) (BPT)</td></tr>
+<tr><td>Coupes</td><td>—</td><td>1,25 mm (extrémités) ; 2–3 mm (rachis) ; filtre dur haute résolution</td><td>2–5 mm jointives (SRS) ; collimation 2 × 2,5 mm (BPT)</td></tr>
+<tr><td>Matrice</td><td><span class="v">512 × 512</span></td><td>512²</td><td>512²</td></tr>
+<tr><td>Particularités</td><td colspan="3">Poumon : TDM sans PDC, même position, apnée expiratoire 10–12 s. Surcoût dosimétrique ≈ <span class="v">1,5–2 mSv</span> par champ (TDM low dose).</td></tr>
+</tbody>
+</table>
+<p><b>Les 6 intérêts</b> de l'hybride : ① correction d'atténuation (carte d'atténuation des γ obtenue par la TDM) ; ② localisation topographique (vertèbres, crâne, segments pulmonaires ou hépatiques) ; ③ ↑ Se et Sp (↓ faux ⊕/⊖ et CR incertains) ; ④ meilleure quantification (ROI mieux délimitées) ; ⑤ description morphologique (si TDM diagnostique) ; ⑥ dosimétrie interne (RIV personnalisée).</p>
+<table>
+<thead><tr><th></th><th>Planaire</th><th>TEMP</th><th>TEMP/TDM</th></tr></thead>
+<tbody>
+<tr><td>Sensibilité</td><td><span class="v">80 %</span></td><td><span class="v">90 %</span></td><td><span class="v">95 %</span></td></tr>
+<tr><td>Spécificité</td><td><span class="v">70 %</span></td><td><span class="v">80 %</span></td><td><span class="v">95 %</span></td></tr>
+</tbody>
+</table>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-03">Apport de l'imagerie hybride (SPECT/CT) en médecine nucléaire</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/cdt-11">Apport de l'imagerie hybride dans les CDT</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/poumon-02">Place de la scintigraphie pulmonaire de perfusion et de ventilation dans le diagnostic de l'embolie pulmonaire</a>, <a class="srcf" href="#/fiche/add-08">Activités injectées et dosimétrie</a></p>
+<h2>XII. TEP et TEP/TDM</h2>
+<table class="compact">
+<thead><tr><th>Étape</th><th>Ce qu'il faut savoir (notes)</th></tr></thead>
+<tbody>
+<tr><td>Détection</td><td>Annihilation → 2 γ de <span class="v">511 keV</span> à 180° ; détection en <b>coïncidence</b> : fenêtre temporelle (« 6 à 15 ms » <span class="chk" id="acquisition-01-chk4">à vérifier : fenêtre de coïncidence de quelques ns (≈ 6–15 ns)</span>) + fenêtre en énergie ; ligne de réponse (LOR) ; projections rangées dans un <b>sinogramme</b>. Pas de collimateur.</td></tr>
+<tr><td>Événements</td><td>Coïncidences vraies, <b>fortuites (aléatoires)</b> et <b>diffusées</b> ; temps mort (durée d'intégration dans le cristal → perte de sensibilité).</td></tr>
+<tr><td>Temps de vol (TOF)</td><td>Écart de temps d'arrivée des 2 photons → position de l'annihilation sur la LOR <span class="chk" id="acquisition-01-chk5">à vérifier : la résolution temporelle TOF est de l'ordre de quelques centaines de ps</span>. <span class="ref">Bénéfice : ↑ rapport signal/bruit, permettant de réduire temps ou activité.</span></td></tr>
+<tr><td>Mode / temps par pas</td><td>Mode 3D ; <sup>18</sup>F-NaF : <span class="v">1–2 min par position de lit</span> ; examen de 20–30 min. <span class="ref">FDG : habituellement 2–3 min/pas selon l'activité et la machine (EANM 2015).</span></td></tr>
+<tr><td>Champ</td><td>FDG : base du crâne → mi-cuisses, en commençant par la partie inférieure (vessie) ; vertex → mi-cuisses (sein) ; crâne → mi-cuisses (PSMA) ; corps entier selon l'indication.</td></tr>
+<tr><td>Reconstruction</td><td>FBP ou itérative (<b>OSEM</b>, le plus utilisé : ↑ temps de calcul, ↓ artéfacts en étoile) ; filtrage avant ou après reconstruction.</td></tr>
+<tr><td>Corrections</td><td>Coïncidences aléatoires et diffusées, volume partiel, <b>atténuation</b> (transmission TDM, ou source externe : allonge l'examen), mouvement (ECG, respiratoire). Images <b>non corrigées</b> d'atténuation à relire près des prothèses métalliques (NaF, endocardite sur prothèse).</td></tr>
+<tr><td>Quantification</td><td>Calibration sur fantôme cylindrique (coups/pixel → Bq/mL) ; SUV = activité (Bq/mL) / [activité injectée corrigée de la décroissance (Bq) / poids (g)], en g/mL ; SUL (masse maigre), SUVpeak, MTV, TLG ; enfant : SUV pondéré à la surface corporelle (Haycock).</td></tr>
+<tr><td>TDM associée</td><td><span class="v">120 kV</span>, <span class="v">80 mA</span>, pitch <span class="v">1,5</span>, 512 × 512 ; TDM injectée préférable (cancer du poumon).</td></tr>
+</tbody>
+</table>
+<h3>Délais injection → acquisition des traceurs TEP (rappel des notes)</h3>
+<table class="compact">
+<thead><tr><th>Traceur</th><th>Délai</th><th>Particularités d'acquisition</th></tr></thead>
+<tbody>
+<tr><td><sup>18</sup>F-FDG (oncologie)</td><td><span class="v">60 min</span> (repos strict 45–60 min, vessie vidée)</td><td>Infection : précoce <span class="dev" id="acquisition-01-dev4" title="Lecture déduite du contexte (écriture peu lisible)">30 min</span> puis 1 h ; endocardite : tardive à 3 h « ?? » ; cerveau : <span class="v">30 min</span> après 10 min de repos.</td></tr>
+<tr><td><sup>18</sup>F-NaF</td><td><span class="v">45–60 min</span> (30 min à 4 h) ; tardive 90–120 min</td><td>1–2 min/pas en 3D ; bras au-dessus de la tête.</td></tr>
+<tr><td><sup>18</sup>F-DOPA</td><td><span class="v">30–60 min</span></td><td>Insulinome, CMT : précoce 10 min (5 min avec carbidopa).</td></tr>
+<tr><td><sup>68</sup>Ga-DOTA-peptides</td><td><span class="v">45–60 min</span></td><td>—</td></tr>
+<tr><td><sup>68</sup>Ga-PSMA-11</td><td>Précoce quelques min ; <span class="v">60 min</span> ; tardive 95 min</td><td>Crâne → mi-cuisses ; furosémide.</td></tr>
+<tr><td><sup>18</sup>F-choline / fluorocholine</td><td>50 min – 1 h 10 (prostate) ; 10 + 60 min (parathyroïdes)</td><td>Dynamique précoce pelvienne facultative.</td></tr>
+<tr><td><sup>18</sup>F-FES</td><td><span class="v">60 min</span></td><td>—</td></tr>
+<tr><td><sup>82</sup>Rb / <sup>13</sup>NH<sub>3</sub></td><td><span class="dev" id="acquisition-01-dev5" title="Lecture déduite du contexte (écriture peu lisible)">≈ 2 min</span> / 3–4 min</td><td>Dynamique démarrée pendant l'injection (réserve coronaire).</td></tr>
+</tbody>
+</table>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/tep-01">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/add-06">Bases physiques de la TEP</a>, <a class="srcf" href="#/fiche/tep-02">TEP au ¹⁸F-FDG en cancérologie</a>, <a class="srcf" href="#/fiche/tep-04">Lymphome de Hodgkin de l'enfant : place de la TEP au FDG</a>, <a class="srcf" href="#/fiche/add-02">TEP au ¹⁸F-FNa (fluorure de sodium)</a>, <a class="srcf" href="#/fiche/prostate-01">Place de la médecine nucléaire dans la prise en charge du cancer de la prostate</a>, <a class="srcf" href="#/fiche/prostate-02">TEP PSMA et cancer de la prostate</a>, <a class="srcf" href="#/fiche/tne-05">Tumeurs neuroendocrines</a>, <a class="srcf" href="#/fiche/poumon-03">Place de la médecine nucléaire dans la prise en charge des maladies pulmonaires non thrombo-emboliques</a>, <a class="srcf" href="#/fiche/add-03">Cancer du poumon et TEP au FDG</a>, <a class="srcf" href="#/fiche/coeur-08">Place de la médecine nucléaire dans l'étude de la viabilité myocardique post-IDM</a>, <a class="srcf" href="#/fiche/coeur-12">TEP en cardiologie</a>, <a class="srcf" href="#/fiche/coeur-13">Infections cardiovasculaires : TEP et pathologies infectieuses</a>, <a class="srcf" href="#/fiche/cer-02">Scintigraphie cérébrale au FDG</a>, <a class="srcf" href="#/fiche/inf-01">Place de la médecine nucléaire dans la prise en charge des pathologies infectieuses</a>, <a class="srcf" href="#/fiche/pth-01">L'hyperparathyroïdie</a>, <a class="srcf" href="#/fiche/sein-01">Place de la médecine nucléaire dans la prise en charge du cancer du sein</a>, <a class="srcf" href="#/fiche/add-21">Cancer du sein : place de la médecine nucléaire</a></p>
+<h2>XIII. Contrôle qualité lié à l'acquisition</h2>
+<table>
+<thead><tr><th>Fréquence</th><th>Tests</th></tr></thead>
+<tbody>
+<tr><td>Journalier</td><td>Pic (réglage du photopic), uniformité, sensibilité</td></tr>
+<tr><td>Hebdomadaire</td><td>Centre de rotation (TEMP), linéarité, résolution</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Paramètres NEMA : résolution spatiale (largeur à mi-hauteur), résolution en énergie RE = ΔE/E × 100, linéarité, uniformité intégrale UI = (Max − Min)/(Max + Min) × 100, sensibilité, centre de rotation.</li>
+<li>Temps mort : saturation de l'électronique aux forts taux de comptage (d'où la limite de 20 kcoups/s pour le réglage du pic).</li>
+<li>CQ « patient » : mode ciné et sinogramme (mouvement), activité extracérébrale (TEMP cérébrale), histogramme RR (MUGA).</li>
+</ul>
+<p class="sources">Sources : <a class="srcf" href="#/fiche/gamma-02">Contrôle qualité de la γ caméra</a>, <a class="srcf" href="#/fiche/os-02">Exploration isotopique de l'os : scintigraphie osseuse aux biphosphonates technétiés</a>, <a class="srcf" href="#/fiche/cer-01">Scintigraphie cérébrale de perfusion</a>, <a class="srcf" href="#/fiche/coeur-15">Ventriculographie isotopique (MUGA / ERNA)</a>, <a class="srcf" href="#/fiche/add-06">Bases physiques de la TEP</a></p>
+<div class="autotest">
+<h2>Testez-vous</h2>
+<table class="qr"><tbody>
+<tr><td>Quelles sont les gammes d'énergie des collimateurs BE, ME et HE ?</td><td>BE 70–150 keV (septas fins) ; ME 150–300 keV ; HE 300–600 keV (septas épais).</td></tr>
+<tr><td>Quel collimateur pour l'<sup>131</sup>I ? pour l'<sup>111</sup>In ? pour la TEMP cérébrale ?</td><td>Haute énergie ; moyenne énergie ; fan-beam (à défaut BEHR).</td></tr>
+<tr><td>Avantages et inconvénients du sténopé ?</td><td>Meilleure résolution, agrandissement ; déformation selon l'axe, champ réduit.</td></tr>
+<tr><td>Fenêtres en énergie du <sup>99m</sup>Tc, de l'<sup>131</sup>I et du <sup>201</sup>Tl ?</td><td>140 keV, 20 % ; 364 keV, 30 % ; 30 % sur 80 keV + 20 % sur 167 keV.</td></tr>
+<tr><td>Pourquoi des fenêtres de 5 % en double isotope ?</td><td>Éviter le chevauchement des deux spectres (diffusé Compton de l'isotope le plus énergétique).</td></tr>
+<tr><td>Matrices d'une dynamique, d'une statique, d'un corps entier, d'une TEMP et d'une TDM ?</td><td>64² (ou 128²) ; 256² ; 1024 × 256 ; 128² (cœur 64²) ; 512².</td></tr>
+<tr><td>Vitesse de balayage d'une SO tardive, d'une lymphoscintigraphie, d'un BPT ?</td><td>10–15 cm/min ; 10 cm/min ; 8 cm/min.</td></tr>
+<tr><td>Paramètres TEMP de la règle générale (gamma-03) ?</td><td>128², orbite circulaire/elliptique 180° ou 360°, 32–64 projections de 10–40 s, FBP ou itératif.</td></tr>
+<tr><td>Paramètres du gated SPECT ?</td><td>Onde R, 8 ou 16 intervalles, fenêtre 20 % (RR ± 10 %), ≥ 400 kcoups/intervalle.</td></tr>
+<tr><td>Paramètres TDM d'une TEMP/TDM (correction d'atténuation vs diagnostique) ?</td><td>120–140 kV ; 80 mAs vs 300–350 mAs ; pitch 1,5 ; 512².</td></tr>
+<tr><td>Se/Sp du planaire, de la TEMP et de la TEMP/TDM ?</td><td>80/70 % ; 90/80 % ; 95/95 %.</td></tr>
+<tr><td>Tests de CQ journaliers et hebdomadaires ?</td><td>Journaliers : pic, uniformité, sensibilité ; hebdomadaires : centre de rotation, linéarité, résolution.</td></tr>
+</tbody></table>
+</div>
