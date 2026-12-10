@@ -6427,7 +6427,7 @@
 {"id":"coeur-02-z6427","f":"coeur-02","b":"Signes indirects de dysfonction VG : TID ( < 1,19 ), rapport poumon/cœur (normal < 0,4 MIBI,","v":"< 0,5","a":"Tl), fixation du VD.","h":""}
 {"id":"coeur-02-z6428","f":"coeur-02","b":"Mouvement du patient","v":"≥ 2 pixels","a":"→ artéfact significatif.","h":""}
 {"id":"coeur-02-z6429","f":"coeur-02","b":"Patient à faible risque avec score d'Agatston","v":"> 400","a":".","h":"1. Diagnostic de l'insuffisance coronaire"}
-{"id":"coeur-02-z6430","f":"coeur-02","b":"Allaitement : interruption","v":"24 h","a":"pour le Tc et définitive pour le 201 Tl à vérifier : pour le 201 Tl, interruption usuellement recommandée de 48 h…","h":"III. Contre-indications"}
+{"id":"coeur-02-z6430","f":"coeur-02","b":"Allaitement : interruption","v":"24 h","a":"pour le Tc et de 48 h (CIPR 106) à 2 semaines (NRC) pour le 201 Tl (pas d'arrêt définitif).","h":"III. Contre-indications"}
 {"id":"coeur-02-z6431","f":"coeur-02","b":"Arrêt des traitements si scintigraphie diagnostique : BB et ICa ++ pendant","v":"48 h","a":"et dérivés nitrés (DN) 24 h (sous la responsabilité du cardiologue).","h":"V. Préparation du patient"}
 {"id":"coeur-02-z6432","f":"coeur-02","b":"Arrêt des traitements si scintigraphie diagnostique : BB et ICa ++ pendant 48 h et dérivés nitrés (DN)","v":"24 h","a":"(sous la responsabilité du cardiologue).","h":"V. Préparation du patient"}
 {"id":"coeur-02-z6433","f":"coeur-02","b":"En cas d'épreuve pharmacologique : arrêt des bases xanthiques (café, thé, chocolat, cola) pendant","v":"12 h","a":"avant l'examen et de la théophylline pendant 05 jours .","h":"V. Préparation du patient"}
@@ -6518,7 +6518,7 @@
 {"id":"coeur-03-z6518","f":"coeur-03","b":"des branches ventriculaires :","v":"03 à 04","a":", de trajet descendant ( marginales ), vascularisant la paroi latérale du VG.","h":"3.1. Artère coronaire gauche"}
 {"id":"coeur-03-z6519","f":"coeur-03","b":"des branches descendantes destinées à la vascularisation ventriculaire :","v":"04–05","a":"branches ( marginales droites ) ;","h":"3.2. Artère coronaire droite"}
 {"id":"coeur-03-z6520","f":"coeur-03","b":"des septales :","v":"1/3","a":"postérieur du septum.","h":"3.2. Artère coronaire droite"}
-{"id":"coeur-03-z6521","f":"coeur-03","b":"Le myocarde dépense une énergie considérable : il pompe","v":"13 000 à 17 000 litres","a":"de sang par jour à vérifier : valeur usuelle ≈ 7 000–8 000 L/jour (≈ 5 L/min) .","h":"4. Rappel métabolique"}
+{"id":"coeur-03-z6521","f":"coeur-03","b":"Le myocarde dépense une énergie considérable : il pompe","v":"≈ 7 000 à 8 000 litres","a":"de sang par jour (débit cardiaque de repos ≈ 5 L/min) .","h":"4. Rappel métabolique"}
 {"id":"coeur-03-z6522","f":"coeur-03","b":"","v":"80 %","a":"des AG captés sont oxydés dans les mitochondries → l'énergie libérée sert à la contraction ; le reste des AG est stocké…","h":"4.1. Cellule normale bien oxygénée"}
 {"id":"coeur-03-z6523","f":"coeur-03","b":"Le glucose capté est oxydé dans une proportion de","v":"30 %","a":", le reste est stocké sous forme de glycogène. Le glucose est d'abord oxydé de façon anaérobie dans le cytoplasme…","h":"4.1. Cellule normale bien oxygénée"}
 {"id":"coeur-03-z6524","f":"coeur-03","b":"la microcirculation : petites artérioles et capillaires (rôle majeur dans la régulation du débit coronaire) ;","v":"60–80 %","a":"sont fonctionnels à l'état basal.","h":"A. Régulation du débit coronaire"}
@@ -6561,7 +6561,7 @@
 {"id":"coeur-04-z6561","f":"coeur-04","b":"Émet des photons X ( 88 % ; 80,3 , 70,8 et 68,9 keV ) et des photons γ ( 167,4 et 135 keV ) ⇒ en pratique γ = 167 keV et X =","v":"70–80 keV","a":".","h":"Propriétés physiques"}
 {"id":"coeur-04-z6562","f":"coeur-04","b":"Activité : chlorure de thallium","v":"1,5 MBq/kg","a":"( 2–3 mCi ).","h":"Propriétés physiques"}
 {"id":"coeur-04-z6563","f":"coeur-04","b":"Activité : chlorure de thallium 1,5 MBq/kg (","v":"2–3 mCi","a":").","h":"Propriétés physiques"}
-{"id":"coeur-04-z6564","f":"coeur-04","b":"Dose effective :","v":"25,5 mSv / 111 MBq","a":"(3 mCi), 10 fois plus élevée que celle de l'injection de 30 mCi de 99m Tc-MIBI à vérifier : d'après les valeurs des…","h":"Dosimétrie"}
+{"id":"coeur-04-z6564","f":"coeur-04","b":"Dose effective :","v":"25,5 mSv / 111 MBq","a":"(3 mCi), environ 2 à 3 fois plus élevée que celle de l'injection de 30 mCi de 99m Tc-MIBI (≈ 20 à 30 fois plus par MBq).","h":"Dosimétrie"}
 {"id":"coeur-04-z6565","f":"coeur-04","b":"Dose efficace (annotation) :","v":"231 µSv/MBq","a":"(soit ≈ 25,5 mSv pour 111 MBq).","h":"Dosimétrie"}
 {"id":"coeur-04-z6566","f":"coeur-04","b":"Dose absorbée par les testicules :","v":"0,034 Gy","a":".","h":"Dosimétrie"}
 {"id":"coeur-04-z6567","f":"coeur-04","b":"Fraction d'extraction :","v":"87 % à 90 %","a":"à l'état basal ; reste constante avec l'↑ du débit coronaire et des besoins énergétiques (?) ; tombe par contre à 0 en…","h":"Mécanisme d'entrée cellulaire et fraction d'extraction myocardique"}
@@ -6588,15 +6588,15 @@
 {"id":"coeur-04-z6588","f":"coeur-04","b":"Téboroxime : molécule neutre et lipophile, importante extraction + clairance rapide ; demi-vie","v":"11 min","a":", donc nécessité d'une acquisition rapide.","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6589","f":"coeur-04","b":"99m Tc-3SPboroxime : nouveau dérivé du téboroxime ; rapport cœur/foie supérieur (à","v":"15 min","a":"post-injection) ; temps de rétention myocardique plus long ; images de haute qualité obtenues 15 min post-injection…","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6590","f":"coeur-04","b":"…: nouveau dérivé du téboroxime ; rapport cœur/foie supérieur (à 15 min post-injection) ; temps de rétention myocardique plus long ; images de haute qualité obtenues","v":"15 min","a":"post-injection grâce à la caméra CZT (semi-conducteurs).","h":"4. Autres traceurs"}
-{"id":"coeur-04-z6591","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ =","v":"67 h","a":"; énergie 173 keV à vérifier : 111 In émet à 171 et 245 keV ; acquisition à 48 h ; visualisation de la nécrose…","h":"4. Autres traceurs"}
-{"id":"coeur-04-z6592","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ = 67 h ; énergie","v":"173 keV","a":"à vérifier : 111 In émet à 171 et 245 keV ; acquisition à 48 h ; visualisation de la nécrose myocardique (rupture de la…","h":"4. Autres traceurs"}
-{"id":"coeur-04-z6593","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ = 67 h ; énergie 173 keV à vérifier : 111 In émet à 171 et 245 keV ; acquisition à","v":"48 h","a":"; visualisation de la nécrose myocardique (rupture de la membrane cellulaire et sortie de la myosine).","h":"4. Autres traceurs"}
+{"id":"coeur-04-z6591","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ =","v":"67 h","a":"; énergies 171 et 245 keV ; acquisition à 48 h ; visualisation de la nécrose…","h":"4. Autres traceurs"}
+{"id":"coeur-04-z6592","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ = 67 h ; énergies","v":"171 et 245 keV","a":"; acquisition à 48 h ; visualisation de la nécrose myocardique (rupture de la…","h":"4. Autres traceurs"}
+{"id":"coeur-04-z6593","f":"coeur-04","b":"Anticorps antimyosine – 111 In : T½ = 67 h ; énergies 171 et 245 keV ; acquisition à","v":"48 h","a":"; visualisation de la nécrose myocardique (rupture de la membrane cellulaire et sortie de la myosine).","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6594","f":"coeur-04","b":"123 I-MIBG : T½ =","v":"13 h","a":"; énergie 159 keV ; acquisitions précoce ( 15 min ) et tardive ( 4 h ). Étudie l' innervation sympathique du myocarde ;…","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6595","f":"coeur-04","b":"123 I-MIBG : T½ = 13 h ; énergie","v":"159 keV","a":"; acquisitions précoce ( 15 min ) et tardive ( 4 h ). Étudie l' innervation sympathique du myocarde ; apprécie la…","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6596","f":"coeur-04","b":"123 I-MIBG : T½ = 13 h ; énergie 159 keV ; acquisitions précoce (","v":"15 min","a":") et tardive ( 4 h ). Étudie l' innervation sympathique du myocarde ; apprécie la sévérité d'une insuffisance cardiaque…","h":"4. Autres traceurs"}
 {"id":"coeur-04-z6597","f":"coeur-04","b":"123 I-MIBG : T½ = 13 h ; énergie 159 keV ; acquisitions précoce ( 15 min ) et tardive (","v":"4 h","a":"). Étudie l' innervation sympathique du myocarde ; apprécie la sévérité d'une insuffisance cardiaque (→…","h":"4. Autres traceurs"}
 {"id":"coeur-05-z6598","f":"coeur-05","b":"Indications : détection, évaluation fonctionnelle, viabilité, pronostic, efficacité du traitement ; après PAC chez l'asymptomatique : à","v":"> 5 ans","a":".","h":""}
-{"id":"coeur-05-z6599","f":"coeur-05","b":"Allaitement : interruption","v":"24 h","a":"( 99m Tc), arrêt définitif ( 201 Tl) à vérifier : 48 h (ICRP) à 2 semaines (NRC) pour le 201 Tl .","h":""}
+{"id":"coeur-05-z6599","f":"coeur-05","b":"Allaitement : interruption","v":"24 h","a":"( 99m Tc), 48 h (CIPR 106) à 2 semaines (NRC) pour le 201 Tl .","h":""}
 {"id":"coeur-05-z6600","f":"coeur-05","b":"Stress pharmacologique : arrêt des bases xanthiques","v":"12 h","a":", théophylline 5 j , dipyridamole ≥ 12 h avant l'adénosine. TSM diagnostique : BB et ICa 24–48 h , DN 24 h .","h":""}
 {"id":"coeur-05-z6601","f":"coeur-05","b":"Stress pharmacologique : arrêt des bases xanthiques 12 h , théophylline","v":"5 j","a":", dipyridamole ≥ 12 h avant l'adénosine. TSM diagnostique : BB et ICa 24–48 h , DN 24 h .","h":""}
 {"id":"coeur-05-z6602","f":"coeur-05","b":"Stress pharmacologique : arrêt des bases xanthiques 12 h , théophylline 5 j , dipyridamole","v":"≥ 12 h","a":"avant l'adénosine. TSM diagnostique : BB et ICa 24–48 h , DN 24 h .","h":""}
@@ -6627,7 +6627,7 @@
 {"id":"coeur-05-z6627","f":"coeur-05","b":"Score de Duke : faible risque ≥ 5 , intermédiaire","v":"−10 à 4","a":", haut risque ≤ −11 .","h":""}
 {"id":"coeur-05-z6628","f":"coeur-05","b":"Score de Duke : faible risque ≥ 5 , intermédiaire −10 à 4 , haut risque","v":"≤ −11","a":".","h":""}
 {"id":"coeur-05-z6629","f":"coeur-05","b":"Asymptomatique : à","v":"> 5 ans","a":".","h":"F. Après pontage aorto-coronarien (PAC)"}
-{"id":"coeur-05-z6630","f":"coeur-05","b":"Liées à l'irradiation : grossesse ; allaitement (interrompre","v":"24 h","a":"pour le 99m Tc et arrêt définitif de l'allaitement en cours pour le 201 Tl à vérifier : interruption usuelle de 48 h…","h":"Contre-indications"}
+{"id":"coeur-05-z6630","f":"coeur-05","b":"Liées à l'irradiation : grossesse ; allaitement (interrompre","v":"24 h","a":"pour le 99m Tc et de 48 h (CIPR 106) à 2 semaines (NRC) pour le 201 Tl ).","h":"Contre-indications"}
 {"id":"coeur-05-z6631","f":"coeur-05","b":"Test pharmacologique (dipyridamole ou adénosine) : arrêt des bases xanthiques","v":"12 h","a":"avant le test (café, thé, cola, chocolat, bananes) et de la théophylline dans les 5 jours précédant l'examen.","h":"B. Préparation du patient"}
 {"id":"coeur-05-z6632","f":"coeur-05","b":"Test pharmacologique (dipyridamole ou adénosine) : arrêt des bases xanthiques 12 h avant le test (café, thé, cola, chocolat, bananes) et de la théophylline dans les","v":"5 jours","a":"précédant l'examen.","h":"B. Préparation du patient"}
 {"id":"coeur-05-z6633","f":"coeur-05","b":"Les traitements contenant du dipyridamole doivent être arrêtés au moins","v":"12 h","a":"avant la perfusion d'adénosine ; dans le cas contraire, de faibles doses d'adénosine doivent être utilisées.","h":"B. Préparation du patient"}
@@ -6665,7 +6665,7 @@
 {"id":"coeur-05-z6665","f":"coeur-05","b":"Protocole de Bruce modifié (adapté aux personnes âgées et sédentaires) : 1 er palier pente 0 % , 45 m/min ; 2 e palier pente","v":"5 %","a":", 45 m/min ; 3 e palier pente 10 % ⇒ correspond au 1 er palier du Bruce classique.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
 {"id":"coeur-05-z6666","f":"coeur-05","b":"Protocole de Bruce modifié (adapté aux personnes âgées et sédentaires) : 1 er palier pente 0 % , 45 m/min ; 2 e palier pente 5 % ,","v":"45 m/min","a":"; 3 e palier pente 10 % ⇒ correspond au 1 er palier du Bruce classique.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
 {"id":"coeur-05-z6667","f":"coeur-05","b":"Protocole de Bruce modifié (adapté aux personnes âgées et sédentaires) : 1 er palier pente 0 % , 45 m/min ; 2 e palier pente 5 % , 45 m/min ; 3 e palier pente","v":"10 %","a":"⇒ correspond au 1 er palier du Bruce classique.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
-{"id":"coeur-05-z6668","f":"coeur-05","b":"Effort maximal : VO 2 /VCO 2","v":"> 1,1","a":"à vérifier : le quotient respiratoire d'effort maximal est VCO 2 /VO 2 > 1,1 .","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
+{"id":"coeur-05-z6668","f":"coeur-05","b":"Effort maximal : quotient respiratoire VCO 2 /VO 2","v":"> 1,1","a":".","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
 {"id":"coeur-05-z6669","f":"coeur-05","b":"Conséquences d'un stress sous-maximal : perte de sensibilité de","v":"22 %","a":"sur 01 vaisseau ; de 15 % sur tous les vaisseaux.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
 {"id":"coeur-05-z6670","f":"coeur-05","b":"Conséquences d'un stress sous-maximal : perte de sensibilité de 22 % sur 01 vaisseau ; de","v":"15 %","a":"sur tous les vaisseaux.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
 {"id":"coeur-05-z6671","f":"coeur-05","b":"Si l'effort prédit est atteint avec des signes d'effort maximal, on parlera d' insuffisance chronotrope si FC <","v":"85 %","a":"de la FMT.","h":"1. Épreuve d'effort physiologique (voir polycopié)"}
@@ -6730,7 +6730,7 @@
 {"id":"coeur-06-z6730","f":"coeur-06","b":"Hypotension <","v":"90 mmHg","a":".","h":"2.2. Adénosine"}
 {"id":"coeur-06-z6731","f":"coeur-06","b":"Hypertension >","v":"220 mmHg","a":".","h":"2.2. Adénosine"}
 {"id":"coeur-06-z6732","f":"coeur-06","b":"Injection en IVD de","v":"0,4 mg","a":".","h":"2.3. Régadénoson"}
-{"id":"coeur-06-z6733","f":"coeur-06","b":"RT injecté en bolus","v":"3 à 4 min","a":"après. à vérifier : valeur usuelle — RT injecté 10–20 s après le bolus de régadénoson et le rinçage au sérum…","h":"2.3. Régadénoson"}
+{"id":"coeur-06-z6733","f":"coeur-06","b":"RT injecté en bolus","v":"10 à 20 s","a":"après le rinçage ( 5 ml de sérum physiologique) qui suit immédiatement le bolus de régadénoson.","h":"2.3. Régadénoson"}
 {"id":"coeur-06-z6734","f":"coeur-06","b":"","v":"0,6–1,5 s","a":"; action 5–30 s","h":"Tableau comparatif des vasodilatateurs"}
 {"id":"coeur-06-z6735","f":"coeur-06","b":"0,6–1,5 s ; action","v":"5–30 s","a":"","h":"Tableau comparatif des vasodilatateurs"}
 {"id":"coeur-06-z6736","f":"coeur-06","b":"Perfusion","v":"4 min","a":", 0,56 mg/kg (0,8 mg/kg diabétiques)","h":"Tableau comparatif des vasodilatateurs"}
