@@ -28,7 +28,7 @@ if (mode === 'releve') {
   const av = JSON.parse(fs.readFileSync(a, 'utf8')), ap = releve(fs.readFileSync(b, 'utf8'));
   const justif = new Set();
   if (opt === '--corrections' && journal && fs.existsSync(journal)) {
-    fs.readFileSync(journal, 'utf8').split('\n').filter(Boolean).forEach(l => { const j = JSON.parse(l); (j.modifs || []).forEach(m => { [m.avant, m.apres].forEach(x => { for (const mm of String(x || '').matchAll(/<span class="v">([\s\S]*?)<\/span>/g)) justif.add(norm(mm[1])); justif.add(norm(String(x || ''))); }); }); });
+    fs.readFileSync(journal, 'utf8').split('\n').filter(Boolean).forEach(l => { const j = JSON.parse(l); if (j.verdict !== 'a-verifier') justif.add(j.cible); (j.modifs || []).forEach(m => { [m.avant, m.apres].forEach(x => { for (const mm of String(x || '').matchAll(/<span class="v">([\s\S]*?)<\/span>/g)) justif.add(norm(mm[1])); justif.add(norm(String(x || ''))); }); }); });
   }
   let bloquant = 0, info = 0;
   for (const k of ['v', 'def', 'b', 'ids']) {

@@ -8401,10 +8401,10 @@
 {"id":"cdt-14-z8401","f":"cdt-14","b":"Dose efficace chez un adulte avec une thyroïde présentant un taux de fixation à","v":"15 %","a":": 11 mSv/MBq .","h":"10. Dosimétrie"}
 {"id":"cdt-14-z8402","f":"cdt-14","b":"Dose efficace chez un adulte avec une thyroïde présentant un taux de fixation à 15 % :","v":"11 mSv/MBq","a":".","h":"10. Dosimétrie"}
 {"id":"pth-01-z8403","f":"pth-01","b":"HPT primaire : adénome solitaire","v":"85 %","a":", adénomes multiples / hyperplasie 15 % , carcinome < 1 % ; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou >…","h":""}
-{"id":"pth-01-z8404","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie","v":"15 %","a":", carcinome < 1 % ; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou > 110 mg/L , PTH 1-84 normale ou élevée).","h":""}
-{"id":"pth-01-z8405","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome","v":"< 1 %","a":"; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou > 110 mg/L , PTH 1-84 normale ou élevée).","h":""}
-{"id":"pth-01-z8406","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome < 1 % ; diagnostic biologique (calcémie corrigée","v":"> 2,55 mmol/L","a":"ou > 110 mg/L , PTH 1-84 normale ou élevée).","h":""}
-{"id":"pth-01-z8407","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome < 1 % ; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou","v":"> 110 mg/L","a":", PTH 1-84 normale ou élevée).","h":""}
+{"id":"pth-01-z8404","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie","v":"15 %","a":", carcinome < 1 % ; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou > 102 mg/L , PTH 1-84 normale ou élevée).","h":""}
+{"id":"pth-01-z8405","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome","v":"< 1 %","a":"; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou > 102 mg/L , PTH 1-84 normale ou élevée).","h":""}
+{"id":"pth-01-z8406","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome < 1 % ; diagnostic biologique (calcémie corrigée","v":"> 2,55 mmol/L","a":"ou > 102 mg/L , PTH 1-84 normale ou élevée).","h":""}
+{"id":"pth-01-z8407","f":"pth-01","b":"HPT primaire : adénome solitaire 85 % , adénomes multiples / hyperplasie 15 % , carcinome < 1 % ; diagnostic biologique (calcémie corrigée > 2,55 mmol/L ou","v":"> 102 mg/L","a":", PTH 1-84 normale ou élevée).","h":""}
 {"id":"pth-01-z8408","f":"pth-01","b":"Parathyroïdes : 4 glandes de","v":"30–50 mg","a":"( 5–7 mm ) ; P3 (3 e poche, inférieures) et P4 (4 e poche, supérieures) ; surnuméraires 10 % ; adénomes ectopiques…","h":""}
 {"id":"pth-01-z8409","f":"pth-01","b":"Parathyroïdes : 4 glandes de 30–50 mg (","v":"5–7 mm","a":") ; P3 (3 e poche, inférieures) et P4 (4 e poche, supérieures) ; surnuméraires 10 % ; adénomes ectopiques 15–20 % .","h":""}
 {"id":"pth-01-z8410","f":"pth-01","b":"Parathyroïdes : 4 glandes de 30–50 mg ( 5–7 mm ) ; P3 (3 e poche, inférieures) et P4 (4 e poche, supérieures) ; surnuméraires","v":"10 %","a":"; adénomes ectopiques 15–20 % .","h":""}
@@ -8451,9 +8451,9 @@
 {"id":"pth-01-z8451","f":"pth-01","b":"cardiopathie : calcification myocardique (","v":"4 %","a":"), calcification valvulaire ( 45 % ), HVG ( 30 % ).","h":"Diagnostic — A. Clinique"}
 {"id":"pth-01-z8452","f":"pth-01","b":"cardiopathie : calcification myocardique ( 4 % ), calcification valvulaire (","v":"45 %","a":"), HVG ( 30 % ).","h":"Diagnostic — A. Clinique"}
 {"id":"pth-01-z8453","f":"pth-01","b":"cardiopathie : calcification myocardique ( 4 % ), calcification valvulaire ( 45 % ), HVG (","v":"30 %","a":").","h":"Diagnostic — A. Clinique"}
-{"id":"pth-01-z8454","f":"pth-01","b":"Hypercalcémie vraie : ↑ [Ca ++ ]","v":"> 2,55 mmol/L","a":"ou > 110 mg/L (calcémie corrigée ) à vérifier : seuils non équivalents — 110 mg/L ≈ 2,75 mmol/L ; 2,55 mmol/L ≈ 102…","h":"Diagnostic — B. Biologie"}
-{"id":"pth-01-z8455","f":"pth-01","b":"Hypercalcémie vraie : ↑ [Ca ++ ] > 2,55 mmol/L ou","v":"> 110 mg/L","a":"(calcémie corrigée ) à vérifier : seuils non équivalents — 110 mg/L ≈ 2,75 mmol/L ; 2,55 mmol/L ≈ 102 mg/L . R !…","h":"Diagnostic — B. Biologie"}
-{"id":"pth-01-z8456","f":"pth-01","b":"…++ ] > 2,55 mmol/L ou > 110 mg/L (calcémie corrigée ) à vérifier : seuils non équivalents — 110 mg/L ≈ 2,75 mmol/L ; 2,55 mmol/L ≈ 102 mg/L . R ! Calcémie normale chez","v":"10 %","a":"des patients (HPT primaire normocalcique) → exclure un déficit concomitant en vitamine D.","h":"Diagnostic — B. Biologie"}
+{"id":"pth-01-z8454","f":"pth-01","b":"Hypercalcémie vraie : ↑ [Ca ++ ]","v":"> 2,55 mmol/L","a":"ou > 102 mg/L (calcémie corrigée ) . R !…","h":"Diagnostic — B. Biologie"}
+{"id":"pth-01-z8455","f":"pth-01","b":"Hypercalcémie vraie : ↑ [Ca ++ ] > 2,55 mmol/L ou","v":"> 102 mg/L","a":"(calcémie corrigée ) . R !…","h":"Diagnostic — B. Biologie"}
+{"id":"pth-01-z8456","f":"pth-01","b":"…++ ] > 2,55 mmol/L ou > 102 mg/L (calcémie corrigée ) . R ! Calcémie normale chez","v":"10 %","a":"des patients (HPT primaire normocalcique) → exclure un déficit concomitant en vitamine D.","h":"Diagnostic — B. Biologie"}
 {"id":"pth-01-z8457","f":"pth-01","b":"[PTH]","v":"> 50 pg/mL","a":"chez 80 % des patients ;","h":"Diagnostic — B. Biologie"}
 {"id":"pth-01-z8458","f":"pth-01","b":"[PTH] > 50 pg/mL chez","v":"80 %","a":"des patients ;","h":"Diagnostic — B. Biologie"}
 {"id":"pth-01-z8459","f":"pth-01","b":"[PTH] =","v":"20–50 pg/mL","a":"chez 20 % des patients.","h":"Diagnostic — B. Biologie"}
@@ -8488,8 +8488,8 @@
 {"id":"pth-01-z8488","f":"pth-01","b":"arrêt de","v":"5 jours","a":"si ATS (> 40 mg) ;","h":"4. Réalisation de l'examen"}
 {"id":"pth-01-z8489","f":"pth-01","b":"arrêt des calcimimétiques :","v":"2 semaines","a":";","h":"4. Réalisation de l'examen"}
 {"id":"pth-01-z8490","f":"pth-01","b":"arrêt de la vitamine D :","v":"1 semaine","a":".","h":"4. Réalisation de l'examen"}
-{"id":"pth-01-z8491","f":"pth-01","b":"","v":"13,8 h","a":"à vérifier : T½ usuelle de l' 123 I = 13,2 h","h":"5. Les radiopharmaceutiques"}
-{"id":"pth-01-z8492","f":"pth-01","b":"75 à 150 MBq (≈","v":"2 mCi","a":")","h":"5. Les radiopharmaceutiques"}
+{"id":"pth-01-z8491","f":"pth-01","b":"","v":"13,2 h","a":"","h":"5. Les radiopharmaceutiques"}
+{"id":"pth-01-z8492","f":"pth-01","b":"75 à 150 MBq (≈","v":"2 à 4 mCi","a":")","h":"5. Les radiopharmaceutiques"}
 {"id":"pth-01-z8493","f":"pth-01","b":"","v":"13 µSv/MBq","a":"(attention à l'unité !)","h":"5. Les radiopharmaceutiques"}
 {"id":"pth-01-z8494","f":"pth-01","b":"99m Tc : T½ =","v":"6,02 h","a":"; E = 140,5 keV ; émission γ (transition isomérique) ; produit du générateur 99 Mo","h":"5. Les radiopharmaceutiques"}
 {"id":"pth-01-z8495","f":"pth-01","b":"99m Tc : T½ = 6,02 h ; E =","v":"140,5 keV","a":"; émission γ (transition isomérique) ; produit du générateur 99 Mo","h":"5. Les radiopharmaceutiques"}
@@ -8575,7 +8575,7 @@
 {"id":"pth-01-z8575","f":"pth-01","b":"Calcémie","v":"> 110 mg/L","a":"ou > 2,75 mmol/L .","h":"B. Le traitement chirurgical"}
 {"id":"pth-01-z8576","f":"pth-01","b":"Calcémie > 110 mg/L ou","v":"> 2,75 mmol/L","a":".","h":"B. Le traitement chirurgical"}
 {"id":"pth-01-z8577","f":"pth-01","b":"Calciurie des 24 h","v":"> 10 mmol/24 h","a":".","h":"B. Le traitement chirurgical"}
-{"id":"pth-01-z8578","f":"pth-01","b":"Clairance de la créatinine (DFG)","v":"< 30","a":"mL/min à vérifier : seuil usuel DFG < 60 mL/min (ancien critère : ↓ de 30 % de la clairance) .","h":"B. Le traitement chirurgical"}
+{"id":"pth-01-z8578","f":"pth-01","b":"Clairance de la créatinine (DFG)","v":"< 60","a":"mL/min .","h":"B. Le traitement chirurgical"}
 {"id":"pth-01-z8579","f":"pth-01","b":"Densité osseuse : T-score","v":"< −2,5","a":".","h":"B. Le traitement chirurgical"}
 {"id":"pth-01-z8580","f":"pth-01","b":"Calcémie et albuminémie /","v":"6 mois","a":"; fonction rénale / 1 an ; DMO / 2–3 ans .","h":"B. Le traitement chirurgical"}
 {"id":"pth-01-z8581","f":"pth-01","b":"Calcémie et albuminémie / 6 mois ; fonction rénale /","v":"1 an","a":"; DMO / 2–3 ans .","h":"B. Le traitement chirurgical"}
@@ -8586,8 +8586,8 @@
 {"id":"pth-01-z8586","f":"pth-01","b":"P3 :","v":"85 %","a":"; ectopie : 15–20 % ; glandes surnuméraires : 10 % .","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
 {"id":"pth-01-z8587","f":"pth-01","b":"P3 : 85 % ; ectopie :","v":"15–20 %","a":"; glandes surnuméraires : 10 % .","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
 {"id":"pth-01-z8588","f":"pth-01","b":"P3 : 85 % ; ectopie : 15–20 % ; glandes surnuméraires :","v":"10 %","a":".","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
-{"id":"pth-01-z8589","f":"pth-01","b":"[Ca ++ ] >","v":"110 mg/L","a":"ou 2,5 mmol/L à vérifier : 110 mg/L ≈ 2,75 mmol/L ; 2,5 mmol/L est une calcémie normale : calcémie corrigée !!!","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
-{"id":"pth-01-z8590","f":"pth-01","b":"[Ca ++ ] > 110 mg/L ou","v":"2,5 mmol/L","a":"à vérifier : 110 mg/L ≈ 2,75 mmol/L ; 2,5 mmol/L est une calcémie normale : calcémie corrigée !!!","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
+{"id":"pth-01-z8589","f":"pth-01","b":"[Ca ++ ] >","v":"102 mg/L","a":"ou 2,55 mmol/L : calcémie corrigée !!!","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
+{"id":"pth-01-z8590","f":"pth-01","b":"[Ca ++ ] > 102 mg/L ou","v":"2,55 mmol/L","a":": calcémie corrigée !!!","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
 {"id":"pth-01-z8591","f":"pth-01","b":"Écho : Se","v":"75 %","a":", ponction pour PTH in situ + cytologie ; TDM : 80 à 90 % .","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
 {"id":"pth-01-z8592","f":"pth-01","b":"Écho : Se 75 % , ponction pour PTH in situ + cytologie ; TDM :","v":"80 à 90 %","a":".","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
 {"id":"pth-01-z8593","f":"pth-01","b":"Scintigraphie : Se","v":"90 %","a":", Sp 100 % si > 500 mg .","h":"Schéma récapitulatif (fiche de synthèse des notes)"}
