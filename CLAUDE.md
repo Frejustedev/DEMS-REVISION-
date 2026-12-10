@@ -16,6 +16,13 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
 - Les identifiants ne changent jamais (fiches `cdt-01`, cartes, phrases à trous `…-z12`, QCM, créneaux `s01`…, questions `Q0001`…) : la progression des utilisateurs y est accrochée.
 
 ## Structure
+- `contenu/` : **la source du contenu, à modifier ici** (jamais dans `site/fichiers/donnees.js`, qui est reconstruit) :
+  - `fiches/<thème>/<fiche>.html` (le cours) et `<fiche>.json` (titre, thème, PDF…) ;
+  - `cartes.jsonl`, `phrases-a-trous.jsonl`, `a-verifier.jsonl` (points douteux, avec `etat`, `resolution`, `source` une fois tranchés), `ecarts.jsonl` (lectures déduites), `qcm.jsonl`, `ouvertes.jsonl`, `sujets.jsonl`, `cas.jsonl` : un élément par ligne ;
+  - `structure.json` : arborescence des thèmes, ordre des fiches, PDF, programmes ;
+  - `corrections.jsonl` : journal de toutes les corrections médicales (cible, avant, après, raison, source, date).
+  - Après modification : `node outils/construire-donnees.js contenu site/fichiers/donnees.js`, puis `outils/version.py`.
+- `serveur/` : comptes en ligne (PocketBase : `Dockerfile`, `pb_migrations/` avec le schéma et les règles d'accès). Servi sur le VPS par le service `comptes` du projet `app-dems`, derrière `/api/` ; l'interface d'administration `/_/` n'est jamais publiée (tunnel SSH).
 - `site/` : racine web. `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `transfert.html`, `fichiers/`.
   - `fichiers/app.js` : l'application (JavaScript sans framework).
   - `fichiers/donnees.js` : fiches, cartes, phrases à trous, QCM, questions ouvertes, sujets, cas (`window.DEMS`).
@@ -23,8 +30,14 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
   - `fichiers/sections.js` : sections par thème (`window.MONSEC`).
   - `fichiers/banque.js` : 1 158 questions d'examens (`window.BANQUE`), générée (voir plus bas).
   - `fichiers/pdf/` : cours et fiches en PDF.
-- `outils/` : `version.py` (nouvelle version), `generer_banque.py`, `rapprocher_plans.py`.
+- `outils/` : `version.py` (nouvelle version), `construire-donnees.js` et `decouper-donnees.js` (contenu ⇄ donnees.js), `paquet-verification.js` et `appliquer-corrections.js` (vérification médicale par thème : décisions contrôlées, appliquées et journalisées), `generer_banque.py`, `rapprocher_plans.py`.
 - `deploy/` : ancienne installation nginx, obsolète (le site est servi par Caddy sur le VPS ; déploiement par le script `deployer-dems.sh` du dossier de migration).
+
+## Vérifier un thème (corrections médicales)
+1. `node outils/paquet-verification.js <thème> travail/paquet-<thème>.json` (dossier de travail du relecteur).
+2. Le relecteur écrit `travail/decisions-<thème>.json` (format en tête de `outils/appliquer-corrections.js`) : chaque point « à vérifier » et chaque lecture déduite reçoit « corrige », « confirme » ou « a-verifier », avec une source nommée.
+3. `node outils/appliquer-corrections.js travail/decisions-<thème>.json` (contrôle à blanc), puis avec `--appliquer`.
+4. Reconstruire `donnees.js`, nouvelle version, essai local, publication.
 
 ## Faire une modification
 1. Modifier les fichiers de `site/`.
