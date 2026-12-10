@@ -864,9 +864,9 @@
 {"id":"os-01-q5","f":"os-01","q":"Origine de l'ostéoclaste ?","a":"Cellule souche hématopoïétique (grande cellule multinucléée)."}
 {"id":"os-01-q6","f":"os-01","q":"Citer 3 rôles de l'ostéocyte.","a":"Maintenance de la matrice, homéostasie calcique, mécanorécepteur."}
 {"id":"os-01-q7","f":"os-01","q":"Quel médicament inhibe l'activité ostéoclastique ?","a":"Les biphosphonates."}
-{"id":"os-01-q8","f":"os-01","q":"Citer 3 facteurs stimulant l'ostéorésorption.","a":"1,25-(OH) vitamine D, PTH, PGE2, IL-1/IL-6, TNF, prolactine, CTC."}
+{"id":"os-01-q8","f":"os-01","q":"Citer 3 facteurs stimulant l'ostéorésorption.","a":"1,25-(OH)₂ vitamine D, PTH, PGE2, IL-1/IL-6, TNF, prolactine, CTC."}
 {"id":"os-02-q1","f":"os-02","q":"Quelle liaison chimique distingue les biphosphonates du pyrophosphate ?","a":"P-C-P (au lieu de P-O-P), résistante à l'hydrolyse par les phosphatases."}
-{"id":"os-02-q2","f":"os-02","q":"Activité injectée chez l'adulte et dose efficace ?","a":"8–10 MBq/kg (≈ 600 MBq ; 555–700 MBq) ; 6 µSv/MBq soit 3–5 mSv (+ 1,5–2 mSv/champ si TDM)."}
+{"id":"os-02-q2","f":"os-02","q":"Activité injectée chez l'adulte et dose efficace ?","a":"8–10 MBq/kg (≈ 600 MBq ; 555–740 MBq) ; 6 µSv/MBq soit 3–5 mSv (+ 1,5–2 mSv/champ si TDM)."}
 {"id":"os-02-q3","f":"os-02","q":"Répartition de l'activité à 4 h post-injection ?","a":"60 % os, 34 % urines, 6 % circulation."}
 {"id":"os-02-q4","f":"os-02","q":"Stabilité du MRP après marquage ?","a":"8 h (4–8 °C ou T° ambiante selon la spécialité)."}
 {"id":"os-02-q5","f":"os-02","q":"Paramètres du temps vasculaire ?","a":"Dynamique concomitante à l'injection, matrice 64×64 ou 128×128, 30–60 images de 1–2 s."}
@@ -896,7 +896,7 @@
 {"id":"os-05-q5","f":"os-05","q":"Signes fondamentaux de la forme distale (pied) ?","a":"Hyperfixation diffuse tarse/gril métatarsien/phalanges + renforcement péri-articulaire des petites articulations."}
 {"id":"os-05-q6","f":"os-05","q":"Quelle forme prédomine chez l'enfant ?","a":"La forme froide d'emblée (&gt; 70 % des cas)."}
 {"id":"os-05-q7","f":"os-05","q":"Que traduit une hyperfixation focale sur un rayon hyperfixant (forme radiale) ?","a":"Une fracture de fatigue."}
-{"id":"os-05-q8","f":"os-05","q":"Particularité du temps vasculaire dans l'algodystrophie ?","a":"Seule indication où il garde son intérêt (hyperhémie)."}
+{"id":"os-05-q8","f":"os-05","q":"Particularité du temps vasculaire dans l'algodystrophie ?","a":"Il garde tout son intérêt (hyperhémie) ; ce n'est toutefois pas la seule indication de la SO en 3 temps (ostéomyélite, fracture récente, ostéome ostéoïde)."}
 {"id":"os-06-q1","f":"os-06","q":"Différence entre ostéonécrose aseptique et infarctus osseux ?","a":"ON : nécrose épiphysaire ou des os courts ; infarctus : nécrose métaphysaire ou diaphysaire des os longs."}
 {"id":"os-06-q2","f":"os-06","q":"Quel est l'examen de référence de l'ostéonécrose ?","a":"L'IRM (diagnostic + pronostic, plus sensible que la SO)."}
 {"id":"os-06-q3","f":"os-06","q":"Citez 5 causes d'ostéonécrose secondaire.","a":"Éthylisme, CTC prolongés, post-traumatique, maladie des caissons, drépanocytose (aussi Gaucher, LED, pancréatite, chimio/RT)."}
