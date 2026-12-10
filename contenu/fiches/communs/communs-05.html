@@ -42,10 +42,10 @@
 <div class="nb"><b>Moyen mnémotechnique</b> — <b>D</b>éterministe = <b>D</b>ose-seuil et <b>D</b>egré de gravité ∝ dose ; <b>S</b>tochastique = <b>S</b>ans seuil, c'est le <b>S</b>ort (probabilité) qui ∝ dose.</div>
 <h3>Rappel de radiobiologie</h3>
 <ul>
-<li>Rayonnements <b>directement ionisants</b> (particulaires : α, β, neutrons) et <b>indirectement ionisants</b> (électromagnétiques : γ, X).</li>
+<li>Rayonnements <b>directement ionisants</b> (particules chargées : α, β) et <b>indirectement ionisants</b> (non chargés : photons γ et X, neutrons).</li>
 <li>Molécules : effet direct sur les macromolécules ou indirect par <b>radiolyse de l'eau</b> (H°, OH°, e⁻) → lésions de l'ADN (cassures simple brin, double brin, pontages → réparation fidèle ou fautive), des bases, des membranes, des protéines.</li>
 <li>Cellule : cellules souches / différenciées ; phases M, G2 ou S ; lésion létale ou sublétale ; courbes de survie exponentielles ou avec épaulement (réparation). Puis tissu, puis organisme (effets stochastiques ou déterministes).</li>
-<li>Facteurs de survie cellulaire : liés au rayonnement (TEL et EBR, débit de dose, fractionnement) ; liés à la cellule (type cellulaire, phase du cycle) ; extrinsèques (température, OER = effet oxygène, <span class="dev" id="communs-05-dev1" title="Lecture déduite du contexte (écriture peu lisible)">thiols (composés SH)</span>).</li>
+<li>Facteurs de survie cellulaire : liés au rayonnement (TEL et EBR, débit de dose, fractionnement) ; liés à la cellule (type cellulaire, phase du cycle) ; extrinsèques (température, OER = effet oxygène, thiols (composés SH)).</li>
 <li>Interactions photon–matière selon Z et l'énergie : effet photoélectrique aux basses énergies, effet Compton aux énergies intermédiaires, création de paires aux hautes énergies.</li>
 <li>Notions à connaître : EBR, OER, TEL, kerma, effet Cerenkov, Bremsstrahlung, D, H, E.</li>
 </ul>
@@ -83,7 +83,7 @@
 </tbody>
 </table>
 <ul>
-<li><span class="def">CDA</span> (couche de demi-atténuation) : épaisseur de matériau qui atténue d'un facteur 2 le nombre initial de photons ; <span class="v">CDA = ln2 / µ</span> ; E = E<sub>0</sub> × e<sup>−µx</sup> <span class="chk" id="communs-05-chk1">à vérifier : loi d'atténuation usuellement écrite pour le nombre (intensité) de photons, N = N<sub>0</sub> × e<sup>−µx</sup> ; l'énergie de chaque photon ne diminue pas</span>.</li>
+<li><span class="def">CDA</span> (couche de demi-atténuation) : épaisseur de matériau qui atténue d'un facteur 2 le nombre initial de photons ; <span class="v">CDA = ln2 / µ</span> ; N = N<sub>0</sub> × e<sup>−µx</sup> (nombre de photons transmis ; « E = E<sub>0</sub> × e<sup>−µx</sup> » dans les notes : l'énergie de chaque photon ne diminue pas).</li>
 <li>µ = coefficient d'atténuation : dépend de la nature de l'écran et de l'énergie du rayonnement.</li>
 <li><span class="ref">Ordres de grandeur de CDA dans le plomb : ≈ 0,3 mm à 140 keV (<sup>99m</sup>Tc), ≈ 3 mm à 364 keV (<sup>131</sup>I), ≈ 4 mm à 511 keV (TEP).</span></li>
 <li><span class="ref">β de haute énergie (<sup>90</sup>Y…) : écran de faible numéro atomique (plexiglas) pour limiter le rayonnement de freinage (Bremsstrahlung), éventuellement doublé de plomb.</span></li>
@@ -114,7 +114,7 @@
 <thead><tr><th>Zone (trèfle)</th><th>Définition (notes)</th></tr></thead>
 <tbody>
 <tr><td><b>Contrôlée</b> (trèfle vert)</td><td>Travailleurs susceptibles de recevoir E &gt; <span class="v">6 mSv/an</span> ou dose équivalente &gt; 3/10<sup>e</sup> des limites</td></tr>
-<tr><td><b>Surveillée</b> (trèfle bleu/violet)</td><td>E &gt; <span class="v">1 mSv/an</span> ou dose équivalente &gt; 3/10<sup>e</sup> des limites annuelles <span class="chk" id="communs-05-chk2">à vérifier : seuil usuel de la zone surveillée = 1/10<sup>e</sup> des limites de dose équivalente</span></td></tr>
+<tr><td><b>Surveillée</b> (trèfle bleu/violet)</td><td>E &gt; <span class="v">1 mSv/an</span> ou dose équivalente &gt; 1/10<sup>e</sup> des limites annuelles (règle du Code du travail antérieure à 2018 ; « 3/10<sup>e</sup> » dans les notes, seuil de la zone contrôlée)</td></tr>
 <tr><td><b>Public</b> (gris)</td><td>Exposition &lt; <span class="v">1 mSv/an</span></td></tr>
 <tr><td><b>Interdite</b> (trèfle rouge)</td><td>—</td></tr>
 </tbody>
@@ -181,7 +181,7 @@
 <table class="compact">
 <thead><tr><th>Traitement</th><th>Modalité</th><th>Particularités de radioprotection</th></tr></thead>
 <tbody>
-<tr><td><sup>131</sup>I (CDT)</td><td>Chambre plombée <span class="v">3–5 j</span> (fiche CDT) ; <span class="v">2–3 j</span>, hôpital de jour pour le <span class="dev" id="communs-05-dev2" title="Lecture déduite du contexte (écriture peu lisible)">faible risque</span> (fiche irathérapie)</td><td>Antiémétique ; mesure du débit de dose à 1 m avant la sortie. <span class="ref">En France, hospitalisation en chambre radioprotégée au-delà de 740 MBq (20 mCi) d'<sup>131</sup>I.</span></td></tr>
+<tr><td><sup>131</sup>I (CDT)</td><td>Chambre plombée <span class="v">3–5 j</span> (fiche CDT) ; <span class="v">2–3 j</span>, hôpital de jour pour le faible risque (fiche irathérapie)</td><td>Antiémétique ; mesure du débit de dose à 1 m avant la sortie. <span class="ref">En France, hospitalisation en chambre radioprotégée au-delà de 740 MBq (20 mCi) d'<sup>131</sup>I.</span></td></tr>
 <tr><td><sup>131</sup>I-MIBG</td><td>Chambre plombée <span class="v">3–6 j</span></td><td>Hospitalisation (≠ analogues de la somatostatine, ambulatoires) ; perfusion IV lente, rinçage par le SGI</td></tr>
 <tr><td><sup>177</sup>Lu-DOTATATE</td><td><b>Ambulatoire possible</b></td><td>Respect des RRP après chaque cure</td></tr>
 <tr><td><sup>177</sup>Lu-PSMA</td><td>—</td><td><b>Collecte des urines 6 h</b> post-injection</td></tr>
@@ -203,7 +203,7 @@
 </table>
 <ul>
 <li>Fiche CDT : mesure de l'activité résiduelle (débit de dose à <b>1 mètre</b>) avant la sortie, qui doit être ≤ <span class="v">20 µSv/h</span>.</li>
-<li>Fiche irathérapie : rappel de calcul en bas de page « 1 mCi = 37 MBq », « 20 000 / 37 » et « 1–6 <span class="dev" id="communs-05-dev3" title="Lecture déduite du contexte (écriture peu lisible)">20 µSv/h</span> ».</li>
+<li>Fiche irathérapie : rappel de calcul en bas de page « 1 mCi = 37 MBq », « 20 000 / 37 » et « 1–6 20 µSv/h ».</li>
 <li>Linge souillé à gérer.</li>
 </ul>
 <h3>4. Consignes au patient après <sup>131</sup>I (fusion des fiches)</h3>
@@ -242,7 +242,7 @@
 </table>
 <ul>
 <li>Lecture des durées (calcul) : 10 × 8 j ≈ 80 j ≈ 2–3 mois (borne de la catégorie courte) ; 10 × 60 j (<sup>125</sup>I) ≈ 600 j ≈ 2 ans.</li>
-<li>Fiche irathérapie : « ≥ 8 jours → 10 périodes » <span class="chk" id="communs-05-chk3">à vérifier : 8 j = période de l'<sup>131</sup>I ; stockage en décroissance de 10 périodes ≈ 80 jours</span>.</li>
+<li>Fiche irathérapie : « ≥ 8 jours → 10 périodes », c'est-à-dire un entreposage pour décroissance d'au moins 10 périodes, soit ≈ 80 jours pour l'<sup>131</sup>I (T½ 8 j).</li>
 <li><span class="ref">Après 10 périodes, l'activité résiduelle est de 1/2<sup>10</sup> ≈ 1/1 000 (≈ 0,1 %) de l'activité initiale ; en France, la gestion par décroissance sur site concerne les radionucléides de période &lt; 100 jours.</span></li>
 </ul>
 <div class="nb"><b>Moyen mnémotechnique</b> — « <b>10 périodes = ÷ 1 000</b> » (2<sup>10</sup> = 1 024).</div>
