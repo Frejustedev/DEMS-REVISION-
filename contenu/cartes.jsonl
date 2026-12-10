@@ -136,7 +136,7 @@
 {"id":"traceurs-08-q9","f":"traceurs-08","q":"Protocole de la lymphoscintigraphie des membres ?","a":"Nanocoll 2 mCi/0,2 mL au 1er espace interdigital ; dynamique 40 min ; statiques à 40 min et 4 h."}
 {"id":"traceurs-08-q10","f":"traceurs-08","q":"Critères de définition du ganglion sentinelle ?","a":"In vivo GS/bruit de fond ≥ 3/1 ; ex vivo GS/ganglion non sentinelle 10/1."}
 {"id":"traceurs-08-q11","f":"traceurs-08","q":"Intérêt du <sup>99m</sup>Tc-HIDA dans la cholestase néonatale ?","a":"VPN : un passage intestinal exclut l'atrésie biliaire."}
-{"id":"traceurs-08-q12","f":"traceurs-08","q":"Seuils et arrêts médicamenteux du test respiratoire au <sup>14</sup>C-urée ?","a":"&lt; 25 CPM ⊖, 25–50 équivoque, &gt; 50 ⊕ ; anti-acides/anti-H2 24 h, IPP 1 semaine (notes ; usuellement 2 semaines), ATB 1 mois."}
+{"id":"traceurs-08-q12","f":"traceurs-08","q":"Seuils et arrêts médicamenteux du test respiratoire au <sup>14</sup>C-urée ?","a":"&lt; 25 CPM ⊖, 25–50 équivoque, &gt; 50 ⊕ ; anti-acides/anti-H2 24 h, IPP 2 semaines (« 1 semaine » dans les notes), ATB 1 mois."}
 {"id":"traceurs-09-q1","f":"traceurs-09","q":"Sur quels mécanismes repose la scintigraphie aux leucocytes marqués ?","a":"Diapédèse et chimiotactisme des PN vers le foyer."}
 {"id":"traceurs-09-q2","f":"traceurs-09","q":"Pourquoi associer une scintigraphie médullaire aux colloïdes ?","a":"La moelle active fixe aussi les leucocytes ; absence de congruence = infection."}
 {"id":"traceurs-09-q3","f":"traceurs-09","q":"Comment distinguer moelle et foyer infectieux sur les images tardives ?","a":"Moelle : fixation qui diminue ; infection : fixation stable ou croissante."}
