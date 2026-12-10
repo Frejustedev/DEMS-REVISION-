@@ -5,7 +5,7 @@
 // - progressions : une ligne par compte (progression complète de l'application, JSON), visible et modifiable par
 //   son seul propriétaire ; effacée avec le compte ;
 // - réglages : nom et adresse du site, adresse réelle du visiteur lue dans CF-Connecting-IP (posé par Caddy),
-//   limitation de débit intégrée activée.
+//   limitation de débit intégrée activée, copie de la base chaque nuit dans pb_data/backups.
 migrate((app) => {
   const s = app.settings();
   s.meta.appName = "Révision DEMS";
@@ -14,6 +14,9 @@ migrate((app) => {
   s.trustedProxy.headers = ["CF-Connecting-IP"];
   s.trustedProxy.useLeftmostIP = false;
   s.rateLimits.enabled = true;
+  // copie cohérente de la base chaque nuit (01 h 15), avant la sauvegarde restic de 01 h 30 ; 3 copies gardées
+  s.backups.cron = "15 1 * * *";
+  s.backups.cronMaxKeep = 3;
   app.save(s);
 
   const users = app.findCollectionByNameOrId("users");
