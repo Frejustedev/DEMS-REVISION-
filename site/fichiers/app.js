@@ -2274,7 +2274,7 @@
   function lastTxt(pr) { return pr.last ? (pr.last === today() ? 'dernière séance aujourd’hui' : 'dernière séance le ' + fdate(pr.last).replace(/\.$/, '')) : 'jamais ouvert'; }
   function showAuth(mode, arg, msg) {
     document.body.classList.add('locked'); authBox.hidden = false;
-    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><b>Révision DEMS</b><span class="exam num">médecine nucléaire</span></div>';
+    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><span><b>Révision DEMS</b><small>Médecine nucléaire</small></span></div>';
     mode = mode || (profils.list.length ? 'choose' : compteDispo ? 'compte' : 'create');
     if (mode === 'choose') {
       h += '<h1>Qui révise ?</h1><p class="lede">Chaque profil garde ses fiches apprises, ses QCM, son carnet d’erreurs et ses statistiques.</p><ul class="who">' +

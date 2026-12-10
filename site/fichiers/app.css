@@ -714,3 +714,8 @@ iframe.secpdf { width: 100%; height: 82vh; border: 1px solid var(--line, rgba(12
 .opts .field{margin:6px 0}
 :root[data-texte="grand"] article.fiche{font-size:1.14em}
 :root[data-texte="tresgrand"] article.fiche{font-size:1.28em}
+
+/* En-tête de l'écran de connexion */
+.auth-brand b{display:block; line-height:1.15}
+.auth-brand small{display:block; color:var(--red); font-weight:700; font-size:.82rem; margin-top:2px}
+.auth-brand svg.mark{width:38px; height:38px; flex:none}
