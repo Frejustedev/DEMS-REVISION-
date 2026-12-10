@@ -45,7 +45,7 @@
 {"id":"traceurs-01-q1","f":"traceurs-01","q":"Période et mode de désintégration du <sup>99m</sup>Tc ? Son père ?","a":"6,02 h ; transition isomérique → <sup>99</sup>Tc ; γ 140,5 keV ; père <sup>99</sup>Mo (β⁻, 66 h)."}
 {"id":"traceurs-01-q2","f":"traceurs-01","q":"Production et émissions de l'<sup>131</sup>I ?","a":"Réacteur (fission <sup>235</sup>U ; tellure + n) ; β⁻ Emax 606 keV + γ 364 keV ; T½ 8,02 j ; → <sup>131</sup>Xe."}
 {"id":"traceurs-01-q3","f":"traceurs-01","q":"Pourquoi l'<sup>123</sup>I est-il dit « γ pur » ?","a":"Il se désintègre par capture électronique (→ <sup>123</sup>Te) sans β⁻ ; γ 159 keV."}
-{"id":"traceurs-01-q4","f":"traceurs-01","q":"Quels sont les pics du <sup>201</sup>Tl et les fenêtres utilisées ?","a":"X 69–83 keV (fenêtre 30 % sur 80 keV) et γ 167 keV (fenêtre 20 %) ; γ 135 keV accessoire."}
+{"id":"traceurs-01-q4","f":"traceurs-01","q":"Quels sont les pics du <sup>201</sup>Tl et les fenêtres utilisées ?","a":"X 69–83 keV (fenêtre 30 % centrée sur ≈ 70 keV) et γ 167 keV (fenêtre 20 %) ; γ 135 keV accessoire."}
 {"id":"traceurs-01-q5","f":"traceurs-01","q":"Énergies et collimateur de l'<sup>111</sup>In ?","a":"γ ≈ 171 et 245 keV (notes : 172–173 / 245–247) ; collimateur moyenne énergie ; T½ 67 h."}
 {"id":"traceurs-01-q6","f":"traceurs-01","q":"Périodes de <sup>18</sup>F, <sup>11</sup>C, <sup>13</sup>N, <sup>15</sup>O ?","a":"110, 20, 10 et 2 min."}
 {"id":"traceurs-01-q7","f":"traceurs-01","q":"Parcours moyens des positons de <sup>18</sup>F, <sup>11</sup>C, <sup>13</sup>N, <sup>15</sup>O ?","a":"0,6 ; 1,1 ; 1,5 ; 2,5 mm (Emax 633 ; 960 ; 1 190 ; 1 720 keV)."}

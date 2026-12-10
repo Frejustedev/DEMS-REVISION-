@@ -252,7 +252,7 @@
 {"id":"traceurs-01-z252","f":"traceurs-01","b":"Le positon parcourt quelques millimètres ( 18 F ≈","v":"0,6 mm","a":", < 1 mm) en perdant son énergie cinétique, puis s'annihile avec un électron : 2 photons γ de 511 keV antiparallèles ;…","h":"3. Émission β⁺ et annihilation"}
 {"id":"traceurs-01-z253","f":"traceurs-01","b":"…son énergie cinétique, puis s'annihile avec un électron : 2 photons γ de 511 keV antiparallèles ; si le positon n'a pas perdu toute son énergie → non-colinéarité de","v":"± 0,5°","a":".","h":"3. Émission β⁺ et annihilation"}
 {"id":"traceurs-01-z254","f":"traceurs-01","b":"Compromis : larges trous → haute sensibilité, mauvaise résolution ; petits trous → haute résolution, sensibilité moindre. Sonde de DIPO : spectrométrie","v":"140–511 keV","a":".","h":"5. Collimateur selon l'énergie"}
-{"id":"traceurs-01-z255","f":"traceurs-01","b":"","v":"13 h","a":"(13,6 / 13,8 h) à vérifier : 13,2 h","h":"II. Tableau maître des radionucléides"}
+{"id":"traceurs-01-z255","f":"traceurs-01","b":"","v":"13,2 h","a":"(notes : 13 h / 13,6 / 13,8 h)","h":"II. Tableau maître des radionucléides"}
 {"id":"traceurs-01-z256","f":"traceurs-01","b":"β⁻ Emax","v":"606 keV","a":"; γ 364 keV","h":"II. Tableau maître des radionucléides"}
 {"id":"traceurs-01-z257","f":"traceurs-01","b":"β⁻ Emax 606 keV ; γ","v":"364 keV","a":"","h":"II. Tableau maître des radionucléides"}
 {"id":"traceurs-01-z258","f":"traceurs-01","b":"X","v":"69–83 keV","a":"; γ 135 / 167 keV","h":"II. Tableau maître des radionucléides"}
@@ -267,8 +267,8 @@
 {"id":"traceurs-01-z267","f":"traceurs-01","b":"140 keV, fenêtre","v":"20 %","a":"(réglage du pic 15–20 % ; mémo ± 10 %) ; BEHR. Double isotope : fenêtres étroites 5 % sur 140 keV","h":"1. Émetteurs γ / X pour la TEMP"}
 {"id":"traceurs-01-z268","f":"traceurs-01","b":"140 keV, fenêtre 20 % (réglage du pic 15–20 % ; mémo ± 10 %) ; BEHR. Double isotope : fenêtres étroites","v":"5 %","a":"sur 140 keV","h":"1. Émetteurs γ / X pour la TEMP"}
 {"id":"traceurs-01-z269","f":"traceurs-01","b":"Cyclotron : 203 Tl(p,3n) 201 Pb → 201 Tl ; CE → 201 Hg ; X 68,9 / 70,8 / 80,3 keV (","v":"88 %","a":") + γ 135 et 167,4 keV ; T½ 73,1 h ; pas de marquage ni de CQ","h":"1. Émetteurs γ / X pour la TEMP"}
-{"id":"traceurs-01-z270","f":"traceurs-01","b":"Fenêtre","v":"30 % sur 80 keV","a":"(2 pics 69–83 keV) et 20 % sur 167 keV","h":"1. Émetteurs γ / X pour la TEMP"}
-{"id":"traceurs-01-z271","f":"traceurs-01","b":"Fenêtre 30 % sur 80 keV (2 pics 69–83 keV) et","v":"20 % sur 167 keV","a":"","h":"1. Émetteurs γ / X pour la TEMP"}
+{"id":"traceurs-01-z270","f":"traceurs-01","b":"Fenêtre","v":"30 % centrée sur ≈ 70 keV","a":"(raies X 69–83 keV) et 20 % sur 167 keV","h":"1. Émetteurs γ / X pour la TEMP"}
+{"id":"traceurs-01-z271","f":"traceurs-01","b":"Fenêtre 30 % centrée sur ≈ 70 keV (raies X 69–83 keV) et","v":"20 % sur 167 keV","a":"","h":"1. Émetteurs γ / X pour la TEMP"}
 {"id":"traceurs-01-z272","f":"traceurs-01","b":"13,2 h (notes :","v":"13 h","a":"/ 13,6 / 13,8 h)","h":"2. Les isotopes de l'iode"}
 {"id":"traceurs-01-z273","f":"traceurs-01","b":"","v":"4,18 j","a":"(≈ 4 j, proche de l' 131 I)","h":"2. Les isotopes de l'iode"}
 {"id":"traceurs-01-z274","f":"traceurs-01","b":"β⁻ Emax","v":"606 keV","a":"; Emoy 180 keV (rp-01) / 0,2 MeV (cdt-14, riv-01) ; γ 364 keV","h":"2. Les isotopes de l'iode"}
@@ -277,11 +277,11 @@
 {"id":"traceurs-01-z277","f":"traceurs-01","b":"0,8 mm (rp-01, riv-01, tne-04 « ? ») ;","v":"0,5 mm","a":"(cdt-02)","h":"2. Les isotopes de l'iode"}
 {"id":"traceurs-01-z278","f":"traceurs-01","b":"","v":"633 keV","a":"(630 / 634 selon les fiches)","h":"3. Émetteurs de positons (TEP)"}
 {"id":"traceurs-01-z279","f":"traceurs-01","b":"Générateur 68 Ge/ 68 Ga ( 68 Ge :","v":"270 j","a":")","h":"3. Émetteurs de positons (TEP)"}
-{"id":"traceurs-01-z280","f":"traceurs-01","b":"","v":"1 900 keV","a":"(Emoy 836 keV) ; « 1 300 keV » dans une fiche à vérifier : Emax β⁺ usuelle ≈ 1 900 keV","h":"3. Émetteurs de positons (TEP)"}
+{"id":"traceurs-01-z280","f":"traceurs-01","b":"","v":"1 900 keV","a":"(Emoy 836 keV) ; « 1 300 keV » dans une fiche : erroné","h":"3. Émetteurs de positons (TEP)"}
 {"id":"traceurs-01-z281","f":"traceurs-01","b":"99 Mo, β⁻,","v":"66 h","a":"produit par fission de l' 235 U","h":"4. Les générateurs"}
 {"id":"traceurs-01-z282","f":"traceurs-01","b":"90 Y, β⁻ pur,","v":"64 h","a":"","h":"4. Les générateurs"}
 {"id":"traceurs-01-z283","f":"traceurs-01","b":"","v":"606 keV","a":"(180–200 keV)","h":"5. Radionucléides de thérapie (physique seulement)"}
-{"id":"traceurs-01-z284","f":"traceurs-01","b":"","v":"0,49–0,5 MeV","a":"(0,166 MeV) ; autres raies β⁻ 385 et 176 keV","h":"5. Radionucléides de thérapie (physique seulement)"}
+{"id":"traceurs-01-z284","f":"traceurs-01","b":"","v":"0,49–0,5 MeV","a":"(0,13 MeV ; 0,15 MeV pour la raie principale de 498 keV) ; autres raies β⁻ 385 et 176 keV","h":"5. Radionucléides de thérapie (physique seulement)"}
 {"id":"traceurs-01-z285","f":"traceurs-01","b":"","v":"208 keV (11 %)","a":", 113 keV (6 %)","h":"5. Radionucléides de thérapie (physique seulement)"}
 {"id":"traceurs-01-z286","f":"traceurs-01","b":"","v":"11–12 mm","a":"(max) ; 3,2 / 3,6 mm (moyen ?)","h":"5. Radionucléides de thérapie (physique seulement)"}
 {"id":"traceurs-01-z287","f":"traceurs-01","b":"","v":"1,9 j","a":"(1,93 ; 2 j)","h":"5. Radionucléides de thérapie (physique seulement)"}
@@ -335,19 +335,19 @@
 {"id":"traceurs-02-z335","f":"traceurs-02","b":"99 Mo <","v":"0,1 %","a":"(PRN 99,9 %) ; « Gam Pb » : mesure γ derrière un écran de plomb ; but : éliminer une irradiation non désirée, ↑ S/BDF","h":"99m Tc-pertechnétate de sodium (éluat du générateur)"}
 {"id":"traceurs-02-z336","f":"traceurs-02","b":"Chromatographie sur couche mince : 99m Tc >","v":"95 %","a":"sous forme 99m TcO₄⁻","h":"99m Tc-pertechnétate de sodium (éluat du générateur)"}
 {"id":"traceurs-02-z337","f":"traceurs-02","b":"Trappé, non organifié (NIS) ; rapport S/BDF","v":"5/1","a":"(vs 20/1 pour l' 123 I).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
-{"id":"traceurs-02-z338","f":"traceurs-02","b":"","v":"37 MBq","a":"(add-22) ; 75–150 MBq (≈ 2 mCi) dans le tableau des traceurs thyroïdiens (pth-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
-{"id":"traceurs-02-z339","f":"traceurs-02","b":"37 MBq (add-22) ;","v":"75–150 MBq (≈ 2 mCi)","a":"dans le tableau des traceurs thyroïdiens (pth-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
+{"id":"traceurs-02-z338","f":"traceurs-02","b":"","v":"37 MBq","a":"(add-22) ; 75–150 MBq (≈ 2–4 mCi) dans le tableau des traceurs thyroïdiens (pth-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
+{"id":"traceurs-02-z339","f":"traceurs-02","b":"37 MBq (add-22) ;","v":"75–150 MBq (≈ 2–4 mCi)","a":"dans le tableau des traceurs thyroïdiens (pth-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z340","f":"traceurs-02","b":"Hypothyroïdie congénitale :","v":"10 MBq","a":"(add-22) ; adaptée au poids 10–18 MBq IV (ped-02) ; non précisée (ped-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z341","f":"traceurs-02","b":"Hypothyroïdie congénitale : 10 MBq (add-22) ; adaptée au poids","v":"10–18 MBq","a":"IV (ped-02) ; non précisée (ped-01).","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
-{"id":"traceurs-02-z342","f":"traceurs-02","b":"Images à","v":"15 min","a":"(ped-02) ; « acquisition 2 h post-injection » (ped-01, commune à l' 123 I et au TcO₄⁻) à vérifier : délai usuel ≈ 15–30…","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
+{"id":"traceurs-02-z342","f":"traceurs-02","b":"Images à","v":"15 min","a":"(ped-02) ; « acquisition 2 h post-injection » (ped-01) : délai de l' 123 I, pas du TcO₄⁻, imagé ≈ 15–30 min après l'injection.","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z343","f":"traceurs-02","b":"BEHR, parallèle ou sténopé ; matrice","v":"256 × 256","a":". Sténopé (pinhole) : agrandit l'image, meilleure résolution ; inconvénients : déformation selon l'axe, champ réduit…","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z344","f":"traceurs-02","b":"Adulte :","v":"12 µSv/MBq","a":"(add-22) ; 13 µSv/MBq (pth-01, add-08 : « attention à l'unité ! »). Hypothyroïdie congénitale : 1,2–2,2 mSv .","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z345","f":"traceurs-02","b":"Adulte : 12 µSv/MBq (add-22) ;","v":"13 µSv/MBq","a":"(pth-01, add-08 : « attention à l'unité ! »). Hypothyroïdie congénitale : 1,2–2,2 mSv .","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z346","f":"traceurs-02","b":"Adulte : 12 µSv/MBq (add-22) ; 13 µSv/MBq (pth-01, add-08 : « attention à l'unité ! »). Hypothyroïdie congénitale :","v":"1,2–2,2 mSv","a":".","h":"1. 99m TcO₄⁻ — scintigraphie thyroïdienne"}
 {"id":"traceurs-02-z347","f":"traceurs-02","b":"γ 140 keV ; T½","v":"6 h","a":".","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
-{"id":"traceurs-02-z348","f":"traceurs-02","b":"","v":"75 à 150 MBq (≈ 2 mCi)","a":"(tableau) ; soustraction 75 MBq ; 37–74 MBq s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
-{"id":"traceurs-02-z349","f":"traceurs-02","b":"75 à 150 MBq (≈ 2 mCi) (tableau) ; soustraction","v":"75 MBq","a":"; 37–74 MBq s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
-{"id":"traceurs-02-z350","f":"traceurs-02","b":"75 à 150 MBq (≈ 2 mCi) (tableau) ; soustraction 75 MBq ;","v":"37–74 MBq","a":"s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
+{"id":"traceurs-02-z348","f":"traceurs-02","b":"","v":"75 à 150 MBq (≈ 2–4 mCi)","a":"(tableau) ; soustraction 75 MBq ; 37–74 MBq s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
+{"id":"traceurs-02-z349","f":"traceurs-02","b":"75 à 150 MBq (≈ 2–4 mCi) (tableau) ; soustraction","v":"75 MBq","a":"; 37–74 MBq s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
+{"id":"traceurs-02-z350","f":"traceurs-02","b":"75 à 150 MBq (≈ 2–4 mCi) (tableau) ; soustraction 75 MBq ;","v":"37–74 MBq","a":"s'il est injecté en premier ; > 110 MBq s'il est injecté après le MIBI.","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
 {"id":"traceurs-02-z351","f":"traceurs-02","b":"Double traceur : TcO₄⁻ 75 MBq →","v":"10–15 min","a":"→ acquisition (image thyroïde) ; 15 min plus tard MIBI 750 MBq → 5–10 min → acquisition (thyroïde + parathyroïde).…","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
 {"id":"traceurs-02-z352","f":"traceurs-02","b":"Parallèle BEHR et/ou pinhole ; 140 keV, fenêtre 15 % ; double isotope : fenêtres étroites","v":"5 %","a":".","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
 {"id":"traceurs-02-z353","f":"traceurs-02","b":"","v":"13 µSv/MBq","a":"(attention à l'unité).","h":"2. 99m TcO₄⁻ — scintigraphie parathyroïdienne de soustraction"}
@@ -374,7 +374,7 @@
 {"id":"traceurs-02-z374","f":"traceurs-02","b":"Enfant : Se 85 % sans préparation, 92 % avec ; Sp","v":"95 %","a":"; précision 90 % (à distance d'un épisode hémorragique). Si les deux examens sont indiqués : TcO₄⁻ avant la…","h":"4. 99m TcO₄⁻ — recherche de diverticule de Meckel"}
 {"id":"traceurs-02-z375","f":"traceurs-02","b":"","v":"20–40 MBq","a":"(37 MBq sur la fiche mémo) dans 500 cc de sérum à 37 °C ; ou (âge + 1) × 30.","h":"5. 99m TcO₄⁻ — cystographie isotopique directe"}
 {"id":"traceurs-02-z376","f":"traceurs-02","b":"20–40 MBq (37 MBq sur la fiche mémo) dans","v":"500 cc","a":"de sérum à 37 °C ; ou (âge + 1) × 30.","h":"5. 99m TcO₄⁻ — cystographie isotopique directe"}
-{"id":"traceurs-02-z377","f":"traceurs-02","b":"Capture électronique ; γ","v":"159 keV","a":"; T½ 13,8 h (pth-01) à vérifier : T½ usuelle 13,2 h .","h":"1. 123 I-iodure de sodium"}
+{"id":"traceurs-02-z377","f":"traceurs-02","b":"Capture électronique ; γ","v":"159 keV","a":"; T½ 13,2 h .","h":"1. 123 I-iodure de sodium"}
 {"id":"traceurs-02-z378","f":"traceurs-02","b":"Scintigraphie thyroïdienne :","v":"3,7 MBq","a":"(add-22). Parathyroïdes : 7,5 MBq (add-08) ; 7,5–20 MBq (tableau pth-01) ; soustraction 15 MBq, autre formulation 5 à…","h":"1. 123 I-iodure de sodium"}
 {"id":"traceurs-02-z379","f":"traceurs-02","b":"Scintigraphie thyroïdienne : 3,7 MBq (add-22). Parathyroïdes :","v":"7,5 MBq","a":"(add-08) ; 7,5–20 MBq (tableau pth-01) ; soustraction 15 MBq, autre formulation 5 à 12 MBq, avant, pendant ou après le…","h":"1. 123 I-iodure de sodium"}
 {"id":"traceurs-02-z380","f":"traceurs-02","b":"Scintigraphie thyroïdienne : 3,7 MBq (add-22). Parathyroïdes : 7,5 MBq (add-08) ;","v":"7,5–20 MBq","a":"(tableau pth-01) ; soustraction 15 MBq, autre formulation 5 à 12 MBq, avant, pendant ou après le MIBI.","h":"1. 123 I-iodure de sodium"}
@@ -516,8 +516,8 @@
 {"id":"traceurs-04-z516","f":"traceurs-04","b":"SRD : MAG3 1,85 MBq/kg (min 15 MBq ; adulte 200 MBq) ; DTPA 4 MBq/kg (min 20 MBq ; adulte 300 MBq) ; transplant ≈","v":"500 MBq","a":"(× 2 à 3) ; bolus simultané au début de l'acquisition.","h":""}
 {"id":"traceurs-04-z517","f":"traceurs-04","b":"FRR : entre la","v":"1re et la 2e min","a":"(MAG3), la 2e et la 3e min (DTPA) ; méthode de Rutland-Patlak meilleure pour le DTPA et si la fonction globale est…","h":""}
 {"id":"traceurs-04-z518","f":"traceurs-04","b":"FRR : entre la 1re et la 2e min (MAG3), la","v":"2e et la 3e min","a":"(DTPA) ; méthode de Rutland-Patlak meilleure pour le DTPA et si la fonction globale est basse.","h":""}
-{"id":"traceurs-04-z519","f":"traceurs-04","b":"DMSA :","v":"0,74 MBq/kg","a":"(valeur des notes ; usuel ≈ 1,85 MBq/kg) ; images à 2–6 h ; BEHR ou pinhole ; fixation TCP + pars recta ; 40 % éliminés…","h":""}
-{"id":"traceurs-04-z520","f":"traceurs-04","b":"DMSA : 0,74 MBq/kg (valeur des notes ; usuel ≈ 1,85 MBq/kg) ; images à","v":"2–6 h","a":"; BEHR ou pinhole ; fixation TCP + pars recta ; 40 % éliminés à 24 h.","h":""}
+{"id":"traceurs-04-z519","f":"traceurs-04","b":"DMSA :","v":"1,85 MBq/kg","a":"chez l'enfant (min 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible) ; images à 2–6 h ; BEHR ou pinhole ; fixation TCP + pars recta ; 40 % éliminés…","h":""}
+{"id":"traceurs-04-z520","f":"traceurs-04","b":"DMSA : 1,85 MBq/kg chez l'enfant (min 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible) ; images à","v":"2–6 h","a":"; BEHR ou pinhole ; fixation TCP + pars recta ; 40 % éliminés à 24 h.","h":""}
 {"id":"traceurs-04-z521","f":"traceurs-04","b":"DFG isotopique : 51 Cr-EDTA","v":"3,7 MBq","a":"(T½ 28 j, 320 keV) ou 99m Tc-DTPA 37 MBq ; prélèvements à 2 h et 4 h au bras controlatéral ; DFG = Q / ASC ; 3e secteur…","h":""}
 {"id":"traceurs-04-z522","f":"traceurs-04","b":"DFG isotopique : 51 Cr-EDTA 3,7 MBq (T½ 28 j, 320 keV) ou 99m Tc-DTPA","v":"37 MBq","a":"; prélèvements à 2 h et 4 h au bras controlatéral ; DFG = Q / ASC ; 3e secteur → DFG surestimé.","h":""}
 {"id":"traceurs-04-z523","f":"traceurs-04","b":"DFG isotopique : 51 Cr-EDTA 3,7 MBq (T½ 28 j, 320 keV) ou 99m Tc-DTPA 37 MBq ; prélèvements à","v":"2 h et 4 h","a":"au bras controlatéral ; DFG = Q / ASC ; 3e secteur → DFG surestimé.","h":""}
@@ -542,8 +542,8 @@
 {"id":"traceurs-04-z542","f":"traceurs-04","b":"SRD : 4 MBq/kg en bolus ; adulte","v":"300 MBq","a":"(add-08) ; transplant ≈ 500 MBq (double ou triple de l'activité habituelle, pour la phase vasculaire) ; DFG : 37 MBq…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
 {"id":"traceurs-04-z543","f":"traceurs-04","b":"SRD : 4 MBq/kg en bolus ; adulte 300 MBq (add-08) ; transplant ≈","v":"500 MBq","a":"(double ou triple de l'activité habituelle, pour la phase vasculaire) ; DFG : 37 MBq dans 1 mL (2 seringues identiques…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
 {"id":"traceurs-04-z544","f":"traceurs-04","b":"SRD : 4 MBq/kg en bolus ; adulte 300 MBq (add-08) ; transplant ≈ 500 MBq (double ou triple de l'activité habituelle, pour la phase vasculaire) ; DFG :","v":"37 MBq","a":"dans 1 mL (2 seringues identiques : patient et standard) ; cystographie directe : 20–40 MBq dans 500 cc de sérum à 37…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
-{"id":"traceurs-04-z545","f":"traceurs-04","b":"","v":"4 MBq/kg","a":", minimum 20 MBq (nourrisson > 1 mois) ; « max. 20 MBq » dans une fiche à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA)…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
-{"id":"traceurs-04-z546","f":"traceurs-04","b":"4 MBq/kg , minimum","v":"20 MBq","a":"(nourrisson > 1 mois) ; « max. 20 MBq » dans une fiche à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA) sont des activités…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
+{"id":"traceurs-04-z545","f":"traceurs-04","b":"","v":"4 MBq/kg","a":", minimum 20 MBq (nourrisson > 1 mois) ; « max. 20 MBq » dans une fiche : erroné, 20 MBq est l'activité minimale.","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
+{"id":"traceurs-04-z546","f":"traceurs-04","b":"4 MBq/kg , minimum","v":"20 MBq","a":"(nourrisson > 1 mois) ; « max. 20 MBq » dans une fiche : erroné, 20 MBq est l'activité minimale.","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
 {"id":"traceurs-04-z547","f":"traceurs-04","b":"SRD : bolus IV simultané au début de l'acquisition ; FRR entre la","v":"2e et la 3e min","a":". DFG : prélèvements à 2 h et 4 h sur tubes héparinés. Transplant : 24–48 h post-greffe puis suivi. Captopril : SRD de…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
 {"id":"traceurs-04-z548","f":"traceurs-04","b":"SRD : bolus IV simultané au début de l'acquisition ; FRR entre la 2e et la 3e min . DFG : prélèvements à","v":"2 h et 4 h","a":"sur tubes héparinés. Transplant : 24–48 h post-greffe puis suivi. Captopril : SRD de base puis SRD 60 min après 50 mg…","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
 {"id":"traceurs-04-z549","f":"traceurs-04","b":"Grand champ, parallèle, BEHR ; pic 140 keV, fenêtre","v":"20 %","a":".","h":"1. 99m Tc-DTPA (diéthylène triamine penta-acétate)"}
@@ -558,8 +558,8 @@
 {"id":"traceurs-04-z558","f":"traceurs-04","b":"","v":"1,85 MBq/kg","a":"en bolus ; adulte 200 MBq (add-08) ; transplant ≈ 500 MBq (× 3).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
 {"id":"traceurs-04-z559","f":"traceurs-04","b":"1,85 MBq/kg en bolus ; adulte","v":"200 MBq","a":"(add-08) ; transplant ≈ 500 MBq (× 3).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
 {"id":"traceurs-04-z560","f":"traceurs-04","b":"1,85 MBq/kg en bolus ; adulte 200 MBq (add-08) ; transplant ≈","v":"500 MBq","a":"(× 3).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
-{"id":"traceurs-04-z561","f":"traceurs-04","b":"","v":"1,8–1,85 MBq/kg","a":", minimum 15 MBq (rein-02, add-08) ; « max. 15 MBq » (rein-03) à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA) sont des…","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
-{"id":"traceurs-04-z562","f":"traceurs-04","b":"1,8–1,85 MBq/kg , minimum","v":"15 MBq","a":"(rein-02, add-08) ; « max. 15 MBq » (rein-03) à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA) sont des activités minimales…","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
+{"id":"traceurs-04-z561","f":"traceurs-04","b":"","v":"1,8–1,85 MBq/kg","a":", minimum 15 MBq (rein-02, add-08) ; « max. 15 MBq » (rein-03) : erroné, 15 MBq est l'activité minimale.","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
+{"id":"traceurs-04-z562","f":"traceurs-04","b":"1,8–1,85 MBq/kg , minimum","v":"15 MBq","a":"(rein-02, add-08) ; « max. 15 MBq » (rein-03) : erroné, 15 MBq est l'activité minimale.","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
 {"id":"traceurs-04-z563","f":"traceurs-04","b":"Bolus IV simultané au début de l'acquisition ; FRR entre la","v":"1re et la 2e min","a":"; cystographie indirecte 1 h après la SRD (après hydratation abondante).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
 {"id":"traceurs-04-z564","f":"traceurs-04","b":"Bolus IV simultané au début de l'acquisition ; FRR entre la 1re et la 2e min ; cystographie indirecte","v":"1 h","a":"après la SRD (après hydratation abondante).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
 {"id":"traceurs-04-z565","f":"traceurs-04","b":"DE","v":"1,4 mSv","a":"(15 MBq = 0,12 mSv).","h":"3. 99m Tc-MAG3 (mercaptoacétyltriglycine)"}
@@ -570,7 +570,7 @@
 {"id":"traceurs-04-z570","f":"traceurs-04","b":"1,8 MBq/kg , minimum","v":"15 MBq","a":".","h":"4. 99m Tc-EC (éthylène cystéine)"}
 {"id":"traceurs-04-z571","f":"traceurs-04","b":"pH du DMSA","v":"2,5–4,5","a":"; traceur très sensible au pH.","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"traceurs-04-z572","f":"traceurs-04","b":"Traceur parenchymateux (cortical) à faible CE (","v":"5 %","a":") ; 4 isomères ; chélateur des métaux lourds ; se lie aux protéines des cellules tubulaires du TCP et de la pars recta…","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
-{"id":"traceurs-04-z573","f":"traceurs-04","b":"Enfant/adulte","v":"0,74 MBq/kg","a":"; adulte non précisé à vérifier : valeur usuelle ≈ 1,85 MBq/kg (50 µCi/kg), min 18,5 MBq chez l'enfant .","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
+{"id":"traceurs-04-z573","f":"traceurs-04","b":"Enfant :","v":"1,85 MBq/kg","a":"(50 µCi/kg), minimum 18,5 MBq, maximum 100 MBq ; adulte non précisé.","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"traceurs-04-z574","f":"traceurs-04","b":"","v":"2 à 6 h","a":"post-injection.","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"traceurs-04-z575","f":"traceurs-04","b":"Cortex rénal :","v":"25 %","a":"de l'activité dans chaque rein à 6 h ; fixation hépatique non négligeable.","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"traceurs-04-z576","f":"traceurs-04","b":"Seulement","v":"40 %","a":"éliminés à 24 h.","h":"5. 99m Tc-DMSA (acide dimercaptosuccinique)"}
