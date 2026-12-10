@@ -7790,12 +7790,12 @@
 {"id":"cdt-01-z7790","f":"cdt-01","b":"TNM 8 e éd. : T1a ≤ 1 cm , T1b ≤ 2 cm , T2 ≤ 4 cm , T3a > 4 cm , T3b = muscles péri-thyroïdiens ; stades selon l'âge (seuil","v":"55 ans","a":") ; N1a = VI–VII.","h":""}
 {"id":"cdt-01-z7791","f":"cdt-01","b":"MACIS (mortalité à 25 ans) : <","v":"6","a":"= bon pronostic, ≥ 8 = mauvais.","h":""}
 {"id":"cdt-01-z7792","f":"cdt-01","b":"MACIS (mortalité à 25 ans) : < 6 = bon pronostic, ≥","v":"8","a":"= mauvais.","h":""}
-{"id":"cdt-01-z7793","f":"cdt-01","b":"ATA 2015 (récidive) : faible","v":"0–10 %","a":"→ iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 15–20 % → 50–100 mCi ; haut 30–60 % → 100–200 mCi après sevrage.","h":""}
-{"id":"cdt-01-z7794","f":"cdt-01","b":"ATA 2015 (récidive) : faible 0–10 % → iode à discuter","v":"0–30 mCi","a":"sous TSH rh ; intermédiaire 15–20 % → 50–100 mCi ; haut 30–60 % → 100–200 mCi après sevrage.","h":""}
-{"id":"cdt-01-z7795","f":"cdt-01","b":"ATA 2015 (récidive) : faible 0–10 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire","v":"15–20 %","a":"→ 50–100 mCi ; haut 30–60 % → 100–200 mCi après sevrage.","h":""}
-{"id":"cdt-01-z7796","f":"cdt-01","b":"ATA 2015 (récidive) : faible 0–10 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 15–20 % →","v":"50–100 mCi","a":"; haut 30–60 % → 100–200 mCi après sevrage.","h":""}
-{"id":"cdt-01-z7797","f":"cdt-01","b":"ATA 2015 (récidive) : faible 0–10 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 15–20 % → 50–100 mCi ; haut","v":"30–60 %","a":"→ 100–200 mCi après sevrage.","h":""}
-{"id":"cdt-01-z7798","f":"cdt-01","b":"ATA 2015 (récidive) : faible 0–10 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 15–20 % → 50–100 mCi ; haut 30–60 % →","v":"100–200 mCi","a":"après sevrage.","h":""}
+{"id":"cdt-01-z7793","f":"cdt-01","b":"ATA 2015 (récidive) : faible","v":"< 5 %","a":"→ iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 5–20 % → 50–100 mCi ; haut > 20 % → 100–200 mCi après sevrage.","h":""}
+{"id":"cdt-01-z7794","f":"cdt-01","b":"ATA 2015 (récidive) : faible < 5 % → iode à discuter","v":"0–30 mCi","a":"sous TSH rh ; intermédiaire 5–20 % → 50–100 mCi ; haut > 20 % → 100–200 mCi après sevrage.","h":""}
+{"id":"cdt-01-z7795","f":"cdt-01","b":"ATA 2015 (récidive) : faible < 5 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire","v":"5–20 %","a":"→ 50–100 mCi ; haut > 20 % → 100–200 mCi après sevrage.","h":""}
+{"id":"cdt-01-z7796","f":"cdt-01","b":"ATA 2015 (récidive) : faible < 5 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 5–20 % →","v":"50–100 mCi","a":"; haut > 20 % → 100–200 mCi après sevrage.","h":""}
+{"id":"cdt-01-z7797","f":"cdt-01","b":"ATA 2015 (récidive) : faible < 5 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 5–20 % → 50–100 mCi ; haut","v":"> 20 %","a":"→ 100–200 mCi après sevrage.","h":""}
+{"id":"cdt-01-z7798","f":"cdt-01","b":"ATA 2015 (récidive) : faible < 5 % → iode à discuter 0–30 mCi sous TSH rh ; intermédiaire 5–20 % → 50–100 mCi ; haut > 20 % →","v":"100–200 mCi","a":"après sevrage.","h":""}
 {"id":"cdt-01-z7799","f":"cdt-01","b":"Le cancer de la thyroïde représente moins de","v":"1 %","a":"de l'ensemble des cancers ; c'est le cancer endocrinien le plus fréquent .","h":"I. Introduction"}
 {"id":"cdt-01-z7800","f":"cdt-01","b":"Le CDT représente","v":"90 %","a":"des cancers de la thyroïde, et le CP (carcinome papillaire) représente 80 % des CDT.","h":"I. Introduction"}
 {"id":"cdt-01-z7801","f":"cdt-01","b":"Le CDT représente 90 % des cancers de la thyroïde, et le CP (carcinome papillaire) représente","v":"80 %","a":"des CDT.","h":"I. Introduction"}
@@ -7847,25 +7847,25 @@
 {"id":"cdt-01-z7847","f":"cdt-01","b":"Importante : atteinte ganglionnaire clinique (N1) ; >","v":"5","a":"ganglions et/ou Ø entre 10 et 30 mm et/ou effraction capsulaire.","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7848","f":"cdt-01","b":"Importante : atteinte ganglionnaire clinique (N1) ; > 5 ganglions et/ou Ø entre","v":"10 et 30 mm","a":"et/ou effraction capsulaire.","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7849","f":"cdt-01","b":"Sévère : au moins une ADP >","v":"30 mm","a":".","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7850","f":"cdt-01","b":"Risque élevé : >","v":"5","a":"ganglions et/ou 1 ADP > 3 cm et/ou franchissement capsulaire","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7851","f":"cdt-01","b":"Risque élevé : > 5 ganglions et/ou 1 ADP >","v":"3 cm","a":"et/ou franchissement capsulaire","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7850","f":"cdt-01","b":"ATA 2015 — risque élevé : 1 ADP > 3 cm et/ou franchissement capsulaire ; risque intermédiaire : >","v":"5","a":"ganglions, tous < 3 cm","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7851","f":"cdt-01","b":"ATA 2015 — risque élevé : 1 ADP >","v":"3 cm","a":"et/ou franchissement capsulaire ; > 5 ganglions, tous < 3 cm = risque intermédiaire","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7852","f":"cdt-01","b":"Nodule thyroïdien suspect (échographie) : solide ; >","v":"3 cm","a":"; hypoéchogène ; irrégulier ; contours flous ; halo incomplet ; plus épais que large ; microcalcifications ;…","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7853","f":"cdt-01","b":"ADP suspecte (échographie) : arrondie ; >","v":"1 cm","a":"; sans hile ; faible vascularisation périphérique ; thyroïdomimétique ; nécrotique ; adhérente ; « EU » ; « EC »…","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7854","f":"cdt-01","b":"Causes possibles si TSH <","v":"30","a":"(après sevrage) : (1) non-arrêt de la LT4 ; (2) erreur de dosage ; (3) insuffisance thyréotrope ; (4) métastase…","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7855","f":"cdt-01","b":"Faible","v":"0 à 10 %","a":"de récidive à vérifier : ATA 2015 ≈ faible < 5 %, intermédiaire 5–20 %, haut > 20 %","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7855","f":"cdt-01","b":"Faible","v":"< 5 %","a":"de récidive","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7856","f":"cdt-01","b":"TNM : pT1a, pT1b, pT2 sans EET ; N0 ou Nx ou N1 minime (≤","v":"5","a":"ganglions de Ø < 2 mm )","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7857","f":"cdt-01","b":"TNM : pT1a, pT1b, pT2 sans EET ; N0 ou Nx ou N1 minime (≤ 5 ganglions de Ø <","v":"2 mm","a":")","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7858","f":"cdt-01","b":"NIFTP >","v":"4 cm","a":", BRAF ⊖","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7859","f":"cdt-01","b":"CVT intrathyroïdien avec invasion capsulaire et/ou invasion vasculaire minime (<","v":"4","a":"emboles) ; T1–T2–T3a","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7860","f":"cdt-01","b":"Iode à discuter :","v":"0 à 30 mCi","a":", sous TSH recombinante","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7861","f":"cdt-01","b":"Intermédiaire","v":"15 à 20 %","a":"de récidive","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7861","f":"cdt-01","b":"Intermédiaire","v":"5 à 20 %","a":"de récidive","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7862","f":"cdt-01","b":"N1 → atteinte ganglionnaire intermédiaire (>","v":"5","a":"ADP) ou importante mais < 3 cm ; N1 clinique (= palpable)","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7863","f":"cdt-01","b":"N1 → atteinte ganglionnaire intermédiaire (> 5 ADP) ou importante mais <","v":"3 cm","a":"; N1 clinique (= palpable)","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7864","f":"cdt-01","b":"CPT avec invasion vasculaire <","v":"4","a":"emboles","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7864","f":"cdt-01","b":"CPT avec invasion vasculaire (quel que soit le nombre d'emboles) = risque intermédiaire ; CVT avec invasion vasculaire extensive (>","v":"4","a":"emboles) = haut risque","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7865","f":"cdt-01","b":"Iode recommandé :","v":"50 à 100 mCi","a":", TSH recombinante ou sevrage","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7866","f":"cdt-01","b":"Haut","v":"30 à 60 %","a":"de récidive","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7866","f":"cdt-01","b":"Haut","v":"> 20 %","a":"de récidive","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7867","f":"cdt-01","b":"N1 = atteinte ganglionnaire sévère (ADP >","v":"3 cm","a":")","h":"4. Stratification du risque"}
-{"id":"cdt-01-z7868","f":"cdt-01","b":"Invasion vasculaire >","v":"4","a":"emboles pour CPT ou CVT à vérifier : en ATA 2015, invasion vasculaire extensive (> 4 foyers) = haut risque pour le CVT…","h":"4. Stratification du risque"}
+{"id":"cdt-01-z7868","f":"cdt-01","b":"Haut risque : CVT avec invasion vasculaire extensive (>","v":"4","a":"emboles) ; dans le CPT, toute invasion vasculaire = risque intermédiaire.","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7869","f":"cdt-01","b":"Iode indiqué :","v":"100 à 200 mCi","a":", sevrage","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7870","f":"cdt-01","b":"Pas d'extension extrathyroïdienne ; R0 ; N0 ou N1 < 5 métastases <","v":"2 mm","a":"; M0 ; pas d'invasion vasculaire ; pas d'histologie agressive ; BRAFV600E uniquement si < 1 cm","h":"4. Stratification du risque"}
 {"id":"cdt-01-z7871","f":"cdt-01","b":"Pas d'extension extrathyroïdienne ; R0 ; N0 ou N1 < 5 métastases < 2 mm ; M0 ; pas d'invasion vasculaire ; pas d'histologie agressive ; BRAFV600E uniquement si <","v":"1 cm","a":"","h":"4. Stratification du risque"}
@@ -8009,9 +8009,9 @@
 {"id":"cdt-02-z8009","f":"cdt-02","b":"En fonction de la TSH mesurée","v":"6 semaines à 2 mois","a":"après l'initiation de la posologie.","h":"4. Adaptation de l'hormonothérapie"}
 {"id":"cdt-02-z8010","f":"cdt-02","b":"L'adaptation s'effectue par paliers de","v":"12,5 à 25 µg/j","a":"de LT4.","h":"4. Adaptation de l'hormonothérapie"}
 {"id":"cdt-02-z8011","f":"cdt-02","b":"Facteurs pharmacologiques : horaire de la prise (à jeun,","v":"30 min","a":"avant le repas ; l'absorption se fait au niveau de … — laissé en blanc dans les notes) ; forme galénique (forme liquide…","h":"6. Facteurs qui affectent l'efficacité de la LT4"}
-{"id":"cdt-02-z8012","f":"cdt-02","b":"","v":"0,1–0,5","a":"pendant 5 ans , puis 0,5–2 à vérifier : ATA 2015 : réponse excellente → 0,5–2 ; seul le haut risque garde 0,1–0,5…","h":"7. TSH cible sous LT4 dans le CDT"}
-{"id":"cdt-02-z8013","f":"cdt-02","b":"0,1–0,5 pendant","v":"5 ans","a":", puis 0,5–2 à vérifier : ATA 2015 : réponse excellente → 0,5–2 ; seul le haut risque garde 0,1–0,5 (jusqu'à 5 ans)","h":"7. TSH cible sous LT4 dans le CDT"}
-{"id":"cdt-02-z8014","f":"cdt-02","b":"0,1–0,5 pendant 5 ans , puis","v":"0,5–2","a":"à vérifier : ATA 2015 : réponse excellente → 0,5–2 ; seul le haut risque garde 0,1–0,5 (jusqu'à 5 ans)","h":"7. TSH cible sous LT4 dans le CDT"}
+{"id":"cdt-02-z8012","f":"cdt-02","b":"","v":"0,5–2","a":"(rémission — RI ; ATA 2015 : réponse excellente).","h":"7. TSH cible sous LT4 dans le CDT"}
+{"id":"cdt-02-z8013","f":"cdt-02","b":"Rémission — RI (ATA 2015) : la TSH n'est plus maintenue à 0,1–0,5 ; cible","v":"0,5–2","a":"mUI/L, comme en faible risque.","h":"7. TSH cible sous LT4 dans le CDT"}
+{"id":"cdt-02-z8014","f":"cdt-02","b":"Rémission — RI (ATA 2015, réponse excellente) : TSH","v":"0,5–2","a":"mUI/L (0,1–0,5 réservé au haut risque).","h":"7. TSH cible sous LT4 dans le CDT"}
 {"id":"cdt-02-z8015","f":"cdt-02","b":"","v":"0,1–0,5","a":"pendant 5–10 ans , puis 0,5–2 (> 10 ans )","h":"7. TSH cible sous LT4 dans le CDT"}
 {"id":"cdt-02-z8016","f":"cdt-02","b":"0,1–0,5 pendant","v":"5–10 ans","a":", puis 0,5–2 (> 10 ans )","h":"7. TSH cible sous LT4 dans le CDT"}
 {"id":"cdt-02-z8017","f":"cdt-02","b":"0,1–0,5 pendant 5–10 ans , puis","v":"0,5–2","a":"(> 10 ans )","h":"7. TSH cible sous LT4 dans le CDT"}
@@ -8100,10 +8100,10 @@
 {"id":"cdt-05-z8100","f":"cdt-05","b":"Temps de doublement de la Tg","v":"< 1 an","a":".","h":"Facteurs pronostiques"}
 {"id":"cdt-05-z8101","f":"cdt-05","b":"Catégories : réponse complète ; réponse partielle (","v":"↓ 30 %","a":") ; progression ( ↑ 20 % , par rapport au nadir ) ; stable.","h":"1. Critères RECIST"}
 {"id":"cdt-05-z8102","f":"cdt-05","b":"Catégories : réponse complète ; réponse partielle ( ↓ 30 % ) ; progression (","v":"↑ 20 %","a":", par rapport au nadir ) ; stable.","h":"1. Critères RECIST"}
-{"id":"cdt-05-z8103","f":"cdt-05","b":"Lésions retenues : lésion solide ≥","v":"10 mm","a":"; ADP ≥ 15 mm ; lésion ostéolytique → meilleure ; maximum 5 lésions et 2 cibles par organe .","h":"1. Critères RECIST"}
-{"id":"cdt-05-z8104","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥","v":"15 mm","a":"; lésion ostéolytique → meilleure ; maximum 5 lésions et 2 cibles par organe .","h":"1. Critères RECIST"}
-{"id":"cdt-05-z8105","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥ 15 mm ; lésion ostéolytique → meilleure ; maximum","v":"5 lésions","a":"et 2 cibles par organe .","h":"1. Critères RECIST"}
-{"id":"cdt-05-z8106","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥ 15 mm ; lésion ostéolytique → meilleure ; maximum 5 lésions et","v":"2 cibles par organe","a":".","h":"1. Critères RECIST"}
+{"id":"cdt-05-z8103","f":"cdt-05","b":"Lésions retenues : lésion solide ≥","v":"10 mm","a":"; ADP ≥ 15 mm ; lésion ostéolytique → mesurable si composante tissulaire ≥ 10 mm ; maximum 5 lésions et 2 cibles par organe .","h":"1. Critères RECIST"}
+{"id":"cdt-05-z8104","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥","v":"15 mm","a":"; lésion ostéolytique → mesurable si composante tissulaire ≥ 10 mm ; maximum 5 lésions et 2 cibles par organe .","h":"1. Critères RECIST"}
+{"id":"cdt-05-z8105","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥ 15 mm ; lésion ostéolytique → mesurable si composante tissulaire ≥ 10 mm ; maximum","v":"5 lésions","a":"et 2 cibles par organe .","h":"1. Critères RECIST"}
+{"id":"cdt-05-z8106","f":"cdt-05","b":"Lésions retenues : lésion solide ≥ 10 mm ; ADP ≥ 15 mm ; lésion ostéolytique → mesurable si composante tissulaire ≥ 10 mm ; maximum 5 lésions et","v":"2 cibles par organe","a":".","h":"1. Critères RECIST"}
 {"id":"cdt-06-z8107","f":"cdt-06","b":"Sensibilité selon la Tg (ATA 2015) : faible si Tg","v":"< 10 ng/ml","a":"; 40–60 % pour Tg 10–100 ng/ml ; 91–100 % si Tg > 100 ng/ml .","h":""}
 {"id":"cdt-06-z8108","f":"cdt-06","b":"Sensibilité selon la Tg (ATA 2015) : faible si Tg < 10 ng/ml ;","v":"40–60 %","a":"pour Tg 10–100 ng/ml ; 91–100 % si Tg > 100 ng/ml .","h":""}
 {"id":"cdt-06-z8109","f":"cdt-06","b":"Sensibilité selon la Tg (ATA 2015) : faible si Tg < 10 ng/ml ; 40–60 % pour Tg","v":"10–100 ng/ml","a":"; 91–100 % si Tg > 100 ng/ml .","h":""}
@@ -8188,8 +8188,8 @@
 {"id":"cdt-08-z8188","f":"cdt-08","b":"pas de nouvelle lésion, ni ↑ de > 20 % ni ↓ de","v":"> 30 %","a":"de la cible ;","h":"II. Critères de réponse"}
 {"id":"cdt-08-z8189","f":"cdt-08","b":"pas de ↑","v":"> 25 %","a":"ni de ↓ > 25 % (biologique).","h":"II. Critères de réponse"}
 {"id":"cdt-08-z8190","f":"cdt-08","b":"pas de ↑ > 25 % ni de ↓","v":"> 25 %","a":"(biologique).","h":"II. Critères de réponse"}
-{"id":"cdt-08-z8191","f":"cdt-08","b":"ΔSUV : progression ↑","v":"> 20 %","a":"; régression ↓ > 30 % . à vérifier : PERCIST = variation ≥ 30 % du SUL peak (progression comme réponse)","h":"II. Critères de réponse"}
-{"id":"cdt-08-z8192","f":"cdt-08","b":"ΔSUV : progression ↑ > 20 % ; régression ↓","v":"> 30 %","a":". à vérifier : PERCIST = variation ≥ 30 % du SUL peak (progression comme réponse)","h":"II. Critères de réponse"}
+{"id":"cdt-08-z8191","f":"cdt-08","b":"ΔSUV (PERCIST 1.0, SUL peak) : progression ↑","v":"> 30 %","a":"; régression ↓ ≥ 30 % (variation absolue d'au moins 0,8 unité de SUL).","h":"II. Critères de réponse"}
+{"id":"cdt-08-z8192","f":"cdt-08","b":"ΔSUV (PERCIST 1.0, SUL peak) : progression ↑ > 30 % ; régression ↓","v":"≥ 30 %","a":"(variation absolue d'au moins 0,8 unité de SUL).","h":"II. Critères de réponse"}
 {"id":"cdt-08-z8193","f":"cdt-08","b":"À","v":"3 mois","a":": TSH et Tg (sous LT4).","h":"III. Surveillance après TT et traitement adjuvant à l'iode 131"}
 {"id":"cdt-08-z8194","f":"cdt-08","b":"À","v":"6–12 mois","a":": Tg stimulée ou Tg ultrasensible + échographie cervicale (EC).","h":"III. Surveillance après TT et traitement adjuvant à l'iode 131"}
 {"id":"cdt-08-z8195","f":"cdt-08","b":"Récidive","v":"< 5 %","a":"TSH = 0,3–2","h":"III. Surveillance après TT et traitement adjuvant à l'iode 131"}
@@ -8206,8 +8206,8 @@
 {"id":"cdt-08-z8206","f":"cdt-08","b":"Récidive > 20 % TSH < 0,1 (morphologique) ; TSH","v":"0,1–0,5","a":"(biologique)","h":"III. Surveillance après TT et traitement adjuvant à l'iode 131"}
 {"id":"cdt-09-z8207","f":"cdt-09","b":"Biologiquement détectable : Tg","v":"> 0,2 ng/ml","a":"sous traitement et/ou Tg stimulée > 1 ng/ml et/ou Ac anti-Tg ⊕ ou en ascension.","h":""}
 {"id":"cdt-09-z8208","f":"cdt-09","b":"Biologiquement détectable : Tg > 0,2 ng/ml sous traitement et/ou Tg stimulée","v":"> 1 ng/ml","a":"et/ou Ac anti-Tg ⊕ ou en ascension.","h":""}
-{"id":"cdt-09-z8209","f":"cdt-09","b":"Rémission complète → récidive","v":"< 5 %","a":"(2 % FR, 2 % RI, 14 % HR) ; sinon rechute 13 % / 41 % / 75 % à vérifier : valeur usuelle HR 79 % (Tuttle 2010) .","h":""}
-{"id":"cdt-09-z8210","f":"cdt-09","b":"Rémission complète → récidive < 5 % (2 % FR, 2 % RI, 14 % HR) ; sinon rechute","v":"13 % / 41 % / 75 %","a":"à vérifier : valeur usuelle HR 79 % (Tuttle 2010) .","h":""}
+{"id":"cdt-09-z8209","f":"cdt-09","b":"Rémission complète → récidive","v":"< 5 %","a":"(2 % FR, 2 % RI, 14 % HR) ; sinon rechute 13 % / 41 % / 79 % .","h":""}
+{"id":"cdt-09-z8210","f":"cdt-09","b":"Rémission complète → récidive < 5 % (2 % FR, 2 % RI, 14 % HR) ; sinon rechute","v":"13 % / 41 % / 79 %","a":".","h":""}
 {"id":"cdt-09-z8211","f":"cdt-09","b":"Maladie biologique isolée : 2 e traitement par","v":"3,7 GBq (100 mCi)","a":", de préférence en sevrage, si Tg stimulée > 10 ng/ml (sevrage) ou > 5 ng/ml (TSHrh), Tg basale ↑ > 50 % , temps de…","h":""}
 {"id":"cdt-09-z8212","f":"cdt-09","b":"Maladie biologique isolée : 2 e traitement par 3,7 GBq (100 mCi) , de préférence en sevrage, si Tg stimulée","v":"> 10 ng/ml","a":"(sevrage) ou > 5 ng/ml (TSHrh), Tg basale ↑ > 50 % , temps de doublement < 1 an , Ac anti-Tg ↑ > 50 % .","h":""}
 {"id":"cdt-09-z8213","f":"cdt-09","b":"Maladie biologique isolée : 2 e traitement par 3,7 GBq (100 mCi) , de préférence en sevrage, si Tg stimulée > 10 ng/ml (sevrage) ou","v":"> 5 ng/ml","a":"(TSHrh), Tg basale ↑ > 50 % , temps de doublement < 1 an , Ac anti-Tg ↑ > 50 % .","h":""}
@@ -8217,7 +8217,7 @@
 {"id":"cdt-09-z8217","f":"cdt-09","b":"Balance bénéfice/risque (cancers secondaires) à évaluer au-delà de","v":"22,2 GBq (600 mCi)","a":"cumulés.","h":""}
 {"id":"cdt-09-z8218","f":"cdt-09","b":"biologiquement détectable : Tg","v":"> 0,2 ng/ml","a":"sous traitement, et/ou Tg après stimulation > 1 ng/ml , et/ou Ac anti-Tg ⊕ ou en ascension, et/ou temps de doublement…","h":"I. Définitions"}
 {"id":"cdt-09-z8219","f":"cdt-09","b":"biologiquement détectable : Tg > 0,2 ng/ml sous traitement, et/ou Tg après stimulation","v":"> 1 ng/ml","a":", et/ou Ac anti-Tg ⊕ ou en ascension, et/ou temps de doublement [court] ;","h":"I. Définitions"}
-{"id":"cdt-09-z8220","f":"cdt-09","b":"","v":"75 %","a":"à vérifier : valeur usuelle 79 % (Tuttle 2010)","h":"II. Risque de rechute selon la classification dynamique"}
+{"id":"cdt-09-z8220","f":"cdt-09","b":"","v":"79 %","a":"(haut risque initial sans rémission complète)","h":"II. Risque de rechute selon la classification dynamique"}
 {"id":"cdt-09-z8221","f":"cdt-09","b":"Tg","v":"< 5","a":"sous TSHrh ou < 10 après stimulation endogène → surveillance et cinétique de la Tg ; puis si Tg > 5 ng/ml sous TSHrh,…","h":"1. Maladie biologique sans cible morphologique ou métabolique (TEP FDG ⊖)"}
 {"id":"cdt-09-z8222","f":"cdt-09","b":"Tg < 5 sous TSHrh ou","v":"< 10","a":"après stimulation endogène → surveillance et cinétique de la Tg ; puis si Tg > 5 ng/ml sous TSHrh, Tg > 10 ng/ml sous…","h":"1. Maladie biologique sans cible morphologique ou métabolique (TEP FDG ⊖)"}
 {"id":"cdt-09-z8223","f":"cdt-09","b":"Tg < 5 sous TSHrh ou < 10 après stimulation endogène → surveillance et cinétique de la Tg ; puis si Tg","v":"> 5 ng/ml","a":"sous TSHrh, Tg > 10 ng/ml sous stimulation, Tg en augmentation sous LT4, ou Ac anti-Tg ↑ > 50 % → iode 131 ;","h":"1. Maladie biologique sans cible morphologique ou métabolique (TEP FDG ⊖)"}
@@ -8264,9 +8264,9 @@
 {"id":"cdt-10-z8264","f":"cdt-10","b":"Iode : fixation chez","v":"2/3","a":"des patients → rémission chez 40 % .","h":"II. Prise en charge (schéma)"}
 {"id":"cdt-10-z8265","f":"cdt-10","b":"Iode : fixation chez 2/3 des patients → rémission chez","v":"40 %","a":".","h":"II. Prise en charge (schéma)"}
 {"id":"cdt-10-z8266","f":"cdt-10","b":"Visant une TSH","v":"< 0,1","a":"→ amélioration de la survie des patients M1 ; l'évolution est hormonodépendante.","h":"2. La freination de la TSH"}
-{"id":"cdt-10-z8267","f":"cdt-10","b":"→ Guérison avec l' 131 I :","v":"40 %","a":"→ 96 % des guérisons obtenues avec une activité accumulée de 600 mCi au moins à vérifier : 96 % des rémissions obtenues…","h":"3. Traitement par l'iode 131"}
-{"id":"cdt-10-z8268","f":"cdt-10","b":"→ Guérison avec l' 131 I : 40 % →","v":"96 %","a":"des guérisons obtenues avec une activité accumulée de 600 mCi au moins à vérifier : 96 % des rémissions obtenues avec…","h":"3. Traitement par l'iode 131"}
-{"id":"cdt-10-z8269","f":"cdt-10","b":"→ Guérison avec l' 131 I : 40 % → 96 % des guérisons obtenues avec une activité accumulée de","v":"600 mCi","a":"au moins à vérifier : 96 % des rémissions obtenues avec une activité cumulée ≤ 600 mCi","h":"3. Traitement par l'iode 131"}
+{"id":"cdt-10-z8267","f":"cdt-10","b":"→ Guérison avec l' 131 I :","v":"40 %","a":"→ 96 % des guérisons obtenues avec une activité cumulée ≤ 600 mCi.","h":"3. Traitement par l'iode 131"}
+{"id":"cdt-10-z8268","f":"cdt-10","b":"→ Guérison avec l' 131 I : 40 % →","v":"96 %","a":"des guérisons obtenues avec une activité cumulée ≤ 600 mCi.","h":"3. Traitement par l'iode 131"}
+{"id":"cdt-10-z8269","f":"cdt-10","b":"→ Guérison avec l' 131 I : 40 % → 96 % des guérisons obtenues avec une activité cumulée ≤","v":"600 mCi","a":".","h":"3. Traitement par l'iode 131"}
 {"id":"cdt-10-z8270","f":"cdt-10","b":"Activité empirique de","v":"3,7 GBq à 7,4 GBq (100–200 mCi)","a":"préconisée.","h":"1. Activité thérapeutique"}
 {"id":"cdt-10-z8271","f":"cdt-10","b":"Approches dosimétriques peu utilisées : parfois discutées dans les cancers pédiatriques ou chez les patients","v":"> 75 ans","a":".","h":"1. Activité thérapeutique"}
 {"id":"cdt-10-z8272","f":"cdt-10","b":"Activité : A =","v":"100 mCi","a":"; enfant : 1–1,5 mCi/kg .","h":"A. Poumon"}
@@ -8378,7 +8378,7 @@
 {"id":"cdt-14-z8378","f":"cdt-14","b":"si LT4 associée : arrêt","v":"3 semaines","a":"avant.","h":"Préparation du patient"}
 {"id":"cdt-14-z8379","f":"cdt-14","b":"Éviction des aliments, médicaments et produits contenant de l'iode (","v":"15 jours","a":"→ aliments ; 4–6 semaines → TDM avec PCI).","h":"Préparation du patient"}
 {"id":"cdt-14-z8380","f":"cdt-14","b":"Éviction des aliments, médicaments et produits contenant de l'iode ( 15 jours → aliments ;","v":"4–6 semaines","a":"→ TDM avec PCI).","h":"Préparation du patient"}
-{"id":"cdt-14-z8381","f":"cdt-14","b":"Si suspicion de surcharge iodée → iodurie des 24 h (","v":"< 150 ng/l","a":"à vérifier : unité usuelle µg/l (iodurie normale ≈ 100–200 µg/l) ).","h":"Préparation du patient"}
+{"id":"cdt-14-z8381","f":"cdt-14","b":"Si suspicion de surcharge iodée → iodurie des 24 h (","v":"< 150 µg/l","a":").","h":"Préparation du patient"}
 {"id":"cdt-14-z8382","f":"cdt-14","b":"Prescription de CTC (prednisone)","v":"0,5 à 1 mg/kg/j","a":"pendant 1 mois avec dégression progressive des doses en cas d'hyperthyroïdie auto-immune (éviter l'aggravation de…","h":"Préparation du patient"}
 {"id":"cdt-14-z8383","f":"cdt-14","b":"Prescription de CTC (prednisone) 0,5 à 1 mg/kg/j pendant","v":"1 mois","a":"avec dégression progressive des doses en cas d'hyperthyroïdie auto-immune (éviter l'aggravation de l'ophtalmopathie).","h":"Préparation du patient"}
 {"id":"cdt-14-z8384","f":"cdt-14","b":"Dosage des βHCG","v":"48 h","a":"avant la cure chez toute femme en âge de procréer.","h":"Préparation du patient"}
