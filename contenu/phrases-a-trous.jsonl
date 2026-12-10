@@ -6984,8 +6984,8 @@
 {"id":"coeur-11-z6984","f":"coeur-11","b":"","v":"92 MBq (2,5 mCi)","a":"de 201 Tl + 185 MBq (5 mCi) de 123 I-mIBG","h":"Après IDM : concept de zone gâchette"}
 {"id":"coeur-11-z6985","f":"coeur-11","b":"92 MBq (2,5 mCi) de 201 Tl +","v":"185 MBq (5 mCi)","a":"de 123 I-mIBG","h":"Après IDM : concept de zone gâchette"}
 {"id":"coeur-11-z6986","f":"coeur-11","b":"Injection →","v":"3 h","a":"d'attente → TEMP double isotope","h":"Après IDM : concept de zone gâchette"}
-{"id":"coeur-11-z6987","f":"coeur-11","b":"","v":"167 keV ± 10 %","a":"et 159 keV ± 10 % à vérifier : le pic principal du 201 Tl est à ≈ 70 keV (X), 167 keV étant minoritaire","h":"Après IDM : concept de zone gâchette"}
-{"id":"coeur-11-z6988","f":"coeur-11","b":"167 keV ± 10 % et","v":"159 keV ± 10 %","a":"à vérifier : le pic principal du 201 Tl est à ≈ 70 keV (X), 167 keV étant minoritaire","h":"Après IDM : concept de zone gâchette"}
+{"id":"coeur-11-z6987","f":"coeur-11","b":"","v":"70 keV ± 10 %","a":"et 159 keV ± 10 %","h":"Après IDM : concept de zone gâchette"}
+{"id":"coeur-11-z6988","f":"coeur-11","b":"70 keV ± 10 % et","v":"159 keV ± 10 %","a":"","h":"Après IDM : concept de zone gâchette"}
 {"id":"coeur-11-z6989","f":"coeur-11","b":"","v":"1 goutte /kg","a":"(« ? » dans les notes)","h":"1. Blocage de la thyroïde"}
 {"id":"coeur-11-z6990","f":"coeur-11","b":"","v":"1 h","a":"avant → 24 h","h":"1. Blocage de la thyroïde"}
 {"id":"coeur-11-z6991","f":"coeur-11","b":"Repos de","v":"30 min","a":", puis injection de 135 à 370 MBq de 123 I-mIBG en IV lente (annotation en marge : 5–10 mCi ).","h":"2. Préparation et injection"}
@@ -7019,8 +7019,8 @@
 {"id":"coeur-12-z7019","f":"coeur-12","b":"Inflammation / infection / tumeurs : au contraire, supprimer la captation physiologique — aucun glucide","v":"12 h","a":"avant, ± repas riche en lipides, héparine NF 50 UI/kg .","h":""}
 {"id":"coeur-12-z7020","f":"coeur-12","b":"Inflammation / infection / tumeurs : au contraire, supprimer la captation physiologique — aucun glucide 12 h avant, ± repas riche en lipides, héparine NF","v":"50 UI/kg","a":".","h":""}
 {"id":"coeur-12-z7021","f":"coeur-12","b":"Plaque d'athérome : FDG (macrophages, fixation","v":"10–20 ×","a":"> autres tissus) ; 18 F-NaF au site de rupture (SCA).","h":""}
-{"id":"coeur-12-z7022","f":"coeur-12","b":"« Examen d'imagerie le plus irradiant ?? » (doute noté dans les notes) à vérifier : la TEP au 82 Rb est au contraire peu irradiante →","v":"< 3 mSv","a":"pour une activité de 1110 MBq .","h":"4. Dosimétrie"}
-{"id":"coeur-12-z7023","f":"coeur-12","b":"« Examen d'imagerie le plus irradiant ?? » (doute noté dans les notes) à vérifier : la TEP au 82 Rb est au contraire peu irradiante → < 3 mSv pour une activité de","v":"1110 MBq","a":".","h":"4. Dosimétrie"}
+{"id":"coeur-12-z7022","f":"coeur-12","b":"Examen peu irradiant, bien moins que la TEMP de perfusion au 99m Tc ou au 201 Tl →","v":"< 3 mSv","a":"pour une activité de 1110 MBq .","h":"4. Dosimétrie"}
+{"id":"coeur-12-z7023","f":"coeur-12","b":"Examen peu irradiant, bien moins que la TEMP de perfusion au 99m Tc ou au 201 Tl → < 3 mSv pour une activité de","v":"1110 MBq","a":".","h":"4. Dosimétrie"}
 {"id":"coeur-12-z7024","f":"coeur-12","b":"Perfusion de Persantine sur","v":"4 min","a":"→ 5 min → injection de Rb → 2 min → acquisition","h":"5. Protocole 82 Rb"}
 {"id":"coeur-12-z7025","f":"coeur-12","b":"Perfusion de Persantine sur 4 min →","v":"5 min","a":"→ injection de Rb → 2 min → acquisition","h":"5. Protocole 82 Rb"}
 {"id":"coeur-12-z7026","f":"coeur-12","b":"Perfusion de Persantine sur 4 min → 5 min → injection de Rb →","v":"2 min","a":"→ acquisition","h":"5. Protocole 82 Rb"}
@@ -7066,7 +7066,7 @@
 {"id":"coeur-14-z7066","f":"coeur-14","b":"…et embrassant un large champ de vue en tournant autour du patient, les nouvelles caméras à semi-conducteur sont composées d' une série de détecteurs individuels (","v":"10 à 20","a":"selon le modèle), qui peuvent être :","h":"I. Caméra d'Anger et caméra à semi-conducteur"}
 {"id":"coeur-14-z7067","f":"coeur-14","b":"focalisés sur un volume d'intérêt restreint : NM 530c (","v":"18 cm","a":"autour du cœur).","h":"I. Caméra d'Anger et caméra à semi-conducteur"}
 {"id":"coeur-14-z7068","f":"coeur-14","b":"Nettement amélioré : de l'ordre de","v":"200–300 porteurs de charge/keV","a":"→ très bonne statistique de comptage + bon rapport signal/bruit de fond du signal électronique ; la résolution en…","h":"1. Rendement de détection"}
-{"id":"coeur-14-z7069","f":"coeur-14","b":"…de 200–300 porteurs de charge/keV → très bonne statistique de comptage + bon rapport signal/bruit de fond du signal électronique ; la résolution en énergie théorique est","v":"< 0,5 %","a":". à vérifier : résolution en énergie mesurée des caméras CZT ≈ 5–6 % à 140 keV (vs ≈ 10 % pour NaI)","h":"1. Rendement de détection"}
+{"id":"coeur-14-z7069","f":"coeur-14","b":"…de 200–300 porteurs de charge/keV → très bonne statistique de comptage + bon rapport signal/bruit de fond du signal électronique ; la résolution en énergie théorique est","v":"< 0,5 %","a":".","h":"1. Rendement de détection"}
 {"id":"coeur-14-z7070","f":"coeur-14","b":"Gain de sensibilité d'un facteur","v":"5 à 10","a":": se traduit par une réduction des temps d'acquisition d'un facteur équivalent, ou alternativement par une diminution…","h":"2. D'un point de vue pratique"}
 {"id":"coeur-14-z7071","f":"coeur-14","b":"acquisition de repos après injection de","v":"5 mCi","a":"de 99m Tc-Myoview (tétrofosmine) → 5 min ;","h":"1. Imagerie de perfusion – protocole rapide"}
 {"id":"coeur-14-z7072","f":"coeur-14","b":"acquisition de repos après injection de 5 mCi de 99m Tc-Myoview (tétrofosmine) →","v":"5 min","a":";","h":"1. Imagerie de perfusion – protocole rapide"}
@@ -7080,8 +7080,8 @@
 {"id":"coeur-15-z7080","f":"coeur-15","b":"MRP : GR marqués au 99m Tc ; in vivo :","v":"2–3 mg","a":"de pyrophosphate stanneux puis 99m Tc 15–30 min après, dans un autre site ; in vivo modifié : rendement de marquage >…","h":""}
 {"id":"coeur-15-z7081","f":"coeur-15","b":"MRP : GR marqués au 99m Tc ; in vivo : 2–3 mg de pyrophosphate stanneux puis 99m Tc","v":"15–30 min","a":"après, dans un autre site ; in vivo modifié : rendement de marquage > 85 % .","h":""}
 {"id":"coeur-15-z7082","f":"coeur-15","b":"MRP : GR marqués au 99m Tc ; in vivo : 2–3 mg de pyrophosphate stanneux puis 99m Tc 15–30 min après, dans un autre site ; in vivo modifié : rendement de marquage","v":"> 85 %","a":".","h":""}
-{"id":"coeur-15-z7083","f":"coeur-15","b":"Activité : adulte 70 kg","v":"550–1100 MBq (20–40 mCi)","a":"; enfant 7–15 MBq/kg .","h":""}
-{"id":"coeur-15-z7084","f":"coeur-15","b":"Activité : adulte 70 kg 550–1100 MBq (20–40 mCi) ; enfant","v":"7–15 MBq/kg","a":".","h":""}
+{"id":"coeur-15-z7083","f":"coeur-15","b":"Activité : adulte 70 kg","v":"550–1100 MBq (≈ 15–30 mCi)","a":"; enfant 7–15 MBq/kg .","h":""}
+{"id":"coeur-15-z7084","f":"coeur-15","b":"Activité : adulte 70 kg 550–1100 MBq (≈ 15–30 mCi) ; enfant","v":"7–15 MBq/kg","a":".","h":""}
 {"id":"coeur-15-z7085","f":"coeur-15","b":"Acquisition","v":"5 min","a":"après l'injection, synchronisée à l'ECG, cycle divisé en 16 (ou 32) intervalles, matrice 64 × 64 , collimateur BEHR,…","h":""}
 {"id":"coeur-15-z7086","f":"coeur-15","b":"Acquisition 5 min après l'injection, synchronisée à l'ECG, cycle divisé en","v":"16 (ou 32)","a":"intervalles, matrice 64 × 64 , collimateur BEHR, 400 kcoups /image ( 600 kcoups si analyse de Fourier).","h":""}
 {"id":"coeur-15-z7087","f":"coeur-15","b":"Acquisition 5 min après l'injection, synchronisée à l'ECG, cycle divisé en 16 (ou 32) intervalles, matrice","v":"64 × 64","a":", collimateur BEHR, 400 kcoups /image ( 600 kcoups si analyse de Fourier).","h":""}
@@ -7110,7 +7110,7 @@
 {"id":"coeur-15-z7110","f":"coeur-15","b":"30 min après administration au patient du pyrophosphate stanneux, on prélève un échantillon de","v":"6 ml","a":"de sang (avec un anticoagulant : héparine).","h":"B. Traceur"}
 {"id":"coeur-15-z7111","f":"coeur-15","b":"Cet échantillon est mis en incubation pendant","v":"15 min","a":"avec le 99m Tc.","h":"B. Traceur"}
 {"id":"coeur-15-z7112","f":"coeur-15","b":"Le rendement de marquage doit être","v":"> 85 %","a":".","h":"B. Traceur"}
-{"id":"coeur-15-z7113","f":"coeur-15","b":"Adulte de 70 kg :","v":"550–1100 MBq (20–40 mCi)","a":". à vérifier : 550–1100 MBq ≈ 15–30 mCi (20–40 mCi ≈ 740–1480 MBq)","h":"C. Activité injectée"}
+{"id":"coeur-15-z7113","f":"coeur-15","b":"Adulte de 70 kg :","v":"550–1100 MBq (≈ 15–30 mCi)","a":".","h":"C. Activité injectée"}
 {"id":"coeur-15-z7114","f":"coeur-15","b":"Enfant :","v":"7–15 MBq/kg","a":"(dose minimale 70–150 MBq ).","h":"C. Activité injectée"}
 {"id":"coeur-15-z7115","f":"coeur-15","b":"Enfant : 7–15 MBq/kg (dose minimale","v":"70–150 MBq","a":").","h":"C. Activité injectée"}
 {"id":"coeur-15-z7116","f":"coeur-15","b":"","v":"5 min","a":"après l'injection du 99m Tc.","h":"A. Délai"}
@@ -7189,8 +7189,8 @@
 {"id":"coeur-17-z7189","f":"coeur-17","b":"Fixation pulmonaire : rapport","v":"> 0,5","a":"au Tl et > 0,4 au MIBI.","h":"II. Signes de haut risque (HR) pour la TSM"}
 {"id":"coeur-17-z7190","f":"coeur-17","b":"Fixation pulmonaire : rapport > 0,5 au Tl et","v":"> 0,4","a":"au MIBI.","h":"II. Signes de haut risque (HR) pour la TSM"}
 {"id":"coeur-17-z7191","f":"coeur-17","b":"Dilatation cavitaire du VG (TID","v":"> 1,19","a":").","h":"II. Signes de haut risque (HR) pour la TSM"}
-{"id":"coeur-17-z7192","f":"coeur-17","b":"ΔFE (stress − repos) négative : si >","v":"5 %","a":"→ « pas de tritronc ». à vérifier : une chute de FE post-stress ≥ 5 % évoque classiquement une atteinte…","h":"II. Signes de haut risque (HR) pour la TSM"}
-{"id":"coeur-17-z7193","f":"coeur-17","b":"Étendue de l'ischémie","v":"> 20 %","a":". à vérifier : seuil ESC usuel ≥ 10 % du myocarde VG","h":"II. Signes de haut risque (HR) pour la TSM"}
+{"id":"coeur-17-z7192","f":"coeur-17","b":"ΔFE (stress − repos) négative : une chute de FE post-stress ≥","v":"5 %","a":"(sidération post-ischémique) oriente vers une atteinte sévère, pluritronculaire (penser au tritronc).","h":"II. Signes de haut risque (HR) pour la TSM"}
+{"id":"coeur-17-z7193","f":"coeur-17","b":"Étendue de l'ischémie","v":"≥ 10 %","a":"du myocarde VG (seuil de haut risque, ESC 2019).","h":"II. Signes de haut risque (HR) pour la TSM"}
 {"id":"coeur-17-z7194","f":"coeur-17","b":"L'EE est la référence , sauf : contre-indication ; « NI » ( ECG non interprétable ) ; EE sous-maximale (→","v":"18 %","a":").","h":"1. Épreuve d'effort (EE)"}
 {"id":"coeur-17-z7195","f":"coeur-17","b":"Injection du radiotraceur si : ①","v":"85 % de la FMT","a":"; ② signe d'ischémie ( clinique ⊕) ou « Mus. » ( épuisement musculaire ) ; ou 6 MET — critères d'arrêt.","h":"1. Épreuve d'effort (EE)"}
 {"id":"coeur-17-z7196","f":"coeur-17","b":"Injection du radiotraceur si : ① 85 % de la FMT ; ② signe d'ischémie ( clinique ⊕) ou « Mus. » ( épuisement musculaire ) ; ou","v":"6 MET","a":"— critères d'arrêt.","h":"1. Épreuve d'effort (EE)"}

@@ -802,7 +802,7 @@
 {"id":"coeur-15-q1","f":"coeur-15","q":"Que signifient MUGA et ERNA ?","a":"Acquisition multi-gated ; angiographie radionucléidique à l'équilibre."}
 {"id":"coeur-15-q2","f":"coeur-15","q":"Décrire le marquage in vivo des GR.","a":"2–3 mg de pyrophosphate stanneux IV, puis 15–30 min après <sup>99m</sup>Tc dans un autre site (bras controlatéral)."}
 {"id":"coeur-15-q3","f":"coeur-15","q":"Rendement de marquage exigé en in vivo modifié ?","a":"&gt; 85 %."}
-{"id":"coeur-15-q4","f":"coeur-15","q":"Activité injectée chez l'adulte et l'enfant ?","a":"550–1100 MBq (20–40 mCi) ; 7–15 MBq/kg."}
+{"id":"coeur-15-q4","f":"coeur-15","q":"Activité injectée chez l'adulte et l'enfant ?","a":"550–1100 MBq (≈ 15–30 mCi) ; 7–15 MBq/kg."}
 {"id":"coeur-15-q5","f":"coeur-15","q":"Paramètres d'acquisition de l'ERNA ?","a":"5 min après injection, synchronisée ECG, 16 (32) images/cycle, 64 × 64, BEHR, 400 kcoups (600 si Fourier), OAG 45° + 5–15° craniale."}
 {"id":"coeur-15-q6","f":"coeur-15","q":"Formule de la FEVG et valeurs normales ?","a":"(TD − TS)/(TD − BDF) ; 50–80 % au repos, 56–86 % au stress."}
 {"id":"coeur-15-q7","f":"coeur-15","q":"Valeurs normales de PFR et TPFR ?","a":"PFR &gt; 2,5 VTD/s ; TPFR &lt; 180 ms."}
