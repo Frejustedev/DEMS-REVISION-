@@ -9053,10 +9053,10 @@
 {"id":"rein-03-z9053","f":"rein-03","b":"CE 60 % ; liaison aux protéines","v":"90 %","a":"","h":"Scintigraphie rénale dynamique (SRD)"}
 {"id":"rein-03-z9054","f":"rein-03","b":"CE","v":"70 %","a":"→ meilleure qualité d'image que le MAG3","h":"Scintigraphie rénale dynamique (SRD)"}
 {"id":"rein-03-z9055","f":"rein-03","b":"CE","v":"20 %","a":": BDF ↑, qualité d'image moins bonne","h":"Scintigraphie rénale dynamique (SRD)"}
-{"id":"rein-03-z9056","f":"rein-03","b":"Injection IV en bolus de","v":"1,85 MBq/kg","a":"de 99m Tc-MAG3, max. 15 MBq , ou 4 MBq/kg de 99m Tc-DTPA, max. 20 MBq (concomitamment à l'acquisition de l'image). à…","h":"Scintigraphie rénale dynamique (SRD)"}
-{"id":"rein-03-z9057","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, max.","v":"15 MBq","a":", ou 4 MBq/kg de 99m Tc-DTPA, max. 20 MBq (concomitamment à l'acquisition de l'image). à vérifier : 15 MBq (MAG3) et 20…","h":"Scintigraphie rénale dynamique (SRD)"}
-{"id":"rein-03-z9058","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, max. 15 MBq , ou","v":"4 MBq/kg","a":"de 99m Tc-DTPA, max. 20 MBq (concomitamment à l'acquisition de l'image). à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA)…","h":"Scintigraphie rénale dynamique (SRD)"}
-{"id":"rein-03-z9059","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, max. 15 MBq , ou 4 MBq/kg de 99m Tc-DTPA, max.","v":"20 MBq","a":"(concomitamment à l'acquisition de l'image). à vérifier : 15 MBq (MAG3) et 20 MBq (DTPA) sont des activités minimales…","h":"Scintigraphie rénale dynamique (SRD)"}
+{"id":"rein-03-z9056","f":"rein-03","b":"Injection IV en bolus de","v":"1,85 MBq/kg","a":"de 99m Tc-MAG3, min. 15 MBq , ou 4 MBq/kg de 99m Tc-DTPA, min. 20 MBq (concomitamment à l'acquisition de l'image).","h":"Scintigraphie rénale dynamique (SRD)"}
+{"id":"rein-03-z9057","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, min.","v":"15 MBq","a":", ou 4 MBq/kg de 99m Tc-DTPA, min. 20 MBq (concomitamment à l'acquisition de l'image).","h":"Scintigraphie rénale dynamique (SRD)"}
+{"id":"rein-03-z9058","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, min. 15 MBq , ou","v":"4 MBq/kg","a":"de 99m Tc-DTPA, min. 20 MBq (concomitamment à l'acquisition de l'image).","h":"Scintigraphie rénale dynamique (SRD)"}
+{"id":"rein-03-z9059","f":"rein-03","b":"Injection IV en bolus de 1,85 MBq/kg de 99m Tc-MAG3, min. 15 MBq , ou 4 MBq/kg de 99m Tc-DTPA, min.","v":"20 MBq","a":"(concomitamment à l'acquisition de l'image).","h":"Scintigraphie rénale dynamique (SRD)"}
 {"id":"rein-03-z9060","f":"rein-03","b":"+ injection de","v":"0,5–1 mg/kg","a":"de furosémide, max. 20 mg (déconseillé < 1 mois).","h":"Scintigraphie rénale dynamique (SRD)"}
 {"id":"rein-03-z9061","f":"rein-03","b":"+ injection de 0,5–1 mg/kg de furosémide, max.","v":"20 mg","a":"(déconseillé < 1 mois).","h":"Scintigraphie rénale dynamique (SRD)"}
 {"id":"rein-03-z9062","f":"rein-03","b":"Pic centré sur","v":"140 keV","a":"avec fenêtre de 20 % .","h":"Scintigraphie rénale dynamique (SRD)"}
@@ -9118,7 +9118,7 @@
 {"id":"rein-04-z9118","f":"rein-04","b":"entre la","v":"2 e et la 3 e min","a":"pour le DTPA.","h":"2. Mesure de la fonction rénale relative"}
 {"id":"rein-04-z9119","f":"rein-04","b":"Valeurs normales : FRR entre","v":"45–55 %","a":"pour le MAG3 ; 42–57 % pour le DTPA.","h":"2. Mesure de la fonction rénale relative"}
 {"id":"rein-04-z9120","f":"rein-04","b":"Valeurs normales : FRR entre 45–55 % pour le MAG3 ;","v":"42–57 %","a":"pour le DTPA.","h":"2. Mesure de la fonction rénale relative"}
-{"id":"rein-04-z9121","f":"rein-04","b":"Injection de","v":"0,74 MBq/kg","a":"de 99m Tc-DMSA en IV. à vérifier : valeur usuelle ≈ 1,85 MBq/kg (50 µCi/kg) chez l'enfant","h":"2. Mesure de la fonction rénale relative"}
+{"id":"rein-04-z9121","f":"rein-04","b":"Injection de","v":"1,85 MBq/kg","a":"(50 µCi/kg ; min. 18,5 MBq, max. 100 MBq) de 99m Tc-DMSA en IV chez l'enfant.","h":"2. Mesure de la fonction rénale relative"}
 {"id":"rein-04-z9122","f":"rein-04","b":"Acquisition des images","v":"2 à 6 h","a":"post-injection.","h":"2. Mesure de la fonction rénale relative"}
 {"id":"rein-04-z9123","f":"rein-04","b":"Pic centré sur","v":"140 keV","a":"avec une fenêtre de 20 % .","h":"2. Mesure de la fonction rénale relative"}
 {"id":"rein-04-z9124","f":"rein-04","b":"Pic centré sur 140 keV avec une fenêtre de","v":"20 %","a":".","h":"2. Mesure de la fonction rénale relative"}
@@ -9154,9 +9154,9 @@
 {"id":"rein-05-z9154","f":"rein-05","b":"Cystographie indirecte :","v":"1 h","a":"après une SRD au MAG3 , sans Lasilix, position verticale ; faux négatifs 50 % , faux positifs 15 % .","h":""}
 {"id":"rein-05-z9155","f":"rein-05","b":"Cystographie indirecte : 1 h après une SRD au MAG3 , sans Lasilix, position verticale ; faux négatifs","v":"50 %","a":", faux positifs 15 % .","h":""}
 {"id":"rein-05-z9156","f":"rein-05","b":"Cystographie indirecte : 1 h après une SRD au MAG3 , sans Lasilix, position verticale ; faux négatifs 50 % , faux positifs","v":"15 %","a":".","h":""}
-{"id":"rein-05-z9157","f":"rein-05","b":"SRD (MAG3","v":"1,85 MBq/kg","a":"ou DTPA 4 MBq/kg ) : retentissement fonctionnel (FRR, drainage) ; DMSA ( 0,74 MBq/kg ) : néphropathie de reflux,…","h":""}
-{"id":"rein-05-z9158","f":"rein-05","b":"SRD (MAG3 1,85 MBq/kg ou DTPA","v":"4 MBq/kg","a":") : retentissement fonctionnel (FRR, drainage) ; DMSA ( 0,74 MBq/kg ) : néphropathie de reflux, cicatrices, PNA.","h":""}
-{"id":"rein-05-z9159","f":"rein-05","b":"SRD (MAG3 1,85 MBq/kg ou DTPA 4 MBq/kg ) : retentissement fonctionnel (FRR, drainage) ; DMSA (","v":"0,74 MBq/kg","a":") : néphropathie de reflux, cicatrices, PNA.","h":""}
+{"id":"rein-05-z9157","f":"rein-05","b":"SRD (MAG3","v":"1,85 MBq/kg","a":"ou DTPA 4 MBq/kg ) : retentissement fonctionnel (FRR, drainage) ; DMSA ( 1,85 MBq/kg chez l'enfant, min. 18,5 MBq ) : néphropathie de reflux,…","h":""}
+{"id":"rein-05-z9158","f":"rein-05","b":"SRD (MAG3 1,85 MBq/kg ou DTPA","v":"4 MBq/kg","a":") : retentissement fonctionnel (FRR, drainage) ; DMSA ( 1,85 MBq/kg chez l'enfant, min. 18,5 MBq ) : néphropathie de reflux, cicatrices, PNA.","h":""}
+{"id":"rein-05-z9159","f":"rein-05","b":"SRD (MAG3 1,85 MBq/kg ou DTPA 4 MBq/kg ) : retentissement fonctionnel (FRR, drainage) ; DMSA (","v":"1,85 MBq/kg","a":"chez l'enfant, min. 18,5 MBq ) : néphropathie de reflux, cicatrices, PNA.","h":""}
 {"id":"rein-05-z9160","f":"rein-05","b":"Traitement médical = ATB prophylactique au long cours à","v":"1/4","a":"de la dose thérapeutique ; chirurgie selon âge, grade, récidives, cicatrices.","h":""}
 {"id":"rein-05-z9161","f":"rein-05","b":"néphropathie de reflux, HTA et IR ( cause de","v":"20 à 25 %","a":"des IR chez l'enfant ) ;","h":"2. Conséquences"}
 {"id":"rein-05-z9162","f":"rein-05","b":"Dépistage anténatal suite à l'échographie anténatale objectivant une uropathie obstructive ( résolution spontanée dans","v":"60 %","a":"des cas ).","h":"1. Circonstances de découverte"}
@@ -9185,7 +9185,7 @@
 {"id":"rein-05-z9185","f":"rein-05","b":"Paramètres d'acquisition : γ-caméra – CQ – collimateur parallèle BEHR – pic 140 keV – fenêtre","v":"20 %","a":"– matrice 128 × 128 – zoom 1 à 2 .","h":"2. Scintigraphie rénale dynamique"}
 {"id":"rein-05-z9186","f":"rein-05","b":"Paramètres d'acquisition : γ-caméra – CQ – collimateur parallèle BEHR – pic 140 keV – fenêtre 20 % – matrice","v":"128 × 128","a":"– zoom 1 à 2 .","h":"2. Scintigraphie rénale dynamique"}
 {"id":"rein-05-z9187","f":"rein-05","b":"Paramètres d'acquisition : γ-caméra – CQ – collimateur parallèle BEHR – pic 140 keV – fenêtre 20 % – matrice 128 × 128 – zoom","v":"1 à 2","a":".","h":"2. Scintigraphie rénale dynamique"}
-{"id":"rein-05-z9188","f":"rein-05","b":"Injection de","v":"0,74 MBq/kg","a":"de 99m Tc-DMSA. à vérifier : valeur usuelle ≈ 1,85 MBq/kg chez l'enfant","h":"3. Scintigraphie rénale statique au 99m Tc-DMSA"}
+{"id":"rein-05-z9188","f":"rein-05","b":"Injection de","v":"1,85 MBq/kg","a":"de 99m Tc-DMSA chez l'enfant (min. 18,5 MBq, max. 100 MBq).","h":"3. Scintigraphie rénale statique au 99m Tc-DMSA"}
 {"id":"rein-05-z9189","f":"rein-05","b":"Pré-coups :","v":"250–300 kcoups","a":"; pré-temps : 10 min .","h":"3. Scintigraphie rénale statique au 99m Tc-DMSA"}
 {"id":"rein-05-z9190","f":"rein-05","b":"Pré-coups : 250–300 kcoups ; pré-temps :","v":"10 min","a":".","h":"3. Scintigraphie rénale statique au 99m Tc-DMSA"}
 {"id":"rein-05-z9191","f":"rein-05","b":"Paramètres d'acquisition : γ-caméra mono- ou multitête, CQ, collimateur pinhole ou grand champ parallèle BEHR, pic","v":"140 keV","a":"(énergie), fenêtre 20 % , matrice 256 × 256 .","h":"3. Scintigraphie rénale statique au 99m Tc-DMSA"}
