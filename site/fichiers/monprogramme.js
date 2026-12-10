@@ -1,10 +1,11 @@
-/* Mon programme : 17 au 25 novembre 2026 (privé). Modifiable à la main : un créneau = un objet.
-   f : fiches du site (id) · th : thèmes du site (id) · pdf : PDF du 14 novembre [libellé, chemin] · lk : autres liens [libellé, #/…] */
+/* Programme intensif (modèle de 9 jours, dates calculées par l'application à partir du premier jour choisi).
+   Modifiable à la main : un créneau = un objet ; ne jamais changer les identifiants s01… (progression enregistrée).
+   f : fiches du site (id) · th : thèmes du site (id) · pdf : PDF de cours [libellé, chemin] · lk : autres liens [libellé, #/…] */
 (function () {
   var P = 'fichiers/pdf/mes-cours/';
   var CAR = P + 'cardiologie/', ONC = P + 'oncologie/', THY = P + 'thyroide/', RP = P + 'radioprotection/', REIN = P + 'rein/', QS = P + 'questions/';
   var ORIG = P + 'cours-originaux/';
-  var ORAL = 'Dernière heure : oral avec Claude';
+  var ORAL = 'Dernière heure : oral blanc (page « Oral »)';
   window.MONPROG = {
     debut: '2026-11-17',
     jours: [

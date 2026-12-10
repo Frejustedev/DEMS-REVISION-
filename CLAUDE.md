@@ -1,32 +1,37 @@
-# Révision DEMS, version privée (dems.nucleatlas.org)
+# Révision DEMS de médecine nucléaire (https://examen.nucleatlas.org)
 
-Site statique de révision pour le DEMS de médecine nucléaire (examen du 6 décembre 2026), propriétaire : Dr Frejuste Agboton.
-Copie PRIVÉE du site public « Révision DEMS » (dépôt Frejustedev/revision-dems, qui ne doit pas être modifié pour ça), avec en plus :
-« Mon programme », « Questions de DEMS » (banque d'examens passés) et « Mes cours » (PDF du 14 novembre).
+Plateforme de révision du DEMS (diplôme d'études médicales spécialisées) de médecine nucléaire, créée par le Dr Fréjuste Agboton (admis au DEMS en décembre 2026) et laissée aux promotions suivantes.
+Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examens passés, QCM, questions ouvertes, sujets rédactionnels, cas cliniques, programme intensif, sections par thème.
+
+## Décisions de Fréjuste (à respecter)
+- 10/12/2026 : adresse finale **examen.nucleatlas.org** ; site public, sans mot de passe d'accès ; dépôt GitHub public ; les pages manuscrites scannées sont retirées du site ; « vraie authentification » à venir (comptes avec options par profil) ; rendre le site beau ; vérifier que tout le contenu est juste (« pas de mensonge »), sans le résumer ; présenter les cours en tirets, avec des plans de chapitres harmonisés sur les plans des corrigés.
+- 17/11/2026 : « laisse le dépôt en public ».
+- Ancienne adresse dems.nucleatlas.org : gardée pendant la transition ; la page `site/transfert.html` permet à examen.nucleatlas.org de reprendre la progression enregistrée par l'ancienne adresse.
 
 ## Règles
-- Ce site est PRIVÉ : ne jamais le publier sur Vercel ni sur un domaine public, ne jamais retirer le mot de passe nginx, ne pas le référencer. `noindex` est déjà en place (robots.txt, balises, en-têtes).
-- Ne jamais écrire de mot de passe, clé SSH ou jeton dans ce dépôt, dans un script ou dans un message de commit. Le mot de passe nginx est choisi par l'utilisateur et saisi à l'écran par `htpasswd`.
-- Écrire en français, vouvoyer l'utilisateur, développer les sigles à leur première apparition.
-- Les corrigés de la banque viennent des vrais documents d'examen : ne pas les réécrire ni les « améliorer » sans le dire. Les plans types rapprochés automatiquement sont étiquetés « à vérifier » : garder cette étiquette.
+- Ne jamais écrire de mot de passe, clé SSH ou jeton dans ce dépôt, un script ou un message de commit.
+- Écrire en français, vouvoyer, développer les sigles à leur première apparition.
+- Contenu médical : aucune modification sans source nommée (recommandation, société savante, année) ; chaque correction est notée dans le journal des corrections. Sans source : signaler « à vérifier », ne rien inventer.
+- Les corrigés de la banque viennent des vrais documents d'examen : ne pas les réécrire. Ne jamais rédiger de corrigé là où la banque n'en a pas. Les plans types rapprochés automatiquement gardent l'étiquette « à vérifier ».
+- Les identifiants ne changent jamais (fiches `cdt-01`, cartes, phrases à trous `…-z12`, QCM, créneaux `s01`…, questions `Q0001`…) : la progression des utilisateurs y est accrochée.
 
 ## Structure
-- `site/` : tout ce qui est publié (racine web). `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `fichiers/`.
-  - `fichiers/app.js` : l'application (un seul fichier, JavaScript sans framework). Les pages privées (dont `pageSections` et `pageSection`) sont regroupées dans le bloc « PRIVÉ : Mon programme, Mes cours, Banque DEMS » juste avant le routeur : `pageMonProgramme`, `pageMesCours`, `pageBanque`, routes `monprogramme`, `mescours`, `banque`.
-  - `fichiers/monprogramme.js` : le programme (`window.MONPROG`) : 25 créneaux du 17 au 25 novembre 2026, avec chapitres, questions à savoir, fiches du site (`f`), thèmes (`th`), PDF, liens (`lk`) et thèmes de la banque (`bt`). C'est le fichier à modifier pour changer le programme.
-  - `fichiers/sections.js` : « Mes sections » (`window.MONSEC`), une page par thème complet ouverte par `#/section/<id>` (`pth`, `cardio`, `thyroide`, `pdc`, `os`, `rein`, `tne`), sommaire `#/sections`. Chaque section : déroulé de la journée par étapes (cases à cocher enregistrées dans `mem.mp` sous `<section>:e1…` et `<section>:c1…`), critères « j'ai fini quand je sais… », fiches, PDF, questions de DEMS du thème. C'est le fichier à modifier pour changer le contenu d'une section. Les créneaux de `monprogramme.js` renvoient vers leur section (`lk`).
-  - `fichiers/banque.js` : 1 158 questions d'examens (`window.BANQUE`) et rapprochements avec les cours (`window.BANQUE_LIENS`). Généré, ne pas l'éditer à la main.
-  - `fichiers/donnees.js` : fiches, QCM, questions ouvertes, sujets, cas (14 Mo, hérité du site public, ne pas modifier).
-  - `fichiers/pdf/mes-cours/` : PDF du 14 novembre (cardiologie, oncologie, thyroïde, radioprotection, rein, questions).
-- `outils/` : scripts de régénération de `banque.js` (voir plus bas).
-- `deploy/` : configuration nginx et script d'installation du VPS.
+- `site/` : racine web. `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `transfert.html`, `fichiers/`.
+  - `fichiers/app.js` : l'application (JavaScript sans framework).
+  - `fichiers/donnees.js` : fiches, cartes, phrases à trous, QCM, questions ouvertes, sujets, cas (`window.DEMS`).
+  - `fichiers/monprogramme.js` : programme intensif de 9 jours (`window.MONPROG`) ; dates calculées à partir du premier jour choisi par l'utilisateur.
+  - `fichiers/sections.js` : sections par thème (`window.MONSEC`).
+  - `fichiers/banque.js` : 1 158 questions d'examens (`window.BANQUE`), générée (voir plus bas).
+  - `fichiers/pdf/` : cours et fiches en PDF.
+- `outils/` : `version.py` (nouvelle version), `generer_banque.py`, `rapprocher_plans.py`.
+- `deploy/` : ancienne installation nginx, obsolète (le site est servi par Caddy sur le VPS ; déploiement par le script `deployer-dems.sh` du dossier de migration).
 
 ## Faire une modification
-1. Modifier les fichiers dans `site/`.
-2. Vérifier la syntaxe : `node --check site/fichiers/app.js`.
-3. Tester en local : `cd site && python3 -m http.server 8765`, ouvrir http://localhost:8765 (le site demande de créer un profil local : nom + mot de passe de 4 caractères, stocké dans le navigateur).
-4. IMPORTANT : changer `VERSION` en tête de `site/sw.js` (par ex. `prive-20261118a`) à chaque modification d'un fichier de `fichiers/`, sinon les navigateurs gardent l'ancienne version hors ligne. Si un nouveau fichier JS ou CSS est créé, l'ajouter à `CORE_FILES` dans `sw.js` et à `index.html`.
-5. Les cases « Fait » du programme et les boutons « Je sais / À revoir » sont enregistrés dans le navigateur (`mem.mp`, `mem.bq`, par profil). Les identifiants de créneaux (`s01` à `s25`) et de questions (`Q0001`…) ne doivent pas changer, sinon la progression déjà cochée est perdue.
+1. Modifier les fichiers de `site/`.
+2. `node --check site/fichiers/app.js` (et les autres `.js` modifiés).
+3. Essai local : `python3 -m http.server 8765 --directory site`, puis http://127.0.0.1:8765.
+4. **Nouvelle version, obligatoire après toute modification de `site/fichiers/`** : `python3 -I outils/version.py site v2-AAAAMMJJx`. Ce script change `VERSION` dans `sw.js` et ajoute `?v=<version>` aux adresses des `.js` et `.css` (dans `index.html` et `CORE_FILES`), pour que ni Cloudflare ni les navigateurs ne resservent un ancien fichier. Un nouveau `.js` ou `.css` s'ajoute à `CORE_FILES` et à `index.html`.
+5. La date officielle du prochain DEMS se règle chaque année dans `EXAM_OFFICIEL` en tête de `app.js` (vide = inconnue : l'utilisateur la règle dans « Planning »).
 
 ## Régénérer la banque de questions
 Source : dépôt Frejustedev/quizz-nucleatlas (`src/data/questions.json`).
@@ -35,24 +40,8 @@ python3 -I outils/generer_banque.py CHEMIN/quizz-nucleatlas/src/data/questions.j
 python3 -I outils/rapprocher_plans.py site/fichiers/donnees.js site/fichiers/banque.js
 ```
 Niveaux : D = DEMS, P = pré-DEMS (affichés par défaut), C = contrôle pré-thèse, R = résidanat, A = autres.
-Les questions sans corrigé reçoivent un plan type des cours seulement si la similarité dépasse 0,30.
-
-## État constaté le 17 novembre 2026 à 18 h 28
-- Le site est DÉJÀ en ligne sur https://dems.nucleatlas.org, servi par **Caddy** derrière Cloudflare (pas par nginx : `deploy/nginx-*.conf` et `installer-sur-le-vps.sh` ne s'appliquent pas tels quels ; garder seulement l'idée).
-- La version en ligne est ANCIENNE (`VERSION` du service worker `prive-20261117b`) : il manque `fichiers/pdf/mes-cours/cours-originaux/PTH_parathyroides.pdf` et le programme actualisé. À redéployer depuis `site/`.
-- **Aucun mot de passe : le site est ouvert à toute personne qui connaît l'adresse** (seul `noindex` est actif). À corriger en priorité : ajouter un bloc `basic_auth` dans le bloc du site du Caddyfile (identifiant choisi par l'utilisateur ; générer le hachage sur le VPS avec `caddy hash-password`, ne jamais écrire le mot de passe dans un fichier ni dans la conversation), puis `caddy validate` et `systemctl reload caddy`. Vérifier ensuite qu'une requête sans identifiants renvoie 401.
-- Pour mettre à jour : `tar -czf` de `site/`, copie sur le VPS, extraction dans le dossier racine du site Caddy (le repérer dans le Caddyfile, ne toucher à aucun autre site).
-
-## Mettre en ligne sur le VPS (méthode nginx d'origine, à adapter à Caddy)
-Adresse : https://dems.nucleatlas.org, nginx avec authentification basique (`auth_basic`), HTTPS par certbot. Le DNS (enregistrement A vers l'IP du VPS) doit exister.
-Première installation, sur le VPS (voir `deploy/LISEZ-MOI.txt`) :
-1. Fabriquer l'archive : `tar -czf revisions-dems-site.tar.gz -C site .`
-2. Copier sur le VPS : `scp revisions-dems-site.tar.gz deploy/nginx-revisions-dems.conf deploy/installer-sur-le-vps.sh UTILISATEUR@IP_DU_VPS:/tmp/rdems/`
-3. Sur le VPS : `cd /tmp/rdems && sudo bash installer-sur-le-vps.sh IDENTIFIANT` (le mot de passe est demandé à l'écran).
-Mise à jour : refaire l'étape 1 et 2 (archive seule), puis sur le VPS `sudo tar -xzf /tmp/rdems/revisions-dems-site.tar.gz -C /var/www/revisions-dems`. Après la mise à jour, ouvrir le site deux fois (le service worker installe la nouvelle version au second chargement).
-L'adresse du VPS et l'utilisateur SSH ne sont pas dans ce dépôt : demander à l'utilisateur (les notes de migration sont dans `Bureau\kit-migration-vps` et `Bureau\MIGRATION VPS OVH`, à lire seulement s'il l'autorise). Ne pas modifier les autres sites hébergés sur ce VPS : ne toucher que `/etc/nginx/sites-available/dems.nucleatlas.org`, son lien dans `sites-enabled`, `/etc/nginx/.htpasswd-revisions-dems` et `/var/www/revisions-dems`. Toujours `nginx -t` avant `systemctl reload nginx`.
 
 ## Vérifications avant de livrer
-- Les trois pages s'ouvrent sans erreur dans la console : `#/monprogramme`, `#/banque`, `#/mescours`.
-- Tous les liens de fiches, thèmes et PDF du programme existent (script de contrôle : lire `fichiers/monprogramme.js` et vérifier chaque `f`, `th`, `pdf` contre `donnees.js` et le dossier `pdf/`).
-- Une case « Fait » reste cochée après rechargement de la page.
+- Aucune erreur dans la console sur `#/`, `#/fiche/cdt-01`, `#/monprogramme`, `#/sections`, `#/banque`, `#/mescours`, `#/donnees`.
+- Tous les liens de fiches, thèmes et PDF du programme et des sections existent.
+- Une case « Fait » reste cochée après rechargement.

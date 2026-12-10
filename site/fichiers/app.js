@@ -16,9 +16,12 @@
   var TREE_ORDER = []; D.cats.forEach(function (c) { c.themes.forEach(function (t) { TREE_ORDER = TREE_ORDER.concat(t.all); }); });
 
   /* ------------------------------------------------------------------ stockage */
-  var KEY = 'revision-dems-v1', mem = null, canStore = true, EXAM = '2026-12-06';
+  var KEY = 'revision-dems-v1', mem = null, canStore = true;
+  // Date officielle du prochain DEMS, à mettre à jour chaque année par le mainteneur (AAAA-MM-JJ) ; vide = inconnue.
+  var EXAM_OFFICIEL = '';
+  function examDefaut() { var t = today(); return EXAM_OFFICIEL && EXAM_OFFICIEL > t ? EXAM_OFFICIEL : addDays(t, 90); }
   function blank() {
-    return { v: 1, exam: EXAM, examSet: false, start: today(), fiches: {}, cards: {}, clozes: {}, chks: {}, devs: {}, log: {}, qcm: {}, sujets: {}, exams: [], theme: 'auto' };
+    return { v: 1, exam: examDefaut(), examSet: false, start: today(), fiches: {}, cards: {}, clozes: {}, chks: {}, devs: {}, log: {}, qcm: {}, sujets: {}, exams: [], theme: 'auto' };
   }
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { canStore = false; return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { canStore = false; return false; } }
@@ -26,7 +29,7 @@
   function memKey(id) { id = id === undefined ? (me && me.id) : id; return id ? KEY + ':' + id : KEY; }
   function normMem(o) {
     var m = Object.assign(blank(), o || {});
-    if (!m.examSet) m.exam = EXAM; // date officielle tant qu'elle n'a pas été modifiée à la main
+    if (!m.examSet) m.exam = examDefaut(); // date par défaut tant qu'elle n'a pas été réglée à la main
     ['fiches', 'cards', 'clozes', 'chks', 'devs', 'log', 'qcm', 'sujets'].forEach(function (k) { m[k] = m[k] || {}; }); m.exams = m.exams || [];
     return m;
   }
@@ -175,10 +178,10 @@
     var errN = Object.keys(mem.qcm).filter(function (id) { return QCM[id] && mem.qcm[id].lastOk === false; }).length;
     var nav = [
       ['#/', 'Aujourd’hui', ''],
-      ['#/monprogramme', 'Mon programme', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
-      ['#/sections', 'Mes sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()],
+      ['#/monprogramme', 'Programme intensif', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
+      ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()],
       ['#/banque', 'Questions de DEMS', ''],
-      ['#/mescours', 'Mes cours', ''],
+      ['#/mescours', 'Cours et PDF', ''],
       ['#/defi', 'Défi du jour', (mem.defi || {})[today()] ? 'fait' : (defiStreak() ? 'série ' + defiStreak() : '')],
     ].concat((function () { var fp = featuredProg(); if (!fp) return []; var i = progDayIdx(fp.p); return [['#/programme/' + fp.p.id, fp.p.court || fp.p.titre, fp.st === 0 ? 'jour ' + (i + 1) + '/' + fp.p.jours.length : fp.st === 1 ? 'bientôt' : 'fini']]; })(), [
       ['#/revision', 'Réviser les questions', due ? due : ''],
@@ -220,7 +223,7 @@
         }).join('') + '</details>';
     }).join('');
     var d = diff(today(), mem.exam);
-    $('#examline').textContent = d >= 0 ? 'J−' + d : 'examen passé';
+    $('#examline').textContent = !mem.examSet ? 'date d’examen ?' : d >= 0 ? 'J−' + d : 'examen passé';
     var tw = $('#topwho'); if (tw) { tw.hidden = !me; if (me) { tw.textContent = initials(me.nom); tw.title = me.nom + ' : mon profil'; } }
     var wb = $('#whoami');
     if (wb) { wb.hidden = !me; if (me) { wb.innerHTML = '<span class="ini">' + esc(initials(me.nom)) + '</span><span class="nm">' + esc(me.nom) + '</span><button class="linkbtn" id="bout">Se déconnecter</button>'; $('#bout').onclick = logout; } }
@@ -359,36 +362,6 @@
   }
 
 
-  /* ------------------------------------------------------------------ pages manuscrites d'origine */
-  var scanFid = null, scanZoom = false;
-  function scanSrc(dir, n) { return 'fichiers/scans/' + dir + '/p' + ('00' + n).slice(-3) + '.webp'; }
-  function openScans(fid, keepScroll) {
-    var f = F[fid], box = $('#scans'); if (!f || !f.scan) return;
-    var dir = f.scan[0], pg = f.scan[1], same = scanFid === fid && !box.hidden;
-    scanFid = fid;
-    if (!same) {
-      box.innerHTML = '<header><div class="ttl"><b>Manuscrit d’origine</b><span>« ' + esc(f.src) + ' », ' + (pg.length > 1 ? 'pages ' : 'page ') + esc(f.pages.replace(/-/g, '–')) + '</span></div>' +
-        '<button class="sbtn" id="szoom" aria-pressed="' + scanZoom + '">' + (scanZoom ? 'Réduire' : 'Agrandir') + '</button><button class="sbtn" id="sclose">Fermer</button></header>' +
-        (pg.length > 1 ? '<div class="jump"><span>Page</span>' + pg.map(function (n) { return '<button class="sbtn" data-p="' + n + '" style="padding:1px 8px">' + n + '</button>'; }).join('') + '</div>' : '') +
-        '<div class="pages" tabindex="0">' + pg.map(function (n) {
-          var rk = dir + '/' + n, rot = (mem.scanRot || {})[rk];
-          return '<figure id="sp-' + n + '"' + (rot ? ' class="rot"' : '') + '><div class="im"><img src="' + scanSrc(dir, n) + '" loading="lazy" width="1100" height="1557" alt="Page ' + n + ' des notes manuscrites « ' + esc(f.src) + ' »"></div><figcaption><span>Page ' + n + '</span><span><button class="linkbtn srot" data-k="' + rk + '">Pivoter la page</button> <a href="' + scanSrc(dir, n) + '" target="_blank">Ouvrir l’image seule</a></span></figcaption></figure>';
-        }).join('') + '</div>';
-      box.classList.toggle('zoom', scanZoom);
-      $('#sclose', box).addEventListener('click', function () { closeScans(); });
-      $('#szoom', box).addEventListener('click', function () { scanZoom = !scanZoom; box.classList.toggle('zoom', scanZoom); this.setAttribute('aria-pressed', scanZoom); this.textContent = scanZoom ? 'Réduire' : 'Agrandir'; });
-      $$('.srot', box).forEach(function (b) { b.addEventListener('click', function () { var fg = b.closest('figure'), on = fg.classList.toggle('rot'); mem.scanRot = mem.scanRot || {}; if (on) mem.scanRot[b.dataset.k] = 1; else delete mem.scanRot[b.dataset.k]; save(); }); });
-      $$('.jump button', box).forEach(function (b) { b.addEventListener('click', function () { var fg = $('#sp-' + b.dataset.p, box); if (fg) $('.pages', box).scrollTop = fg.offsetTop - $('.pages', box).offsetTop - 8; }); });
-      if (!keepScroll || box.hidden) $('.pages', box).scrollTop = 0;
-    }
-    box.hidden = false; app.classList.add('scans-open');
-    var b = $('#bscan'); if (b) { b.setAttribute('aria-pressed', 'true'); b.classList.add('on'); }
-    if (!keepScroll) $('#sclose', box).focus();
-  }
-  function closeScans(silent) {
-    var box = $('#scans'); box.hidden = true; app.classList.remove('scans-open'); scanFid = null;
-    var b = $('#bscan'); if (b) { b.setAttribute('aria-pressed', 'false'); b.classList.remove('on'); if (!silent) b.focus(); }
-  }
 
   /* ------------------------------------------------------------------ page : fiche */
   function pageFiche(fid, anchor, params) {
@@ -397,8 +370,8 @@
     var idx = TREE_ORDER.indexOf(fid), prev = TREE_ORDER[idx - 1], next = TREE_ORDER[idx + 1];
     var h = '<div class="page">';
     h += '<div class="crumbs"><a href="#/theme/' + t.id + '">' + esc(c.name) + (c.themes.length > 1 ? ' / ' + esc(t.short) : '') + '</a>' + (f.group ? ' / ' + esc(f.group) : '') + '</div>';
-    h += '<div class="fiche-head"><div><h1 class="title">' + f.th + '</h1><div class="meta">' + (f.theme === 'rappels' ? 'Rappels de référence, absents de vos notes, relus pour l’examen ; les liens renvoient aux fiches où ils servent' : f.src === 'Synthèse transversale' ? 'Synthèse construite à partir de toutes vos fiches. Les mentions « réf. » sont des compléments absents de vos notes' : 'Notes manuscrites « ' + esc(f.src) + ' », pages ' + esc(f.pages.replace(/-/g, '–'))) + (f.sub ? '. ' + esc(f.sub) : '.') + (f.pdf ? ' <a class="pdfl" target="_blank" href="' + f.pdf + '">Fiche en PDF</a>' : '') + '</div></div>' +
-      (f.scan ? '<button class="thumb" id="bthumb" title="Voir les pages manuscrites d’origine"><span class="stack"><img src="' + scanSrc(f.scan[0], f.scan[1][0]) + '" alt="" loading="lazy"></span><b>' + plural(f.scan[1].length, 'page') + ' du cahier</b></button>' : '') + '</div>';
+    h += '<div class="fiche-head"><div><h1 class="title">' + f.th + '</h1><div class="meta">' + (f.theme === 'rappels' ? 'Rappels de référence, relus pour l’examen ; les liens renvoient aux fiches où ils servent' : f.src === 'Synthèse transversale' ? 'Synthèse construite à partir de toutes les fiches. Les mentions « réf. » sont des compléments absents des cours d’origine' : 'Cours « ' + esc(f.src) + ' »') + (f.sub ? '. ' + esc(f.sub) : '.') + (f.pdf ? ' <a class="pdfl" target="_blank" href="' + f.pdf + '">Fiche en PDF</a>' : '') + '</div></div>' +
+      '' + '</div>';
     h += '<div class="toolbar row">';
     h += st.learned ? '<span class="status learned">Apprise le ' + fdate(st.learned) + '</span>' : '<button class="btn primary" id="blearn">J’ai appris cette fiche</button>';
     h += '<span class="tgroup"><button class="btn" id="bplan" aria-pressed="false">Mode plan</button>';
@@ -409,7 +382,6 @@
     if ((OBYF[fid] || []).length) h += '<a class="btn" href="#/ouvertes?s=f:' + fid + '&n=tout&go=1">Ouvertes (' + OBYF[fid].length + ')</a>';
     (SBYF[fid] || []).slice(0, 1).forEach(function (sid) { h += '<a class="btn" href="#/sujet/' + sid + '">Sujet</a>'; });
     h += '</span><span class="tgroup"><details class="ecoute"><summary class="btn">Écouter</summary><div class="pop"><button data-m="all">Toute la fiche</button><button data-m="cle">« À retenir » seulement</button><button data-m="qr">Questions et réponses</button></div></details>';
-    if (f.scan) h += '<button class="btn" id="bscan" aria-pressed="false" aria-controls="scans">Manuscrit</button>';
     h += '</span>';
     var rr = rereadsDue().filter(function (r) { return r.f === fid; })[0];
     if (rr) h += '<button class="btn" id="breread">Relecture J+' + rr.step + ' faite</button>';
@@ -442,8 +414,6 @@
       $$('table:not(.qr) td', art).forEach(function (td) { var first = !td.previousElementSibling; if (on && !first) td.classList.add('cellhide'); else td.classList.remove('cellhide'); });
     });
     art.addEventListener('click', function (e) { var td = e.target.closest('td.cellhide'); if (td) td.classList.remove('cellhide'); });
-    [$('#bscan'), $('#bthumb')].forEach(function (b) { if (b) b.addEventListener('click', function () { if (scanFid === fid && !$('#scans').hidden) closeScans(); else openScans(fid); }); });
-    if (f.scan && scanFid && !$('#scans').hidden) openScans(fid, true); else if (scanFid) closeScans(true);
     $$('.ecoute .pop button').forEach(function (b) { b.addEventListener('click', function () { b.closest('details').open = false; ficheAudio(fid, b.dataset.m, art); }); });
     art.addEventListener('click', function (e) { if (!tts) return; var el = e.target.closest('h2, h3, h4, p, li, tr'); if (!el) return; for (var i = 0; i < tts.blocks.length; i++) if (tts.blocks[i].el === el) { ttsJump(i); return; } });
     var bl = $('#blearn'); if (bl) bl.addEventListener('click', function () { learnFiche(fid); route(); });
@@ -600,7 +570,7 @@
     var tab = params.onglet === 'deduites' ? 'devs' : 'chks', items = D[tab], hide = params.masquer === '1';
     var open = items.filter(function (x) { return !(mem[tab][x.id] || {}).done; }).length;
     var h = '<div class="page"><h1 class="title">À vérifier</h1>';
-    h += '<p class="lede">' + (tab === 'chks' ? 'Endroits où vos notes s’écartent des valeurs usuelles. Tranchez avec un ouvrage de référence, puis cochez.' : 'Passages peu lisibles dont la lecture a été déduite du contexte (soulignés en pointillés dans les fiches). Comparez avec vos résumés originaux.') + '</p>';
+    h += '<p class="lede">' + (tab === 'chks' ? 'Endroits où les cours s’écartent des valeurs usuelles. Tranchez avec un ouvrage de référence, puis cochez.' : 'Passages peu lisibles dont la lecture a été déduite du contexte (soulignés en pointillés dans les fiches). Comparez avec vos résumés originaux.') + '</p>';
     h += '<div class="tabs"><a class="btn' + (tab === 'chks' ? ' on' : '') + '" href="#/a-verifier">Valeurs à vérifier (' + D.chks.length + ')</a><a class="btn' + (tab === 'devs' ? ' on' : '') + '" href="#/a-verifier?onglet=deduites">Lectures déduites (' + D.devs.length + ')</a>' +
       '<a class="btn' + (hide ? ' on' : '') + '" href="#/a-verifier?' + (tab === 'devs' ? 'onglet=deduites&' : '') + 'masquer=' + (hide ? '0' : '1') + '">' + (hide ? 'Afficher les éléments traités' : 'Masquer les éléments traités') + '</a></div>';
     h += '<p class="small muted">' + open + ' restant' + (open > 1 ? 's' : '') + ' sur ' + items.length + '.</p>';
@@ -662,7 +632,7 @@
     h += '<h2 class="sec" id="appli">Appli et hors ligne</h2><div id="offline"></div>';
     h += '<h2 class="sec">Affichage</h2><div class="row">' + [['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']].map(function (o) { return '<button class="btn' + (mem.theme === o[0] ? ' on' : '') + '" data-th="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>';
     h += '<h2 class="sec">Repartir de zéro</h2><p class="small muted">Efface toute la progression ' + (me ? 'de ce profil' : 'de ce navigateur') + ' (fiches apprises, révisions, notes).</p><button class="btn" id="breset">Tout effacer</button>';
-    h += '<h2 class="sec">À propos des fiches</h2><p class="small">' + ORDER.length + ' fiches, ' + D.cards.length + ' questions, ' + D.clozes.length + ' phrases à trous sur les chiffres, ' + D.chks.length + ' valeurs à vérifier, ' + D.devs.length + ' lectures déduites. Contenu retranscrit de vos résumés manuscrits.</p>';
+    h += '<h2 class="sec">À propos des fiches</h2><p class="small">' + ORDER.length + ' fiches, ' + D.cards.length + ' questions, ' + D.clozes.length + ' phrases à trous sur les chiffres, ' + D.chks.length + ' valeurs à vérifier, ' + D.devs.length + ' lectures déduites. Contenu tiré des cours et résumés du Dr Fréjuste Agboton, sous licence CC BY-NC-SA 4.0 ; énoncés d’examens reproduits à des fins pédagogiques.</p>';
     main.innerHTML = h + '</div>';
     $('#bexp').addEventListener('click', function () {
       var blob = new Blob([JSON.stringify(me ? profilFile() : mem)], { type: 'application/json' }), a = document.createElement('a');
@@ -1287,16 +1257,19 @@
     return target || (hits[0] || null);
   }
 
-  /* ================================================================== PRIVÉ : Mon programme, Mes cours, Banque DEMS */
+  /* ================================================================== Programme intensif, sections, cours et PDF, banque DEMS */
   var MP = window.MONPROG || { jours: [], pdfs: [] }, BQ = window.BANQUE || [];
   var DOMC = { o: '#b4540a', t: '#2f6f6a', k: '#a23b52', r: '#3d5ba9', a: '#7a5ea8', p: '#4a7d3a', e: '#9a7b12', x: '#6b7280' };
   var BTH = { 'Coeur/Cardiologie': 'Cardiologie', 'Thyroide': 'Thyroïde', 'Therapie (Iode131 etc)': 'Thérapie (iode 131…)', 'Uro-nephrologie/Rein': 'Rein et urologie', 'Os': 'Os', 'Autre': 'Autres sujets', 'Parathyroide (PTH)': 'Parathyroïdes', 'Infectieux': 'Infection', 'Cerveau/Neurologie': 'Cerveau', 'Poumon/Pneumologie': 'Poumon', 'TNE (tumeurs neuroendocrines)': 'Tumeurs neuroendocrines', 'Octreoscan': 'Octréoscan', 'Prostate': 'Prostate', 'TEP': 'TEP', 'Pediatrie': 'Pédiatrie', 'MIBG': 'MIBG', 'Physique et instrumentation': 'Physique et instrumentation', 'RIV (Radio-Immuno-Vectorisation)': 'RIV', 'Neuroblastome': 'Neuroblastome', 'Oncologie': 'Oncologie', 'Digestif/Hepato-biliaire': 'Digestif', 'Gynecologie': 'Gynécologie', 'Hematologie': 'Hématologie', 'Surrenale': 'Surrénale', 'Radioprotection': 'Radioprotection' };
   var BSITE = { 'Coeur/Cardiologie': ['coeur'], 'Thyroide': ['cdt'], 'Therapie (Iode131 etc)': ['cdt', 'riv'], 'Uro-nephrologie/Rein': ['rein'], 'Os': ['os'], 'Parathyroide (PTH)': ['pth'], 'Infectieux': ['inf'], 'Cerveau/Neurologie': ['cer', 'lcr'], 'Poumon/Pneumologie': ['poumon'], 'TNE (tumeurs neuroendocrines)': ['tne'], 'Octreoscan': ['tne'], 'Prostate': ['prostate'], 'TEP': ['tep'], 'Pediatrie': ['ped'], 'MIBG': ['tne'], 'Physique et instrumentation': ['gamma'], 'RIV (Radio-Immuno-Vectorisation)': ['riv'], 'Neuroblastome': ['nb'], 'Digestif/Hepato-biliaire': ['dig'], 'Surrenale': ['ctc'] };
   var BLEV = { D: 'DEMS', P: 'Pré-DEMS', C: 'Contrôle pré-thèse', R: 'Résidanat', A: 'Autre épreuve' };
+  function mpDates() { // jours du programme calculés à partir de la date de départ choisie (mem.mpStart)
+    MP.jours.forEach(function (j, i) { j.d = mem.mpStart ? addDays(mem.mpStart, i) : ''; j.lab = 'Jour ' + (i + 1) + (j.d ? ' · ' + fdate(j.d) : ''); });
+  }
   function mpFlat() { var o = []; MP.jours.forEach(function (j) { j.segs.forEach(function (s) { o.push({ j: j, s: s }); }); }); return o; }
   function mpDone(id) { return !!(mem.mp || {})[id]; }
   function mpNow() {
-    var t = today(), hr = new Date().getHours(), fl = mpFlat(), best = null;
+    mpDates(); var t = today(), hr = new Date().getHours(), fl = mpFlat(), best = null;
     fl.forEach(function (x) { if (x.j.d !== t) return; var st = parseInt(x.s.h, 10); if (st <= hr || !best) best = x; });
     return best;
   }
@@ -1318,11 +1291,12 @@
     return h + '</article>';
   }
   function pageMonProgramme() {
-    var fl = mpFlat(), nd = fl.filter(function (x) { return mpDone(x.s.id); }).length, nw = mpNow(), t = today();
-    var h = '<div class="page wide"><h1 class="title">Mon programme</h1>';
-    h += '<p class="lede">Du mardi 17 au mercredi 25 novembre, avant l’examen du ' + fdate(mem.exam) + '. Trois créneaux par jour (8 h – 12 h, 14 h – 18 h, 20 h – 00 h) ; chaque soir, la dernière heure est un oral avec Claude. Cochez « Fait » en fin de créneau : c’est enregistré sur cet appareil.</p>';
+    mpDates(); var fl = mpFlat(), nd = fl.filter(function (x) { return mpDone(x.s.id); }).length, nw = mpNow(), t = today();
+    var h = '<div class="page wide"><h1 class="title">Programme intensif</h1>';
+    h += '<p class="lede">Un programme type de ' + MP.jours.length + ' jours pour la dernière ligne droite, thème par thème : trois créneaux par jour (8 h – 12 h, 14 h – 18 h, 20 h – 00 h), la dernière heure du soir en oral blanc. Choisissez le jour où vous commencez : les dates se calculent seules. Cochez « Fait » en fin de créneau.</p>';
+    h += '<div class="field"><label for="mpstart"><b>Premier jour du programme</b></label><input type="date" id="mpstart" value="' + (mem.mpStart || '') + '"></div>';
     h += '<div class="kpis mpk"><div><b>' + nd + ' / ' + fl.length + '</b><span>créneaux faits</span></div><div><b>' + Math.max(0, diff(t, mem.exam)) + '</b><span>jours avant l’examen</span></div><div><b>' + (nw ? esc(nw.s.h) : '–') + '</b><span>' + (nw ? esc(nw.s.t) : 'pas de créneau en cours') + '</span></div></div>';
-    h += '<div class="row" style="margin:12px 0"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/mescours">Mes cours et PDF</a>' + (nw ? '<a class="btn" href="#mp-' + nw.s.id + '" data-jump="' + nw.s.id + '">Aller au créneau en cours</a>' : '') + '</div>';
+    h += '<div class="row" style="margin:12px 0"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/mescours">Cours et PDF</a>' + (nw ? '<a class="btn" href="#mp-' + nw.s.id + '" data-jump="' + nw.s.id + '">Aller au créneau en cours</a>' : '') + '</div>';
     MP.jours.forEach(function (j) {
       var dn = j.segs.filter(function (s) { return mpDone(s.id); }).length;
       h += '<section class="mpday' + (j.d === t ? ' istoday' : '') + '"><h2 class="sec">' + esc(j.lab) + (j.d === t ? ' <span class="mpnow">aujourd’hui</span>' : '') + ' <span class="small muted">' + dn + ' / ' + j.segs.length + '</span></h2>';
@@ -1337,9 +1311,10 @@
       });
     });
     $$('[data-jump]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = $('#mp-' + a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
+    $('#mpstart').addEventListener('change', function () { mem.mpStart = this.value || ''; save(); route(); });
     var cur = $('.mpseg.now'); if (cur) setTimeout(function () { cur.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }, 60);
   }
-  /* Mes sections : une page par thème complet (données : sections.js) */
+  /* Sections : une page par thème complet (données : sections.js) */
   var SEC = window.MONSEC || { ordre: [] };
   function secKey(id, x) { return id + ':' + x; }
   function secItems(sec) { return sec.etapes.map(function (e, i) { return 'e' + (i + 1); }).concat(sec.criteres.map(function (c, i) { return 'c' + (i + 1); })); }
@@ -1348,20 +1323,20 @@
   function secBqLink(bqd) { return '#/banque?t=' + encodeURIComponent(bqd[0]) + '&n=DP' + (bqd[1] ? '&q=' + encodeURIComponent(bqd[1]) : ''); }
   function pageSections() {
     mem.mp = mem.mp || {};
-    var h = '<div class="page wide"><h1 class="title">Mes sections</h1><p class="lede">Une section par thème complet : le déroulé de la journée heure par heure, ce que je dois savoir faire pour dire « j’ai fini », mes cours et toutes les questions de DEMS du thème. Les cases sont enregistrées sur cet appareil.</p><div class="secgrid">';
+    var h = '<div class="page wide"><h1 class="title">Sections</h1><p class="lede">Une section par thème complet : le déroulé de la journée heure par heure, ce qu’il faut savoir faire pour dire « j’ai fini », les cours et toutes les questions de DEMS du thème. Les cases sont enregistrées sur cet appareil.</p><div class="secgrid">';
     SEC.ordre.forEach(function (id) {
       var sec = SEC[id], d = secDone(id), n = bqSearchN(sec.bt, '');
       h += '<a class="panel secard" href="#/section/' + id + '"><div class="eyebrow">' + esc(sec.jour) + '</div><h3>' + esc(sec.titre) + '</h3><p class="small muted">' + d.n + ' / ' + d.tot + ' cases · ' + n + ' questions de DEMS et pré-DEMS</p><div class="secbar"><i style="width:' + Math.round(100 * d.n / d.tot) + '%"></i></div></a>';
     });
     h += '</div>';
-    if (SEC.reste && SEC.reste.length) h += '<h2 class="sec">À placer ensuite</h2><p class="small muted">Hors planning pour l’instant ; on les replacera après l’examen blanc du mercredi 25.</p><ul>' + SEC.reste.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>';
+    if (SEC.reste && SEC.reste.length) h += '<h2 class="sec">À travailler ensuite</h2><p class="small muted">Thèmes qui n’ont pas encore leur section.</p><ul>' + SEC.reste.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>';
     main.innerHTML = h + '</div>';
   }
   function pageSection(id) {
     var sec = SEC[id]; if (!sec) { pageSections(); return; }
     mem.mp = mem.mp || {};
-    var h = '<div class="page wide"><p class="small"><a href="#/sections">← Mes sections</a></p><h1 class="title">' + esc(sec.titre) + '</h1>';
-    h += '<p class="lede">' + esc(sec.jour) + ' : le déroulé de la journée, ce que je dois savoir faire pour dire « j’ai fini », mes cours et toutes les questions de DEMS du thème. Les cases sont enregistrées sur cet appareil.</p>';
+    var h = '<div class="page wide"><p class="small"><a href="#/sections">← Sections</a></p><h1 class="title">' + esc(sec.titre) + '</h1>';
+    h += '<p class="lede">' + esc(sec.jour) + ' : le déroulé de la journée, ce qu’il faut savoir faire pour dire « j’ai fini », les cours et toutes les questions de DEMS du thème. Les cases sont enregistrées sur cet appareil.</p>';
     var nDems = BQ.filter(function (x) { return sec.bt.split('|').indexOf(x.t) >= 0 && 'DP'.indexOf(x.l) >= 0; }).length, nAns = BQ.filter(function (x) { return sec.bt.split('|').indexOf(x.t) >= 0 && 'DP'.indexOf(x.l) >= 0 && x.a; }).length;
     h += '<div class="kpis mpk"><div><b id="secn"></b><span>cases cochées</span></div><div><b>' + nDems + '</b><span>questions de DEMS et pré-DEMS</span></div><div><b>' + nAns + '</b><span>avec corrigé type</span></div></div>';
     h += '<h2 class="sec">Déroulé</h2>';
@@ -1419,18 +1394,18 @@
   }
   function route0() { renderSide(parseRoute()); }
   function mpTodayHtml() {
-    var t = today(), j = MP.jours.filter(function (x) { return x.d === t; })[0]; if (!j) return '';
+    mpDates(); var t = today(), j = MP.jours.filter(function (x) { return x.d === t; })[0]; if (!j) return '';
     var nw = mpNow();
-    return '<section class="panel mptoday"><div class="eyebrow">Mon programme · ' + esc(j.lab) + '</div>' + j.segs.map(function (s) {
+    return '<section class="panel mptoday"><div class="eyebrow">Programme intensif · ' + esc(j.lab) + '</div>' + j.segs.map(function (s) {
       return '<div class="mprow' + (mpDone(s.id) ? ' done' : '') + (nw && nw.s.id === s.id ? ' now' : '') + '"><span class="num">' + esc(s.h) + '</span><a href="#/monprogramme">' + esc(s.t) + '</a><span class="small muted">' + (mpDone(s.id) ? 'fait' : '') + '</span></div>';
-    }).join('') + '<a class="btn primary" href="#/monprogramme">Ouvrir mon programme</a></section>';
+    }).join('') + '<a class="btn primary" href="#/monprogramme">Ouvrir le programme</a></section>';
   }
 
   function pageMesCours() {
-    var h = '<div class="page wide"><h1 class="title">Mes cours</h1><p class="lede">Tout au même endroit : vos PDF du 14 novembre, les fiches du site par spécialité et les outils d’entraînement. Tapez un mot pour filtrer.</p>';
+    var h = '<div class="page wide"><h1 class="title">Cours et PDF</h1><p class="lede">Tout au même endroit : les cours en PDF, les fiches du site par spécialité et les outils d’entraînement. Tapez un mot pour filtrer.</p>';
     h += '<div class="field"><input class="field-in" id="mcq" type="search" placeholder="Filtrer : cardiologie, TEP, rein, C1, O3…" aria-label="Filtrer"></div>';
     h += '<h2 class="sec">S’entraîner</h2><div class="row"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/sujets">Sujets rédactionnels</a><a class="btn" href="#/cas">Cas cliniques</a><a class="btn" href="#/qcm">QCM</a><a class="btn" href="#/oral">Oral blanc</a><a class="btn" href="#/chiffres">Chiffres</a></div>';
-    h += '<h2 class="sec">Mes PDF du 14 novembre</h2>';
+    h += '<h2 class="sec">Cours en PDF</h2>';
     MP.pdfs.forEach(function (g) {
       h += '<details class="mcit" open><summary>' + esc(g.n) + ' <span class="small muted">' + g.l.length + ' PDF</span></summary><ul class="pdfl one">' + g.l.map(function (p) { return '<li class="mcit"><a target="_blank" href="' + p[1] + '">' + esc(p[0]) + '</a></li>'; }).join('') + '</ul></details>';
     });
@@ -1543,7 +1518,6 @@
     if (r.name !== 'chiffres') drill = null;
     if (r.name !== 'qcm') quiz = null;
     if (r.name !== 'sujet') clearInterval(sujTimer);
-    if (r.name !== 'fiche' && scanFid) closeScans(true);
     if (tts && tts.blocks.some(function (b) { return b.el; })) ttsStop();
     if (r.name !== 'ouvertes') oq = null;
     if (r.name !== 'cas') cst = null;
@@ -1579,7 +1553,7 @@
       default: pageToday();
     }
     renderSide(r);
-    var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Mon programme', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Mes sections', mescours: 'Mes cours', banque: 'Questions de DEMS et pré-DEMS' };
+    var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours et PDF', banque: 'Questions de DEMS et pré-DEMS' };
     document.title = (titles[r.name] ? titles[r.name] + ' – ' : '') + 'Révision DEMS';
     if (r.name !== 'fiche' && r.name !== 'revision' && r.name !== 'chiffres') window.scrollTo(0, 0);
   }
@@ -2135,7 +2109,7 @@
   function lastTxt(pr) { return pr.last ? (pr.last === today() ? 'dernière séance aujourd’hui' : 'dernière séance le ' + fdate(pr.last).replace(/\.$/, '')) : 'jamais ouvert'; }
   function showAuth(mode, arg, msg) {
     document.body.classList.add('locked'); authBox.hidden = false;
-    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><b>Révision DEMS</b><span class="exam num">J−' + Math.max(0, diff(today(), EXAM)) + '</span></div>';
+    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><b>Révision DEMS</b><span class="exam num">médecine nucléaire</span></div>';
     mode = mode || (profils.list.length ? 'choose' : 'create');
     if (mode === 'choose') {
       h += '<h1>Qui révise ?</h1><p class="lede">Chaque profil garde ses fiches apprises, ses QCM, son carnet d’erreurs et ses statistiques.</p><ul class="who">' +
@@ -2238,7 +2212,13 @@
   var ONLINE_SITE = /^https?:$/.test(location.protocol) && 'serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname));
   var IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   function standalone() { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; }
-  function scanUrls() { var seen = {}, out = []; ORDER.forEach(function (fid) { var sc = F[fid].scan; if (sc) sc[1].forEach(function (n) { var u = scanSrc(sc[0], n); if (!seen[u]) { seen[u] = 1; out.push(u); } }); }); return out; }
+  function pdfUrls() { // tous les PDF cités par le site (fiches, thèmes, programme, sections), sans doublon
+    var seen = {}, out = [];
+    function add(u) { if (typeof u === 'string' && /\.pdf$/i.test(u) && !seen[u]) { seen[u] = 1; out.push(u); } }
+    function walk(o) { if (!o) return; if (typeof o === 'string') add(o); else if (Array.isArray(o)) o.forEach(walk); else if (typeof o === 'object') Object.keys(o).forEach(function (k) { walk(o[k]); }); }
+    walk(D.pdf); walk(MP.pdfs); walk(MP.jours); walk(SEC); ORDER.forEach(function (fid) { add(F[fid].pdf); });
+    return out;
+  }
   if (ONLINE_SITE) {
     var hadCtl = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.register('sw.js').catch(function () { /* hors ligne indisponible */ });
@@ -2264,7 +2244,7 @@
     var el = $('#offline'); if (!el) return;
     var h = '';
     if (!ONLINE_SITE) {
-      h = '<p class="small">Vous utilisez la copie enregistrée sur l’ordinateur : elle marche déjà sans internet. Pour installer l’appli sur un téléphone, ouvrez le site en ligne (revision-dems.vercel.app) sur le téléphone.</p>';
+      h = '<p class="small">Vous utilisez la copie enregistrée sur l’ordinateur : elle marche déjà sans internet. Pour installer l’appli sur un téléphone, ouvrez le site en ligne (examen.nucleatlas.org) sur le téléphone.</p>';
       return (el.innerHTML = h);
     }
     var ready = !!navigator.serviceWorker.controller;
@@ -2275,9 +2255,9 @@
       else h += '<p class="small muted">Pour l’installer : menu du navigateur, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>';
     }
     if (IOS) h += '<p class="small muted">Sur iPhone et iPad, l’appli installée garde ses données à part de Safari : avant de passer à l’appli, faites « Transférer mon profil » ici, puis « Importer un profil » sur l’écran de connexion de l’appli.</p>';
-    var urls = scanUrls(), m = pwa.media;
-    h += '<p class="small">Les pages manuscrites et les PDF déjà ouverts restent disponibles hors ligne. Vous pouvez aussi télécharger d’un coup toutes les pages manuscrites.</p>';
-    h += '<div class="row"><button class="btn" id="bmedia"' + (!ready || (m && !m.fin) ? ' disabled' : '') + '>' + (m && !m.fin ? 'Téléchargement : ' + (m.done + m.fail) + ' / ' + m.total : m && m.fin ? 'Pages manuscrites téléchargées' + (m.fail ? ' (' + m.fail + ' échecs : relancez)' : '') : 'Télécharger les ' + urls.length + ' pages manuscrites (≈ 70 Mo)') + '</button><span class="small muted" id="est"></span></div>';
+    var urls = pdfUrls(), m = pwa.media;
+    h += '<p class="small">Les PDF déjà ouverts restent disponibles hors ligne. Vous pouvez aussi télécharger d’un coup tous les PDF du site.</p>';
+    h += '<div class="row"><button class="btn" id="bmedia"' + (!ready || (m && !m.fin) ? ' disabled' : '') + '>' + (m && !m.fin ? 'Téléchargement : ' + (m.done + m.fail) + ' / ' + m.total : m && m.fin ? 'PDF téléchargés' + (m.fail ? ' (' + m.fail + ' échecs : relancez)' : '') : 'Télécharger les ' + urls.length + ' PDF') + '</button><span class="small muted" id="est"></span></div>';
     h += '<p class="small muted">La dictée vocale a besoin d’internet. La lecture à voix haute marche hors ligne si une voix française est installée sur l’appareil.</p>';
     el.innerHTML = h;
     var b2 = $('#binst2'); if (b2) b2.onclick = doInstall;
@@ -2293,10 +2273,34 @@
     }
   }
 
+  /* ------------------------------------------------------------------ changement d'adresse : dems → examen */
+  var NOUVELLE = 'examen.nucleatlas.org', ANCIENNE = 'dems.nucleatlas.org';
+  function bandeauDemenagement() { // sur l'ancienne adresse : inviter à passer sur la nouvelle
+    if (location.hostname !== ANCIENNE || $('#demgt')) return;
+    var d = document.createElement('div'); d.className = 'toast'; d.id = 'demgt'; d.setAttribute('role', 'status');
+    d.innerHTML = '<span>Le site a une nouvelle adresse : <b>' + NOUVELLE + '</b>. Votre progression y sera reprise automatiquement à la première ouverture. Pensez à réinstaller l’appli depuis la nouvelle adresse.</span><a class="btn primary" href="https://' + NOUVELLE + '/">Y aller</a><button class="btn" id="demno">Plus tard</button>';
+    document.body.appendChild(d); $('#demno').onclick = function () { d.remove(); };
+  }
+  function repriseAncienneAdresse() { // sur la nouvelle adresse : lire, avec accord, la progression gardée par l'ancienne
+    if (location.hostname !== NOUVELLE || lsGet('revision-dems-reprise')) return;
+    var fr = document.createElement('iframe'); fr.hidden = true; fr.src = 'https://' + ANCIENNE + '/transfert.html';
+    function fin() { window.removeEventListener('message', recu); if (fr.parentNode) fr.remove(); }
+    function recu(e) {
+      if (e.origin !== 'https://' + ANCIENNE || !e.data || e.data.type !== 'revision-dems-transfert') return;
+      fin(); var data = e.data.data || {}, keys = Object.keys(data);
+      if (!keys.length) { lsSet('revision-dems-reprise', 'rien'); return; }
+      var ici = !!lsGet(KEY); try { var po = JSON.parse(lsGet(PKEY) || 'null'); ici = ici || !!(po && po.list && po.list.length); } catch (er) { /* rien */ }
+      if (ici && !confirm('Une progression existe déjà sur cette adresse. La remplacer par celle de l’ancienne adresse (' + ANCIENNE + ') ?')) { lsSet('revision-dems-reprise', 'refusee'); return; }
+      keys.forEach(function (k) { lsSet(k, data[k]); }); lsSet('revision-dems-reprise', 'faite'); location.reload();
+    }
+    window.addEventListener('message', recu); setTimeout(fin, 15000); document.body.appendChild(fr);
+  }
+
   /* ------------------------------------------------------------------ démarrage */
   function locked() { return document.body.classList.contains('locked'); }
   var booted = false;
   function boot() {
+    bandeauDemenagement(); repriseAncienneAdresse();
     load(); setTheme();
     if (!booted) { booted = true; renderPomo(); renderInstall(); }
     route();
@@ -2313,7 +2317,6 @@
   $('#bmenu').addEventListener('click', function () { app.classList.toggle('menu'); });
   document.addEventListener('keydown', function (e) {
     if (locked()) return;
-    if (e.key === 'Escape' && scanFid) { closeScans(); return; }
     if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
     var r = parseRoute();
     if (r.name === 'revision' && session) {

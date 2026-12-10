@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Transfert de progression</title>
+</head>
+<body>
+<script>
+/* Changement d'adresse dems.nucleatlas.org → examen.nucleatlas.org.
+   Chargée en cadre invisible par examen.nucleatlas.org, cette page lit la progression enregistrée
+   par l'ancienne adresse (clés « revision-dems… » du localStorage) et l'envoie à la seule page
+   https://examen.nucleatlas.org (postMessage à origine fixée : aucun autre site ne la reçoit).
+   Caddy n'autorise son affichage en cadre que par examen.nucleatlas.org (frame-ancestors). */
+(function () {
+  var CIBLE = 'https://examen.nucleatlas.org';
+  if (location.hostname !== 'dems.nucleatlas.org' || window.parent === window) return;
+  var data = {};
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (k && k.indexOf('revision-dems') === 0 && k !== 'revision-dems-reprise') data[k] = localStorage.getItem(k);
+    }
+  } catch (e) { /* stockage indisponible : rien à transférer */ }
+  window.parent.postMessage({ type: 'revision-dems-transfert', data: data }, CIBLE);
+})();
+</script>
+</body>
+</html>
