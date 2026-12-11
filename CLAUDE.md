@@ -30,7 +30,7 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
   - `fichiers/sections.js` : sections par thème (`window.MONSEC`).
   - `fichiers/banque.js` : 1 158 questions d'examens (`window.BANQUE`), générée (voir plus bas).
   - `fichiers/pdf/` : cours et fiches en PDF.
-- `outils/` : `version.py` (nouvelle version), `construire-donnees.js` et `decouper-donnees.js` (contenu ⇄ donnees.js), `paquet-verification.js` et `appliquer-corrections.js` (vérification médicale par thème : décisions contrôlées, appliquées et journalisées), `generer_banque.py`, `rapprocher_plans.py`.
+- `outils/` : `version.py` (nouvelle version), `construire-donnees.js` et `decouper-donnees.js` (contenu ⇄ donnees.js), `paquet-verification.js` et `appliquer-corrections.js` (vérification médicale par thème : décisions contrôlées, appliquées et journalisées), `appliquer-lots.sh`, `questions-a-trancher.js` (régénère `contenu/QUESTIONS-A-TRANCHER.md`), `faits-reference.js` et `forme-valider.sh` (mise en forme sans perte de fait), `generer_banque.py`, `rapprocher_plans.py`.
 - `deploy/` : ancienne installation nginx, obsolète (le site est servi par Caddy sur le VPS ; déploiement par le script `deployer-dems.sh` du dossier de migration).
 
 ## Vérifier un thème (corrections médicales)
@@ -38,6 +38,12 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
 2. Le relecteur écrit `travail/decisions-<thème>.json` (format en tête de `outils/appliquer-corrections.js`) : chaque point « à vérifier » et chaque lecture déduite reçoit « corrige », « confirme » ou « a-verifier », avec une source nommée.
 3. `node outils/appliquer-corrections.js travail/decisions-<thème>.json` (contrôle à blanc), puis avec `--appliquer`.
 4. Reconstruire `donnees.js`, nouvelle version, essai local, publication.
+
+## Remettre en forme une fiche (plan type, tirets)
+Fait pour les 171 fiches le 11/12/2026. Pour une fiche nouvelle ou réécrite :
+1. `node outils/faits-reference.js releve contenu/fiches/<thème>/<fiche>.html travail/faits-<fiche>.json` (relevé des faits AVANT toute retouche).
+2. Ranger le contenu sous l'un des plans de `contenu/PLANS-TYPES.md` (examen, pathologie, physique) ; garder son plan propre pour une fiche de synthèse ou un tableau. « À retenir » reste en tête, « Testez-vous » en fin. Paragraphes en tirets, une idée par tiret, jamais de phrase coupée. Recopier à l'identique les `span.v`, `span.def`, `b`, `sup`, `span.chk`, `span.dev`. Rien ne s'ajoute, rien ne se résume.
+3. `bash outils/forme-valider.sh <lot> <fiche>…` : compare aux faits relevés (une fiche qui perd ou gagne un fait est remise à son état du dernier commit), reconstruit `donnees.js`, nouvelle version, commit et poussée.
 
 ## Faire une modification
 1. Modifier les fichiers de `site/`.
