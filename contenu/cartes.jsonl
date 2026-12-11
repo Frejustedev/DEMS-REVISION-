@@ -1242,7 +1242,7 @@
 {"id":"cer-03-q5","f":"cer-03","q":"Que montre l'IBZM et comment distingue-t-il Parkinson d'un syndrome parkinsonien ?","a":"Récepteurs postsynaptiques ; Parkinson : DaTSCAN (+) / IBZM (−) ; syndrome parkinsonien : DaTSCAN (+) / IBZM (+)."}
 {"id":"lcr-01-q1","f":"lcr-01","q":"Volume et renouvellement du LCR ?","a":"140 cc, régénéré 3 à 4 fois par jour ; 60 % plexuel, 40 % extra-plexuel."}
 {"id":"lcr-01-q2","f":"lcr-01","q":"Contre-indications du transit isotopique du LCR ?","a":"Grossesse, allaitement, HTIC (fond d'œil obligatoire avant injection)."}
-{"id":"lcr-01-q3","f":"lcr-01","q":"Caractéristiques de l'<sup>111</sup>In ?","a":"T½ 68 h (2,8 j), γ 173 et 245 keV ; durée de l'étude &gt; 24 h."}
+{"id":"lcr-01-q3","f":"lcr-01","q":"Caractéristiques de l'<sup>111</sup>In ?","a":"T½ 67 h (2,8 j), γ 171 et 245 keV ; durée de l'étude &gt; 24 h."}
 {"id":"lcr-01-q4","f":"lcr-01","q":"Activités injectées ?","a":"37 MBq de <sup>99m</sup>Tc-DTPA ; 18 MBq d'<sup>111</sup>In-DTPA."}
 {"id":"lcr-01-q5","f":"lcr-01","q":"Que représente le trident en incidence frontale ?","a":"Branches externes = scissures sylviennes ; médiane = citerne péricalleuse + scissure interhémisphérique ; jonction = citernes basales ; pied = espace sous-arachnoïdien périmédullaire et du tronc."}
 {"id":"lcr-01-q6","f":"lcr-01","q":"Critères de bonne distribution ?","a":"Contamination de tout l'espace sous-arachnoïdien, des citernes de la base à 2 h, distribution symétrique, absence de contamination ventriculaire."}

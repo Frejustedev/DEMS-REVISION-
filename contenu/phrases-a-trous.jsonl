@@ -9587,7 +9587,7 @@
 {"id":"cer-01-z9587","f":"cer-01","b":"Ceretec : 30 min ; Cerestab :","v":"6 h","a":"","h":"2. Traceurs utilisés"}
 {"id":"cer-01-z9588","f":"cer-01","b":"Maintenir dans des conditions cognitives basales : pièce calme, sombre,","v":"10 min","a":"avant l'injection et 10 min après.","h":"1. Information et préparation du patient"}
 {"id":"cer-01-z9589","f":"cer-01","b":"Maintenir dans des conditions cognitives basales : pièce calme, sombre, 10 min avant l'injection et","v":"10 min","a":"après.","h":"1. Information et préparation du patient"}
-{"id":"cer-01-z9590","f":"cer-01","b":"","v":"30 mCi (900 MBq)","a":"à vérifier : 30 mCi ≈ 1 110 MBq","h":"2. Injection du MRP"}
+{"id":"cer-01-z9590","f":"cer-01","b":"","v":"30 mCi (≈ 1 110 MBq)","a":"(« 900 MBq » dans les notes)","h":"2. Injection du MRP"}
 {"id":"cer-01-z9591","f":"cer-01","b":"Début :","v":"10 min à 4 h","a":"pour l'HMPAO et 1 h pour l'ECD.","h":"3. Acquisition"}
 {"id":"cer-01-z9592","f":"cer-01","b":"Début : 10 min à 4 h pour l'HMPAO et","v":"1 h","a":"pour l'ECD.","h":"3. Acquisition"}
 {"id":"cer-01-z9593","f":"cer-01","b":"Privilégier le confort du patient car examen long :","v":"30–45 min","a":", jamais < 20 min .","h":"3. Acquisition"}
@@ -9613,10 +9613,10 @@
 {"id":"lcr-01-z9613","f":"lcr-01","b":"LCR : 140 cc , renouvelé","v":"3 à 4 fois/jour","a":"; formé à 60 % par les plexus choroïdes, 40 % extra-plexuel ; résorbé par les granulations de Pacchioni.","h":""}
 {"id":"lcr-01-z9614","f":"lcr-01","b":"LCR : 140 cc , renouvelé 3 à 4 fois/jour ; formé à","v":"60 %","a":"par les plexus choroïdes, 40 % extra-plexuel ; résorbé par les granulations de Pacchioni.","h":""}
 {"id":"lcr-01-z9615","f":"lcr-01","b":"LCR : 140 cc , renouvelé 3 à 4 fois/jour ; formé à 60 % par les plexus choroïdes,","v":"40 %","a":"extra-plexuel ; résorbé par les granulations de Pacchioni.","h":""}
-{"id":"lcr-01-z9616","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½","v":"68 h","a":", γ 173 et 245 keV , étude > 24 h) ou au 99m Tc (T½ 6,02 h , 140,5 keV ).","h":""}
-{"id":"lcr-01-z9617","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 68 h , γ","v":"173 et 245 keV","a":", étude > 24 h) ou au 99m Tc (T½ 6,02 h , 140,5 keV ).","h":""}
-{"id":"lcr-01-z9618","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 68 h , γ 173 et 245 keV , étude > 24 h) ou au 99m Tc (T½","v":"6,02 h","a":", 140,5 keV ).","h":""}
-{"id":"lcr-01-z9619","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 68 h , γ 173 et 245 keV , étude > 24 h) ou au 99m Tc (T½ 6,02 h ,","v":"140,5 keV","a":").","h":""}
+{"id":"lcr-01-z9616","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½","v":"67 h","a":", γ 171 et 245 keV , étude > 24 h) ou au 99m Tc (T½ 6,02 h , 140,5 keV ).","h":""}
+{"id":"lcr-01-z9617","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 67 h , γ","v":"171 et 245 keV","a":", étude > 24 h) ou au 99m Tc (T½ 6,02 h , 140,5 keV ).","h":""}
+{"id":"lcr-01-z9618","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 67 h , γ 171 et 245 keV , étude > 24 h) ou au 99m Tc (T½","v":"6,02 h","a":", 140,5 keV ).","h":""}
+{"id":"lcr-01-z9619","f":"lcr-01","b":"Traceur actuel : DTPA marqué au 111 In (T½ 67 h , γ 171 et 245 keV , étude > 24 h) ou au 99m Tc (T½ 6,02 h ,","v":"140,5 keV","a":").","h":""}
 {"id":"lcr-01-z9620","f":"lcr-01","b":"Activités :","v":"37 MBq","a":"de 99m Tc-DTPA ; 18 MBq de 111 In-DTPA ; PL intrathécale stricte L4–L5, retrait de 2–4 cc de LCR, position de…","h":""}
 {"id":"lcr-01-z9621","f":"lcr-01","b":"Activités : 37 MBq de 99m Tc-DTPA ;","v":"18 MBq","a":"de 111 In-DTPA ; PL intrathécale stricte L4–L5, retrait de 2–4 cc de LCR, position de Trendelenburg.","h":""}
 {"id":"lcr-01-z9622","f":"lcr-01","b":"Activités : 37 MBq de 99m Tc-DTPA ; 18 MBq de 111 In-DTPA ; PL intrathécale stricte L4–L5, retrait de","v":"2–4 cc","a":"de LCR, position de Trendelenburg.","h":""}
@@ -9974,9 +9974,9 @@
 {"id":"inf-01-z9974","f":"inf-01","b":"67 Ga : capture électronique, T½","v":"3 jours","a":", γ 93, 185 et 300 keV ; analogue du fer (transferrine, lactoferrine, sidérophores) ; adulte 70–185 MBq ; préféré dans…","h":""}
 {"id":"inf-01-z9975","f":"inf-01","b":"67 Ga : capture électronique, T½ 3 jours , γ","v":"93, 185 et 300 keV","a":"; analogue du fer (transferrine, lactoferrine, sidérophores) ; adulte 70–185 MBq ; préféré dans la spondylodiscite.","h":""}
 {"id":"inf-01-z9976","f":"inf-01","b":"67 Ga : capture électronique, T½ 3 jours , γ 93, 185 et 300 keV ; analogue du fer (transferrine, lactoferrine, sidérophores) ; adulte","v":"70–185 MBq","a":"; préféré dans la spondylodiscite.","h":""}
-{"id":"inf-01-z9977","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles (","v":"6–9 mois","a":"post-infection) ; 0,74 MBq/kg ; images à 2–6 h .","h":""}
-{"id":"inf-01-z9978","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles ( 6–9 mois post-infection) ;","v":"0,74 MBq/kg","a":"; images à 2–6 h .","h":""}
-{"id":"inf-01-z9979","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles ( 6–9 mois post-infection) ; 0,74 MBq/kg ; images à","v":"2–6 h","a":".","h":""}
+{"id":"inf-01-z9977","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles (","v":"6–9 mois","a":"post-infection) ; 1,85 MBq/kg chez l'enfant (minimum 18,5 MBq) ; images à 2–6 h .","h":""}
+{"id":"inf-01-z9978","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles ( 6–9 mois post-infection) ;","v":"1,85 MBq/kg","a":"chez l'enfant (minimum 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible) ; images à 2–6 h .","h":""}
+{"id":"inf-01-z9979","f":"inf-01","b":"99m Tc-DMSA : PNA et séquelles ( 6–9 mois post-infection) ; 1,85 MBq/kg chez l'enfant (minimum 18,5 MBq) ; images à","v":"2–6 h","a":".","h":""}
 {"id":"inf-01-z9980","f":"inf-01","b":"TEP-TDM 18 F-FDG : jeûne","v":"≥ 6 h","a":", 100–500 MBq , acquisition à 1 h ; 18 F T½ 110 min , 2 γ de 511 keV .","h":""}
 {"id":"inf-01-z9981","f":"inf-01","b":"TEP-TDM 18 F-FDG : jeûne ≥ 6 h ,","v":"100–500 MBq","a":", acquisition à 1 h ; 18 F T½ 110 min , 2 γ de 511 keV .","h":""}
 {"id":"inf-01-z9982","f":"inf-01","b":"TEP-TDM 18 F-FDG : jeûne ≥ 6 h , 100–500 MBq , acquisition à","v":"1 h","a":"; 18 F T½ 110 min , 2 γ de 511 keV .","h":""}
@@ -9992,7 +9992,7 @@
 {"id":"inf-01-z9992","f":"inf-01","b":"","v":"2 à 4 h","a":"post-injection","h":"1. Scintigraphie osseuse aux bisphosphonates technétiés"}
 {"id":"inf-01-z9993","f":"inf-01","b":"","v":"1 à 4 h","a":"post-injection, voire 24 h ; corps entier planaire + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
 {"id":"inf-01-z9994","f":"inf-01","b":"1 à 4 h post-injection, voire","v":"24 h","a":"; corps entier planaire + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
-{"id":"inf-01-z9995","f":"inf-01","b":"","v":"48 h à 72 h","a":"post-injection à vérifier : images classiquement à 4 h et 24 h (± 48 h) ; corps entier + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
+{"id":"inf-01-z9995","f":"inf-01","b":"","v":"4 h et 24 h","a":"post-injection (± 48 h ; « 48 h à 72 h » dans les notes) ; corps entier + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
 {"id":"inf-01-z9996","f":"inf-01","b":"Aucune préparation particulière n'est nécessaire ; acquisition","v":"1 à 6 h","a":", voire 24 h post-injection ; corps entier + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
 {"id":"inf-01-z9997","f":"inf-01","b":"Aucune préparation particulière n'est nécessaire ; acquisition 1 à 6 h , voire","v":"24 h","a":"post-injection ; corps entier + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
 {"id":"inf-01-z9998","f":"inf-01","b":"Aucune préparation particulière ; acquisition","v":"3 à 6 h","a":", voire 24 h ; corps entier + statiques ± SPECT/CT","h":"2. Scintigraphie aux leucocytes marqués"}
@@ -10007,7 +10007,7 @@
 {"id":"inf-01-z10007","f":"inf-01","b":"…permettant l'exploration du parenchyme rénal par l'injection IV d'un MRP à tropisme rénal (traceur parenchymateux à faible coefficient d'extraction :","v":"5 %","a":"; se lie aux protéines des cellules du TCP et de la pars recta).","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"inf-01-z10008","f":"inf-01","b":"Diagnostic positif des pyélonéphrites aiguës (±","v":"3 semaines","a":").","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"inf-01-z10009","f":"inf-01","b":"Recherche de séquelles parenchymateuses de pyélonéphrite (","v":"6–9 mois","a":"post-infection ; > 6 mois).","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
-{"id":"inf-01-z10010","f":"inf-01","b":"Activité injectée :","v":"0,74 MBq/kg","a":".","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
+{"id":"inf-01-z10010","f":"inf-01","b":"Activité injectée :","v":"1,85 MBq/kg","a":"chez l'enfant (50 µCi/kg), minimum 18,5 MBq, maximum 100 MBq (« 0,74 MBq/kg » dans les notes : trop faible).","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"inf-01-z10011","f":"inf-01","b":"Acquisition :","v":"2–6 h","a":"post-injection (vues statiques antérieure + postérieure ± obliques postérieures) ; collimateur à trous parallèles basse…","h":"5. Scintigraphie au 99m Tc-DMSA (acide dimercaptosuccinique)"}
 {"id":"inf-01-z10012","f":"inf-01","b":"respecter le jeûne d'au moins","v":"6 h","a":"avant l'examen ;","h":"1. TEP-TDM au 18 F-FDG"}
 {"id":"inf-01-z10013","f":"inf-01","b":"injection IV en perfusion (sérum physiologique) de","v":"100 à 500 MBq","a":"de 18 F-FDG ;","h":"1. TEP-TDM au 18 F-FDG"}
