@@ -5,8 +5,23 @@
 // - reglages : une seule ligne publique (id « reglagesgeneral ») : date officielle de l'examen et annonce ;
 // - signalements : erreurs signalées par les étudiants, avec ou sans compte ; lisibles par les responsables et par leur auteur.
 migrate((app) => {
+  // limite de débit intégrée de PocketBase pour les signalements : 30 par heure et par adresse
+  const s = app.settings();
+  try {
+    const regles = [];
+    for (let i = 0; i < s.rateLimits.rules.length; i++) regles.push(s.rateLimits.rules[i]);
+    regles.push({ label: "signalements:create", audience: "", duration: 3600, maxRequests: 30 });
+    s.rateLimits.rules = regles;
+    s.rateLimits.enabled = true;
+    app.save(s);
+  } catch (err) {
+    console.log("signalements : limite de débit non posée (" + err + ")");
+  }
+
   const users = app.findCollectionByNameOrId("users");
-  const estResp = "@collection.responsables.user ?= @request.auth.id";
+  // Toujours exiger un compte connecté d'abord : sans compte, @request.auth.id vaut « », et « champ = '' » est vrai pour
+  // un champ vide (jointure sans ligne) ; sans cette garde, un visiteur passait pour responsable (trouvé par l'essai sur copie).
+  const estResp = "(@request.auth.id != '' && @collection.responsables.user ?= @request.auth.id)";
 
   // règles posées après la création : elles citent la collection elle-même
   const responsables = new Collection({
@@ -20,7 +35,7 @@ migrate((app) => {
     indexes: ["CREATE UNIQUE INDEX idx_responsables_user ON responsables (user)"]
   });
   app.save(responsables);
-  responsables.listRule = "@request.auth.id != '' && (user = @request.auth.id || " + estResp + ")";
+  responsables.listRule = "@request.auth.id != '' && (user = @request.auth.id || @collection.responsables.user ?= @request.auth.id)";
   responsables.viewRule = responsables.listRule;
   responsables.createRule = estResp;
   responsables.deleteRule = estResp;
