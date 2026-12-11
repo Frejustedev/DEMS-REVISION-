@@ -1,14 +1,15 @@
 /// <reference path="../pb_data/types.d.ts" />
 // Règles du serveur de comptes qui ne tiennent pas dans les règles d'accès (11/12/2026).
 
-// 1. Signalements : au plus 10 par heure depuis une même adresse (compteur en mémoire, remis à zéro au redémarrage).
+// 1. Signalements : au plus 30 par heure depuis une même adresse (une promotion peut partager une adresse d'opérateur ;
+//    compteur en mémoire, remis à zéro au redémarrage).
 onRecordCreateRequest((e) => {
   const cle = "signalements:" + e.realIP();
   const v = String($app.store().get(cle) || "");
   let n = 0, t0 = Date.now();
   if (v) { const p = v.split("|"); n = Number(p[0]) || 0; t0 = Number(p[1]) || t0; }
   if (Date.now() - t0 > 3600000) { n = 0; t0 = Date.now(); }
-  if (n >= 10) throw new BadRequestError("Trop de signalements envoyés depuis cette connexion : réessayez dans une heure.");
+  if (n >= 30) throw new BadRequestError("Trop de signalements envoyés depuis cette connexion : réessayez dans une heure.");
   $app.store().set(cle, (n + 1) + "|" + t0);
   e.next();
 }, "signalements");

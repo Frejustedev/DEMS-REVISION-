@@ -312,7 +312,7 @@
     var lf = learnedFiches().length, sc = lf ? 'apprises' : 'tout';
     h += '<h2 class="sec">S’entraîner</h2><div class="train">' +
       '<a class="tile" href="#/priorites"><b>Que réviser maintenant ?</b><span>vos thèmes du plus urgent au moins urgent</span></a>' +
-      '<a class="tile" href="#/annales"><b>Annales</b><span>une épreuve complète d’une année, chronométrée</span></a>' +
+      '<a class="tile" href="#/annales"><b>Annales</b><span>les questions d’une épreuve datée, chronométrées</span></a>' +
       '<a class="tile" href="#/defi"><b>Défi du jour</b><span>' + ((mem.defi || {})[today()] ? 'fait aujourd’hui' + (defiStreak() > 1 ? ', série de ' + defiStreak() + ' jours' : '') : '15 questions mêlées sur ce que vous avez vu') + '</span></a>' +
       (nEx('cas') ? '<a class="tile" href="#/cas"><b>Un cas clinique</b><span>dossier progressif, étape par étape</span></a>' : '') +
       '<a class="tile" href="#/oral"><b>Oral blanc</b><span>question lue, réponse à voix haute, chronométrée</span></a>' +
@@ -1940,7 +1940,7 @@
   function pageAnnales() {
     var L = annales(), groupes = [['D', 'DEMS'], ['P', 'Pré-DEMS'], ['', 'Autres épreuves (évaluations, contrôles, résidanat)']];
     mem.annales = mem.annales || {};
-    var h = '<div class="page wide"><h1 class="title">Annales</h1><p class="lede">Composez une épreuve complète d’une année, en temps limité, comme le jour de l’examen : vous écrivez vos réponses, puis vous les comparez au corrigé type quand la banque en contient un, et aux fiches du thème. Seules les épreuves dont l’année est connue figurent ici.</p>';
+    var h = '<div class="page wide"><h1 class="title">Annales</h1><p class="lede">Composez, en temps limité, les questions de la banque rattachées à une épreuve datée : vous écrivez vos réponses, puis vous les comparez au corrigé type quand la banque en contient un, et aux fiches du thème. La banque ne contient pas toujours l’épreuve entière : le nombre de questions est indiqué pour chacune. Seules les épreuves dont l’année est connue figurent ici.</p>';
     groupes.forEach(function (g) {
       var sel = L.filter(function (a) { return g[0] ? a.l === g[0] : 'DP'.indexOf(a.l) < 0; }); if (!sel.length) return;
       h += '<h2 class="sec">' + esc(g[1]) + '</h2><div class="list">' + sel.map(function (a) {
@@ -2125,7 +2125,8 @@
         var it = j.items || [], box = $('#rsl'); if (!box) return;
         if (!it.length) { box.innerHTML = '<p class="small muted">Aucun signalement ' + ($('#rsf').value === 'tous' ? '' : 'à traiter ') + 'pour le moment.</p>'; return; }
         box.innerHTML = it.map(function (s) {
-          return '<article class="sig" data-sig="' + esc(s.id) + '"><div class="small muted">' + fdate(String(s.created).slice(0, 10)) + ' · ' + (s.auteur ? 'étudiant avec un compte' : 'sans compte') + (s.page ? ' · <a href="' + esc(s.page.replace(/^https?:\/\/[^#]*/, '')) + '">page signalée</a>' : '') + '</div>' +
+          var pg = String(s.page || '').replace(/^https?:\/\/[^#]*/, ''); if (!/^#\/[A-Za-z0-9_\-\/?=&%.:]*$/.test(pg)) pg = '';
+          return '<article class="sig" data-sig="' + esc(s.id) + '"><div class="small muted">' + fdate(String(s.created).slice(0, 10)) + ' · ' + (s.auteur ? 'étudiant avec un compte' : 'sans compte') + (pg ? ' · <a href="' + esc(pg) + '">page signalée</a>' : '') + '</div>' +
             '<div class="sigc">' + cibleHtml(s) + '</div><div class="sigm">' + esc(s.message).replace(/\n/g, '<br>') + '</div>' +
             '<div class="grid2"><label class="field"><b>Statut</b><select class="field-in" data-k="statut">' + Object.keys(STATUTS).map(function (k) { return '<option value="' + k + '"' + ((s.statut || '') === k ? ' selected' : '') + '>' + esc(STATUTS[k]) + '</option>'; }).join('') + '</select></label>' +
             '<label class="field"><b>Réponse (visible par l’auteur)</b><textarea class="field-in" data-k="reponse" rows="2">' + esc(s.reponse || '') + '</textarea></label></div>' +

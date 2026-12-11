@@ -56,7 +56,7 @@ Fait pour les 171 fiches le 11/12/2026. Pour une fiche nouvelle ou réécrite :
 5. La date officielle du prochain DEMS se règle chaque année dans `EXAM_OFFICIEL` en tête de `app.js` (vide = inconnue : l'utilisateur la règle dans « Planning »).
 
 ## Tenir le site (responsables, signalements, réglages)
-- Comptes : PocketBase (`serveur/`), service `comptes` du projet `app-dems`. Collections : `progressions`, `responsables`, `reglages` (ligne unique `reglagesgeneral` : date officielle de l'examen, annonce), `signalements` (erreurs signalées depuis les fiches, les QCM et les questions d'examen, avec ou sans compte ; 10 par heure et par connexion, `pb_hooks/dems.pb.js`).
+- Comptes : PocketBase (`serveur/`), service `comptes` du projet `app-dems`. Collections : `progressions`, `responsables`, `reglages` (ligne unique `reglagesgeneral` : date officielle de l'examen, annonce), `signalements` (erreurs signalées depuis les fiches, les QCM et les questions d'examen, avec ou sans compte ; 30 par heure et par connexion, `pb_hooks/dems.pb.js`).
 - Espace responsable (`#/responsable`, visible des seuls responsables) : traiter les signalements (statut, réponse lue par l'auteur), fixer la date de l'examen, publier une annonce, nommer ou retirer un responsable (par l'identifiant de compte affiché dans « Réglages »).
 - Premier responsable, ou secours : sur le VPS, `sudo /srv/infra/scripts/dems/nommer-responsable.sh <adresse du compte>` (route `/api/dems/responsable`, protégée par la clé du fichier `pb_data/cle-responsable` du volume des comptes ; jamais publiée par Caddy).
 - Un signalement fondé se corrige dans `contenu/` avec sa source (méthode de « Vérifier un thème »), puis on le marque « Corrigé » avec une réponse.

@@ -8,7 +8,8 @@ var CORE_FILES = ["index.html", "manifest.webmanifest", "fichiers/app.css?v=v2-2
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CORE).then(function (c) {
-    return c.addAll(CORE_FILES.map(function (u) { return new Request(u, { cache: 'reload' }); }));
+    // fichiers versionnés (?v=) : repris du cache du navigateur s'ils viennent d'être chargés par la page (pas de second téléchargement)
+    return c.addAll(CORE_FILES.map(function (u) { return new Request(u, { cache: /\?v=/.test(u) ? 'default' : 'reload' }); }));
   }).then(function () { return self.skipWaiting(); }));
 });
 
