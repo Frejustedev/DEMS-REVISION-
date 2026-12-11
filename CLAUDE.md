@@ -6,7 +6,7 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
 ## Décisions de Fréjuste (à respecter)
 - 10/12/2026 : adresse finale **examen.nucleatlas.org** ; site public, sans mot de passe d'accès ; dépôt GitHub public ; les pages manuscrites scannées sont retirées du site ; « vraie authentification » à venir (comptes avec options par profil) ; rendre le site beau ; vérifier que tout le contenu est juste (« pas de mensonge »), sans le résumer ; présenter les cours en tirets, avec des plans de chapitres harmonisés sur les plans des corrigés.
 - 17/11/2026 : « laisse le dépôt en public ».
-- Ancienne adresse dems.nucleatlas.org : gardée pendant la transition ; la page `site/transfert.html` permet à examen.nucleatlas.org de reprendre la progression enregistrée par l'ancienne adresse.
+- Anciennes adresses (dems.nucleatlas.org, revision-dems.frejusteagboton.info) : supprimées le 11/12/2026 ; seule examen.nucleatlas.org sert le site.
 
 ## Règles
 - Ne jamais écrire de mot de passe, clé SSH ou jeton dans ce dépôt, un script ou un message de commit.
@@ -23,9 +23,9 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
   - `corrections.jsonl` : journal de toutes les corrections médicales (cible, avant, après, raison, source, date).
   - Après modification : `node outils/construire-donnees.js contenu site/fichiers/donnees.js`, puis `outils/version.py`.
 - `serveur/` : comptes en ligne (PocketBase : `Dockerfile`, `pb_migrations/` avec le schéma et les règles d'accès). Servi sur le VPS par le service `comptes` du projet `app-dems`, derrière `/api/` ; l'interface d'administration `/_/` n'est jamais publiée (tunnel SSH).
-- `site/` : racine web. `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `transfert.html`, `fichiers/`.
+- `site/` : racine web. `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `fichiers/`.
   - `fichiers/app.js` : l'application (JavaScript sans framework).
-  - `fichiers/donnees.js` : fiches, cartes, phrases à trous, QCM, questions ouvertes, sujets, cas (`window.DEMS`).
+  - `fichiers/donnees.js` (`window.DEMS`, chargé au démarrage) : structure, fiches (HTML), cartes, points à vérifier, lexique, encouragements, nombre d'exercices (`n`, `nx`) ; `fichiers/exercices.js` (`window.DEMS_EX`, chargé juste après le premier affichage) : phrases à trous, QCM, questions ouvertes, sujets, cas. Les deux sont produits par `construire-donnees.js` ; les pages d'exercices attendent leur arrivée (`EXO_ATTENTE` dans app.js).
   - `fichiers/monprogramme.js` : modèle de programme intensif de 9 jours (`window.MONPROG`), simple point de départ. Chaque profil a son propre programme dans `mem.mprog` (généré à partir de ses thèmes, copié du modèle ou construit à la main, puis modifiable : jours, créneaux, fiches, questions). Les identifiants `s01…` du modèle sont gardés (cases cochées dans `mem.mp`) ; les nouveaux créneaux prennent `u` + 8 caractères. Dates calculées à partir du premier jour choisi (`mem.mpStart`).
   - Les programmes ciblés de `structure.json` (`programmes`) sont des modèles : ils n'entrent dans le planning d'un profil qu'à la date qu'il choisit (`mem.progDebut`).
   - Ordre d'apprentissage (`order` de `structure.json`) : celui des catégories de cours (« À apprendre une seule fois », puis les bases physiques, puis les spécialités), chaque complément (`add-…`) placé juste après le thème qu'il complète.
@@ -54,6 +54,13 @@ Fait pour les 171 fiches le 11/12/2026. Pour une fiche nouvelle ou réécrite :
 3. Essai local : `python3 -m http.server 8765 --directory site`, puis http://127.0.0.1:8765.
 4. **Nouvelle version, obligatoire après toute modification de `site/fichiers/`** : `python3 -I outils/version.py site v2-AAAAMMJJx`. Ce script change `VERSION` dans `sw.js` et ajoute `?v=<version>` aux adresses des `.js` et `.css` (dans `index.html` et `CORE_FILES`), pour que ni Cloudflare ni les navigateurs ne resservent un ancien fichier. Un nouveau `.js` ou `.css` s'ajoute à `CORE_FILES` et à `index.html`.
 5. La date officielle du prochain DEMS se règle chaque année dans `EXAM_OFFICIEL` en tête de `app.js` (vide = inconnue : l'utilisateur la règle dans « Planning »).
+
+## Tenir le site (responsables, signalements, réglages)
+- Comptes : PocketBase (`serveur/`), service `comptes` du projet `app-dems`. Collections : `progressions`, `responsables`, `reglages` (ligne unique `reglagesgeneral` : date officielle de l'examen, annonce), `signalements` (erreurs signalées depuis les fiches, les QCM et les questions d'examen, avec ou sans compte ; 10 par heure et par connexion, `pb_hooks/dems.pb.js`).
+- Espace responsable (`#/responsable`, visible des seuls responsables) : traiter les signalements (statut, réponse lue par l'auteur), fixer la date de l'examen, publier une annonce, nommer ou retirer un responsable (par l'identifiant de compte affiché dans « Réglages »).
+- Premier responsable, ou secours : sur le VPS, `sudo /srv/infra/scripts/dems/nommer-responsable.sh <adresse du compte>` (route `/api/dems/responsable`, protégée par la clé du fichier `pb_data/cle-responsable` du volume des comptes ; jamais publiée par Caddy).
+- Un signalement fondé se corrige dans `contenu/` avec sa source (méthode de « Vérifier un thème »), puis on le marque « Corrigé » avec une réponse.
+- Lexique : `contenu/lexique.jsonl` (un sigle par ligne : `sigle`, `sens`, `en` facultatif, `src` = fiche où le sens est écrit, `f` = fiches où il apparaît). Encouragements : `contenu/encouragements.json` (phrases originales par moment ; `{n}` = nombre de jours).
 
 ## Régénérer la banque de questions
 Source : dépôt Frejustedev/quizz-nucleatlas (`src/data/questions.json`).

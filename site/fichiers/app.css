@@ -771,3 +771,57 @@ iframe.secpdf { width: 100%; height: 82vh; border: 1px solid var(--line, rgba(12
 .pdeb{max-width:260px}
 @media (max-width:760px){ .mpform .grid2, .mpform .mpadd{grid-template-columns:1fr} .mpedhead .row .btn, .mpsegact .btn{flex:1 1 auto} }
 .btn:disabled{opacity:.45; cursor:default}
+
+/* ---------- encouragements ---------- */
+.encourage{margin:14px 0 18px; padding:12px 16px 12px 18px; border-left:4px solid var(--teal); background:var(--teal-soft); border-radius:0 var(--radius) var(--radius) 0; font-size:1.02rem; line-height:1.45; color:var(--ink)}
+.breve{position:fixed; left:50%; bottom:24px; transform:translate(-50%,20px); opacity:0; pointer-events:none; z-index:60; max-width:min(560px,calc(100vw - 32px));
+  background:var(--ink); color:var(--surface); padding:12px 18px; border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.25); font-size:.95rem; line-height:1.4; transition:opacity .25s, transform .25s}
+.breve.on{opacity:1; transform:translate(-50%,0)}
+@media (max-width:900px){ .breve{bottom:calc(84px + env(safe-area-inset-bottom))} }
+
+/* ---------- attente du chargement des exercices ---------- */
+.attente{height:6px; border-radius:6px; background:var(--sunk); overflow:hidden; max-width:420px}
+.attente i{display:block; height:100%; width:35%; background:var(--teal); border-radius:6px; animation:attente 1.1s ease-in-out infinite alternate}
+@keyframes attente{from{margin-left:0} to{margin-left:65%}}
+
+/* ---------- que réviser maintenant ? ---------- */
+.prio{display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:12px; margin:8px 0 18px}
+.prioc h3{margin:0 0 4px; font-size:1.02rem}
+.prioc h3 a{color:var(--ink); text-decoration:none}
+.prioc .secbar{margin:8px 0 10px}
+.prioc .row{margin:0; gap:6px}
+
+/* ---------- annales ---------- */
+.annd{max-width:240px}
+.annbar{position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; padding:10px 0; margin-bottom:8px; background:var(--bg); border-bottom:1px solid var(--line-2)}
+#annchrono{font-weight:800; font-size:1.05rem; color:var(--teal)}
+#annchrono.depasse{color:var(--rose)}
+.anq textarea{min-height:9em; resize:vertical; line-height:1.45}
+.anrep{margin:22px 0 -4px; padding:10px 14px; border:1px dashed var(--line); border-radius:var(--radius) var(--radius) 0 0; background:var(--sunk)}
+.anv{white-space:normal; line-height:1.45}
+@media (max-width:900px){ .annbar{top:56px} }
+
+/* ---------- signaler une erreur (fenêtre) ---------- */
+.modal{position:fixed; inset:0; z-index:80; background:rgba(10,14,28,.55); display:flex; align-items:flex-start; justify-content:center; padding:8vh 14px 14px; overflow:auto}
+.modal-card{width:min(560px,100%); background:var(--surface); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:22px 24px 16px; box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal-card h2{margin:0 0 4px; font-size:1.25rem}
+.modal-card textarea{resize:vertical; line-height:1.45}
+
+/* ---------- annonce et espace responsable ---------- */
+.annonce{border-left:5px solid var(--amber-line, var(--teal)); margin:14px 0}
+.annonce p{margin:6px 0 4px; line-height:1.5}
+.rsel{width:auto; max-width:100%}
+.sig{border-top:1px solid var(--line-2); padding:12px 0}
+.sig:first-child{border-top:0}
+.sigc{margin:4px 0; font-weight:600}
+.sigm{margin:6px 0 4px; padding:8px 12px; background:var(--sunk); border-radius:6px; line-height:1.45}
+.sigl{margin:6px 0; padding-left:1.2em}
+.sigl li{margin:6px 0}
+
+/* ---------- lexique ---------- */
+abbr.lex{text-decoration:underline dotted; text-decoration-color:var(--teal); text-underline-offset:3px; cursor:help; border:0}
+abbr.lex:focus-visible{outline:2px solid var(--teal); outline-offset:2px; border-radius:2px}
+.lexl{display:grid; grid-template-columns:minmax(90px,max-content) 1fr; gap:6px 18px; margin:10px 0}
+.lexl dt{font-weight:800; font-variant-numeric:tabular-nums}
+.lexl dd{margin:0; line-height:1.45}
+@media (max-width:520px){ .lexl{grid-template-columns:1fr} .lexl dd{margin-bottom:8px} }

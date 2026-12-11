@@ -3,6 +3,11 @@
   'use strict';
   var D = window.DEMS;
   if (!D) { document.body.textContent = 'Le fichier de données est introuvable (fichiers/donnees.js).'; return; }
+  // Exercices (phrases à trous, QCM, sujets, questions ouvertes, cas) : fichier exercices.js, chargé juste après le premier
+  // affichage (chargerExercices) ; d'ici là, D.n donne leur nombre et D.nx les liens de chaque fiche.
+  var EXO = ['clozes', 'qcm', 'sujets', 'ouvertes', 'cas'], EX_OK = false;
+  EXO.forEach(function (k) { D[k] = D[k] || []; });
+  function nEx(k) { return EX_OK ? D[k].length : ((D.n || {})[k] || D[k].length); }
 
   /* ------------------------------------------------------------------ données dérivées */
   var F = D.fiches, ORDER = D.order;
@@ -17,9 +22,9 @@
 
   /* ------------------------------------------------------------------ stockage */
   var KEY = 'revision-dems-v1', mem = null, canStore = true;
-  // Date officielle du prochain DEMS, à mettre à jour chaque année par le mainteneur (AAAA-MM-JJ) ; vide = inconnue.
+  // Date officielle du prochain examen (AAAA-MM-JJ), de secours : le responsable du site la fixe dans son espace (« reglages »).
   var EXAM_OFFICIEL = '';
-  function examDefaut() { var t = today(); return EXAM_OFFICIEL && EXAM_OFFICIEL > t ? EXAM_OFFICIEL : addDays(t, 90); }
+  function examDefaut() { var t = today(), o = lireReglages().examen || EXAM_OFFICIEL; return o && o > t ? o : addDays(t, 90); }
   function blank() {
     return { v: 1, exam: examDefaut(), examSet: false, start: today(), fiches: {}, cards: {}, clozes: {}, chks: {}, devs: {}, log: {}, qcm: {}, sujets: {}, exams: [], theme: 'auto' };
   }
@@ -193,21 +198,24 @@
       ['#/mescours', 'Cours et PDF', ''],
       ['#/carte', 'Cartes mentales', ''],
       ['#/chiffres', 'Chiffres', ''],
-      ['#/pdf', 'Fiches en PDF', ''],
+      ['#/pdf', 'Fiches en PDF', '']
+    ].concat(LEX.length ? [['#/lexique', 'Lexique', LEX.length]] : [], [
       G('Programme'),
       ['#/', 'Aujourd’hui', ''],
+      ['#/priorites', 'Que réviser maintenant ?', ''],
       ['#/monprogramme', 'Programme intensif', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
       ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()]
     ].concat((function () { var fp = featuredProg(); if (!fp) return []; var i = progDayIdx(fp.p); return [['#/programme/' + fp.p.id, fp.p.court || fp.p.titre, fp.st === 0 ? 'jour ' + (i + 1) + '/' + fp.p.jours.length : fp.st === 1 ? 'bientôt' : 'fini']]; })(), [
       ['#/planning', 'Planning', ''],
       G('Questions'),
       ['#/banque', 'Questions de DEMS', ''],
+      ['#/annales', 'Annales', ''],
       ['#/revision', 'Réviser les questions', due ? due : ''],
       ['#/defi', 'Défi du jour', (mem.defi || {})[today()] ? 'fait' : (defiStreak() ? 'série ' + defiStreak() : '')],
-      ['#/qcm', 'QCM', D.qcm.length],
-      ['#/ouvertes', 'Questions ouvertes', (D.ouvertes || []).length || ''],
-      ['#/cas', 'Cas cliniques', (D.cas || []).length || ''],
-      ['#/sujets', 'Sujets rédactionnels', Object.keys(SUJ).length],
+      ['#/qcm', 'QCM', nEx('qcm')],
+      ['#/ouvertes', 'Questions ouvertes', nEx('ouvertes') || ''],
+      ['#/cas', 'Cas cliniques', nEx('cas') || ''],
+      ['#/sujets', 'Sujets rédactionnels', nEx('sujets')],
       ['#/oral', 'Oral blanc', ''],
       ['#/examen', 'Examen blanc', exam && !exam.done ? 'en cours' : ''],
       G('Suivi'),
@@ -215,7 +223,8 @@
       ['#/stats', 'Statistiques', ''],
       ['#/a-verifier', 'À vérifier', chkOpen],
       ['#/donnees', 'Réglages et sauvegarde', '']
-    ]);
+    ]));
+    if (estResponsable()) nav.push(['#/responsable', 'Espace responsable', '']);
     var si = nav.map(function (n) { return n[0]; }).indexOf('#/sections');
     if (si >= 0) { var sub = (SEC.ordre || []).map(function (id) { var d = secDone(id); return ['#/section/' + id, SEC[id].court || SEC[id].titre, d.n + '/' + d.tot, 'sub']; }); Array.prototype.splice.apply(nav, [si + 1, 0].concat(sub)); }
     $('#nav').innerHTML = nav.map(function (n) {
@@ -272,6 +281,8 @@
     var solid = Object.keys(mem.cards).filter(function (c) { return CARD[c] && mem.cards[c].int >= 21; }).length;
     var h = '<div class="page wide">';
     h += heroHtml(d, ph, progPanel());
+    h += annonceHtml();
+    h += encHtml(encouragementDuJour(d, nl));
     h += mpTodayHtml();
 
     h += '<div class="today">';
@@ -300,12 +311,14 @@
     // s'entraîner
     var lf = learnedFiches().length, sc = lf ? 'apprises' : 'tout';
     h += '<h2 class="sec">S’entraîner</h2><div class="train">' +
+      '<a class="tile" href="#/priorites"><b>Que réviser maintenant ?</b><span>vos thèmes du plus urgent au moins urgent</span></a>' +
+      '<a class="tile" href="#/annales"><b>Annales</b><span>une épreuve complète d’une année, chronométrée</span></a>' +
       '<a class="tile" href="#/defi"><b>Défi du jour</b><span>' + ((mem.defi || {})[today()] ? 'fait aujourd’hui' + (defiStreak() > 1 ? ', série de ' + defiStreak() + ' jours' : '') : '15 questions mêlées sur ce que vous avez vu') + '</span></a>' +
-      ((D.cas || []).length ? '<a class="tile" href="#/cas"><b>Un cas clinique</b><span>dossier progressif, étape par étape</span></a>' : '') +
+      (nEx('cas') ? '<a class="tile" href="#/cas"><b>Un cas clinique</b><span>dossier progressif, étape par étape</span></a>' : '') +
       '<a class="tile" href="#/oral"><b>Oral blanc</b><span>question lue, réponse à voix haute, chronométrée</span></a>' +
       '<a class="tile" href="#/qcm?s=' + sc + '&n=20&go=1"><b>20 QCM</b><span>' + (lf ? 'sur vos fiches apprises' : 'au hasard dans toutes les fiches') + '</span></a>' +
-      ((D.ouvertes || []).length ? '<a class="tile" href="#/ouvertes?s=' + sc + '&n=10&go=1"><b>10 questions ouvertes</b><span>réponse écrite ou dictée, points clés</span></a>' : '') +
-      '<a class="tile" href="#/sujet/' + pickSujet(sc) + '"><b>Un sujet rédactionnel</b><span>plan en temps limité, puis plan attendu</span></a>' +
+      (nEx('ouvertes') ? '<a class="tile" href="#/ouvertes?s=' + sc + '&n=10&go=1"><b>10 questions ouvertes</b><span>réponse écrite ou dictée, points clés</span></a>' : '') +
+      '<a class="tile" href="' + (EX_OK ? '#/sujet/' + pickSujet(sc) : '#/sujets') + '"><b>Un sujet rédactionnel</b><span>plan en temps limité, puis plan attendu</span></a>' +
       '<a class="tile" href="#/examen"><b>Examen blanc</b><span>QCM chronométrés, note sur 20</span></a>' +
       '<a class="tile" href="#/chiffres?portee=' + (lf ? 'apprises' : 'tout') + '&mode=qcm"><b>Chiffres en QCM</b><span>énergies, activités, délais, seuils</span></a></div>';
     // carte de fixation
@@ -334,6 +347,7 @@
     if (!canStore) h += '<p class="nb">Ce navigateur bloque l’enregistrement local : votre progression sera perdue à la fermeture. Ouvrez le site avec Chrome, Edge ou Firefox.</p>';
     h += '</div>';
     main.innerHTML = h;
+    bindAnnonce();
     var eh = $('#examhome'); if (eh) eh.addEventListener('change', function () { if (this.value) { mem.exam = this.value; mem.examSet = true; save(); route(); } });
   }
 
@@ -402,9 +416,10 @@
     if (f.html.indexOf('<table') >= 0) h += '<button class="btn" id="btabs" aria-pressed="false">Tableaux à trous</button>';
     h += '</span><span class="tgroup">';
     if (f.cards.length) h += '<a class="btn" href="#/revision?f=' + fid + '">Questions (' + f.cards.length + ')</a>';
-    if ((QBYF[fid] || []).length) h += '<a class="btn" href="#/qcm?s=f:' + fid + '&n=tout&go=1">QCM (' + QBYF[fid].length + ')</a>';
-    if ((OBYF[fid] || []).length) h += '<a class="btn" href="#/ouvertes?s=f:' + fid + '&n=tout&go=1">Ouvertes (' + OBYF[fid].length + ')</a>';
-    (SBYF[fid] || []).slice(0, 1).forEach(function (sid) { h += '<a class="btn" href="#/sujet/' + sid + '">Sujet</a>'; });
+    var nx = EX_OK ? [(QBYF[fid] || []).length, (OBYF[fid] || []).length, (SBYF[fid] || [])[0] || ''] : ((D.nx || {})[fid] || [0, 0, '']);
+    if (nx[0]) h += '<a class="btn" href="#/qcm?s=f:' + fid + '&n=tout&go=1">QCM (' + nx[0] + ')</a>';
+    if (nx[1]) h += '<a class="btn" href="#/ouvertes?s=f:' + fid + '&n=tout&go=1">Ouvertes (' + nx[1] + ')</a>';
+    if (nx[2]) h += '<a class="btn" href="#/sujet/' + nx[2] + '">Sujet</a>';
     h += '</span><span class="tgroup"><details class="ecoute"><summary class="btn">Écouter</summary><div class="pop"><button data-m="all">Toute la fiche</button><button data-m="cle">« À retenir » seulement</button><button data-m="qr">Questions et réponses</button></div></details>';
     h += '<button class="btn" id="bsignal" title="Sélectionnez d’abord le passage en cause, si vous le pouvez">Signaler une erreur</button>';
     h += '</span>';
@@ -420,6 +435,7 @@
     main.innerHTML = h;
     var art = $('#art');
     $$('table', art).forEach(function (tb) { var w = document.createElement('div'); w.className = 'tablewrap'; tb.parentNode.insertBefore(w, tb); w.appendChild(tb); });
+    lexiquer(art);
     $$('table.qr tr', art).forEach(function (tr) { var td = tr.children[1]; if (td) { td.classList.add('ans', 'hidden'); td.addEventListener('click', function () { td.classList.toggle('hidden'); }); } });
     var hint = $('.autotest .hint', art); if (hint) hint.innerHTML = 'Cliquez sur une réponse pour l’afficher. <button class="linkbtn" id="ballans">Tout afficher</button>';
     var ba = $('#ballans'); if (ba) ba.addEventListener('click', function () { $$('td.ans', art).forEach(function (td) { td.classList.remove('hidden'); }); });
@@ -441,10 +457,10 @@
       $$('table:not(.qr) td', art).forEach(function (td) { var first = !td.previousElementSibling; if (on && !first) td.classList.add('cellhide'); else td.classList.remove('cellhide'); });
     });
     art.addEventListener('click', function (e) { var td = e.target.closest('td.cellhide'); if (td) td.classList.remove('cellhide'); });
-    var bsg = $('#bsignal'); if (bsg) bsg.addEventListener('click', function () { signalerErreur('fiche ' + fid + ' : ' + F[fid].title, location.href); });
+    var bsg = $('#bsignal'); if (bsg) bsg.addEventListener('click', function () { signalerErreur('Fiche « ' + F[fid].title + ' »', location.href, 'fiche:' + fid); });
     $$('.ecoute .pop button').forEach(function (b) { b.addEventListener('click', function () { b.closest('details').open = false; ficheAudio(fid, b.dataset.m, art); }); });
     art.addEventListener('click', function (e) { if (!tts) return; var el = e.target.closest('h2, h3, h4, p, li, tr'); if (!el) return; for (var i = 0; i < tts.blocks.length; i++) if (tts.blocks[i].el === el) { ttsJump(i); return; } });
-    var bl = $('#blearn'); if (bl) bl.addEventListener('click', function () { learnFiche(fid); route(); });
+    var bl = $('#blearn'); if (bl) bl.addEventListener('click', function () { learnFiche(fid); route(); annonceBreve(encourager('fiche_apprise')); });
     var br = $('#breread'); if (br) br.addEventListener('click', function () { var s = mem.fiches[fid]; s.rereads = (s.rereads || []).concat([today()]); logToday('reread'); save(); route(); });
     var nt = $('#notes'), timer = null; attachDictation(nt, $('#ndict'), $('#ndst'));
     nt.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { mem.fiches[fid] = Object.assign(mem.fiches[fid] || {}, { notes: nt.value }); save(); }, 400); });
@@ -457,8 +473,9 @@
   /* ------------------------------------------------------------------ page : thème */
   function pageTheme(tid) {
     var t = THEMES[tid]; if (!t) return pageToday();
-    var h = '<div class="page"><div class="crumbs">' + esc(CATS[t.cat].name) + '</div><h1 class="title">' + esc(t.name) + '</h1><p class="lede">' + plural(t.all.length, 'fiche') + ', ' + plural(qcmPool('t:' + tid).length, 'QCM') + '</p>';
-    h += '<div class="row">' + (qcmPool('t:' + tid).length ? '<a class="btn primary" href="#/qcm?s=t:' + tid + '&n=20&go=1">20 QCM sur ce thème</a>' : '') + '<a class="btn" href="#/chiffres?portee=' + tid + '">Chiffres du thème</a>' + (D.pdf && D.pdf.themes && D.pdf.themes[tid] ? '<a class="btn" target="_blank" href="' + D.pdf.themes[tid] + '">PDF du thème</a>' : '') + '<a class="btn" href="#/carte/' + tid + '">Carte mentale</a>' + (casFor(t.all).length ? '<a class="btn" href="#/cas?t=' + tid + '">Cas cliniques (' + casFor(t.all).length + ')</a>' : '') + (ouvPool('t:' + tid).length ? '<a class="btn" href="#/ouvertes?s=t:' + tid + '&n=10&go=1">Questions ouvertes (' + ouvPool('t:' + tid).length + ')</a>' : '') + '</div>';
+    var nq = EX_OK ? qcmPool('t:' + tid).length : t.all.reduce(function (a, f) { return a + ((D.nx || {})[f] || [0])[0]; }, 0);
+    var h = '<div class="page"><div class="crumbs">' + esc(CATS[t.cat].name) + '</div><h1 class="title">' + esc(t.name) + '</h1><p class="lede">' + plural(t.all.length, 'fiche') + ', ' + plural(nq, 'QCM') + '</p>';
+    h += '<div class="row">' + (nq ? '<a class="btn primary" href="#/qcm?s=t:' + tid + '&n=20&go=1">20 QCM sur ce thème</a>' : '') + '<a class="btn" href="#/chiffres?portee=' + tid + '">Chiffres du thème</a>' + (D.pdf && D.pdf.themes && D.pdf.themes[tid] ? '<a class="btn" target="_blank" href="' + D.pdf.themes[tid] + '">PDF du thème</a>' : '') + '<a class="btn" href="#/carte/' + tid + '">Carte mentale</a>' + (casFor(t.all).length ? '<a class="btn" href="#/cas?t=' + tid + '">Cas cliniques (' + casFor(t.all).length + ')</a>' : '') + (ouvPool('t:' + tid).length ? '<a class="btn" href="#/ouvertes?s=t:' + tid + '&n=10&go=1">Questions ouvertes (' + ouvPool('t:' + tid).length + ')</a>' : '') + '</div>';
     t.groups.forEach(function (g) {
       if (g.name) h += '<h2 class="sec">' + esc(g.name) + '</h2>';
       h += '<div class="list">' + g.fiches.map(function (fid) {
@@ -571,13 +588,17 @@
   function bindTh(mode) { var s = $('#sth'); if (s) s.addEventListener('change', function () { if (s.value) location.hash = '#/chiffres?portee=' + s.value + '&mode=' + (mode || 'libre'); }); }
 
   /* ------------------------------------------------------------------ page : recherche */
+  var TXT = {};
+  function texteFiche(fid) { // même calcul que texte() dans outils/contenu-commun.js
+    return TXT[fid] || (TXT[fid] = F[fid].html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim());
+  }
   function pageSearch(q) {
     var h = '<div class="page"><h1 class="title">Recherche</h1>';
     q = (q || '').trim();
     if (q.length < 2) { main.innerHTML = h + '<p class="lede">Tapez au moins deux caractères dans le champ de recherche.</p></div>'; return; }
     var terms = normalize(q).split(/\s+/).filter(Boolean), res = [];
     Object.keys(F).forEach(function (fid) {
-      var n = NORM[fid] || (NORM[fid] = normalize(F[fid].title + ' ' + F[fid].text)), score = 0;
+      var n = NORM[fid] || (NORM[fid] = normalize(F[fid].title + ' ' + texteFiche(fid))), score = 0;
       for (var i = 0; i < terms.length; i++) { var c = n.split(terms[i]).length - 1; if (!c) return; score += c; }
       if (normalize(F[fid].title).indexOf(terms[0]) >= 0) score += 50;
       res.push({ f: fid, s: score });
@@ -585,7 +606,7 @@
     res.sort(function (a, b) { return b.s - a.s; });
     h += '<p class="lede">' + plural(res.length, 'fiche trouvée', 'fiches trouvées') + ' pour « ' + esc(q) + ' ».</p><div class="list">';
     res.slice(0, 60).forEach(function (r) {
-      var txt = F[r.f].text, n = NORM[r.f].slice(F[r.f].title.length + 1), p = n.indexOf(terms[0]);
+      var txt = texteFiche(r.f), n = NORM[r.f].slice(F[r.f].title.length + 1), p = n.indexOf(terms[0]);
       var a = Math.max(0, p - 90), snip = (a ? '…' : '') + esc(txt.slice(a, p + 160)) + '…';
       terms.forEach(function (t) { snip = snip.replace(new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
       h += '<div class="it"><span class="dot" style="' + (dotColor(r.f) ? 'background:' + dotColor(r.f) : '') + '"></span><div><a class="ttl" href="' + link(r.f) + '">' + F[r.f].th + '</a><div class="ctx">' + snip + '</div></div></div>';
@@ -593,14 +614,6 @@
     main.innerHTML = h + '</div></div>';
   }
 
-  /* ------------------------------------------------------------------ signaler une erreur */
-  var DEPOT = 'https://github.com/Frejustedev/DEMS-REVISION-';
-  function signalerErreur(quoi, adresse) { // ouvre une demande (« issue ») préremplie sur le dépôt public
-    var sel = ''; try { sel = String(window.getSelection() || '').trim().slice(0, 600); } catch (e) { /* rien */ }
-    var corps = 'Où : ' + quoi + '\nAdresse : ' + adresse + '\n\nPassage en cause :\n' + (sel ? '> ' + sel.replace(/\n+/g, '\n> ') : '(recopiez le passage)') +
-      '\n\nCe qui est faux et ce qui est juste :\n\n\nSource (recommandation, société savante, année, ou traité) :\n';
-    window.open(DEPOT + '/issues/new?title=' + encodeURIComponent('Erreur : ' + quoi) + '&body=' + encodeURIComponent(corps), '_blank', 'noopener');
-  }
 
   /* ------------------------------------------------------------------ page : à vérifier */
   // Point tranché par la relecture (outils/appliquer-corrections.js) : etat « corrige » ou « confirme », avec résolution et source.
@@ -695,6 +708,8 @@
     h += '<h2 class="sec" id="compte">Mon compte</h2>';
     if (me && me.compte) {
       h += '<p class="small">Connecté en tant que <b>' + esc(me.compte.email) + '</b>. <span id="syncetat">' + esc(etatSync()) + '</span></p>' +
+        '<p class="small">Identifiant de votre compte : <code>' + esc(me.compte.id) + '</code> (à donner au responsable du site s’il veut vous nommer responsable).</p>' +
+        '<details class="panel" style="margin-top:10px" id="dmsig"><summary>Mes signalements</summary><div id="messig"><p class="small muted">Chargement…</p></div></details>' +
         '<div class="row"><button class="btn" id="bsync">Synchroniser maintenant</button>' + (!me.compte.jeton ? '<button class="btn primary" id="breco">Me reconnecter</button>' : '') + '</div>' +
         '<details class="panel" style="margin-top:10px"><summary>Changer le mot de passe du compte</summary><form class="row" id="fcpwd" style="align-items:flex-end"><label class="field" style="margin:0"><b>Actuel</b><input class="field-in" type="password" id="cp0" autocomplete="current-password" required></label><label class="field" style="margin:0"><b>Nouveau (8 caractères au moins)</b><input class="field-in" type="password" id="cp1" autocomplete="new-password" minlength="8" required></label><button class="btn" type="submit">Changer</button></form><p class="small muted" id="cpmsg"></p></details>' +
         '<details class="panel" style="margin-top:10px"><summary>Supprimer mon compte</summary><p class="small">Efface du serveur votre compte et votre progression. La copie gardée sur cet appareil est effacée aussi. Exportez d’abord votre progression si vous voulez la garder.</p><button class="btn" id="bdelc">Supprimer définitivement mon compte</button><p class="small muted" id="delmsg"></p></details>';
@@ -711,8 +726,9 @@
     h += '<h2 class="sec" id="appli">Appli et hors ligne</h2><div id="offline"></div>';
     h += '<h2 class="sec">Affichage</h2><div class="row">' + [['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']].map(function (o) { return '<button class="btn' + (mem.theme === o[0] ? ' on' : '') + '" data-th="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>';
     h += '<h2 class="sec">Repartir de zéro</h2><p class="small muted">Efface toute la progression ' + (me ? 'de ce profil' : 'de ce navigateur') + ' (fiches apprises, révisions, notes).</p><button class="btn" id="breset">Tout effacer</button>';
-    h += '<h2 class="sec">À propos des fiches</h2><p class="small">' + ORDER.length + ' fiches, ' + D.cards.length + ' questions, ' + D.clozes.length + ' phrases à trous sur les chiffres, ' + D.chks.length + ' valeurs à vérifier, ' + D.devs.length + ' lectures déduites. Contenu tiré des cours et résumés du Dr Fréjuste Agboton, sous licence CC BY-NC-SA 4.0 ; énoncés d’examens reproduits à des fins pédagogiques.</p><p class="small muted">Mesure d’audience : ce site mesure sa fréquentation avec Umami, un outil hébergé sur nos propres serveurs, qui n’utilise aucun cookie et ne conserve pas votre adresse IP : seules des données agrégées (pages vues, provenance, type d’appareil) sont gardées. Les comptes (nom, adresse, progression) sont gardés sur ce même serveur, sans usage commercial ; chacun peut exporter ses données ou supprimer son compte dans « Mon compte ».</p>';
+    h += '<h2 class="sec">À propos des fiches</h2><p class="small">' + ORDER.length + ' fiches, ' + D.cards.length + ' questions, ' + nEx('clozes') + ' phrases à trous sur les chiffres, ' + D.chks.length + ' valeurs à vérifier, ' + D.devs.length + ' lectures déduites. Contenu tiré des cours et résumés du Dr Fréjuste Agboton, sous licence CC BY-NC-SA 4.0 ; énoncés d’examens reproduits à des fins pédagogiques.</p><p class="small muted">Mesure d’audience : ce site mesure sa fréquentation avec Umami, un outil hébergé sur nos propres serveurs, qui n’utilise aucun cookie et ne conserve pas votre adresse IP : seules des données agrégées (pages vues, provenance, type d’appareil) sont gardées. Les comptes (nom, adresse, progression) sont gardés sur ce même serveur, sans usage commercial ; chacun peut exporter ses données ou supprimer son compte dans « Mon compte ».</p>';
     main.innerHTML = h + '</div>';
+    var dms = $('#dmsig'); if (dms) dms.addEventListener('toggle', function () { if (dms.open) mesSignalementsHtml($('#messig')); });
     $('#bexp').addEventListener('click', function () {
       var blob = new Blob([JSON.stringify(me ? profilFile() : mem)], { type: 'application/json' }), a = document.createElement('a');
       a.href = URL.createObjectURL(blob); a.download = (me ? 'profil-' + normalize(me.nom).replace(/[^a-z0-9]+/g, '-') : 'progression') + '-revision-dems-' + today() + '.json'; document.body.appendChild(a); a.click(); a.remove();
@@ -861,6 +877,7 @@
       var sc = scoreQ(q, st.sel);
       h += '<div class="verdict ' + (sc === 1 ? 'good' : sc ? 'half' : 'bad') + '">' + (sc === 1 ? 'Juste.' : sc ? 'Presque : une erreur (½ point).' : 'Faux. Bonne réponse : ' + q.bonnes.map(function (b) { return LET[b]; }).join(', ') + '.') + '</div>';
       if (q.explication) h += '<div class="expl">' + qt(q.explication) + '</div>';
+      h += '<p class="small"><button class="linkbtn" data-signal="qcm:' + q.id + '" data-titre="QCM de la fiche « ' + esc(F[q.f].title) + ' »">Signaler une erreur dans ce QCM</button></p>';
     }
     return h;
   }
@@ -931,6 +948,7 @@
   function quizEnd() {
     var z = quiz, wrong = z.res.filter(function (r) { return r.sc < 1; });
     var h = '<div class="page"><h1 class="title">Résultat : ' + fmtScore(z.res) + '</h1><p class="lede">' + esc(scopeLabel(z.scope)) + ', ' + plural(z.res.length, 'question') + '. ' + (wrong.length ? plural(wrong.length, 'erreur') + ' à revoir ci-dessous.' : 'Aucune erreur.') + '</p>';
+    h += encHtml(encScore(z.res.reduce(function (a, r) { return a + r.sc; }, 0) / Math.max(1, z.res.length)));
     h += '<div class="row">' + (wrong.length ? '<button class="btn primary" id="qredo">Refaire mes erreurs</button>' : '') + '<a class="btn" href="#/qcm">Nouvelle série</a><a class="btn" href="#/">Retour à aujourd’hui</a></div>';
     h += reviewList(wrong);
     main.innerHTML = h + '</div>';
@@ -944,7 +962,7 @@
       return '<div class="it"><span></span><div><div class="ttl">' + qt(q.q) + '</div><ol class="opts small">' + q.choix.map(function (c, i) {
         var good = q.bonnes.indexOf(i) >= 0, on = r.sel.indexOf(i) >= 0;
         return '<li class="' + (good ? 'okt' : on ? 'kot' : '') + '"><b>' + LET[i] + '</b> ' + qt(c) + (good ? ' ✓' + (r.sel.length && !on ? ' <span class="muted">(oubliée)</span>' : '') : on ? ' ✗' : '') + '</li>';
-      }).join('') + '</ol>' + (q.explication ? '<div class="ctx">' + qt(q.explication) + '</div>' : '') + '<div class="small"><a href="' + link(q.f) + '">' + F[q.f].th + '</a></div></div></div>';
+      }).join('') + '</ol>' + (q.explication ? '<div class="ctx">' + qt(q.explication) + '</div>' : '') + '<div class="small"><a href="' + link(q.f) + '">' + F[q.f].th + '</a> · <button class="linkbtn" data-signal="qcm:' + q.id + '" data-titre="QCM de la fiche « ' + esc(F[q.f].title) + ' »">Signaler une erreur</button></div></div></div>';
     }).join('') + '</div>';
   }
 
@@ -1014,6 +1032,7 @@
     var x = exam, last = mem.exams[mem.exams.length - 1], wrong = x.res.filter(function (r) { return r.sc < 1; });
     var note = Math.round(20 * last.score / last.n * 10) / 10;
     var h = '<div class="page"><h1 class="title">Examen blanc : ' + String(note).replace('.', ',') + ' / 20</h1><p class="lede">' + String(last.score).replace('.', ',') + (last.score > 1 ? ' points' : ' point') + ' sur ' + last.n + ' en ' + (last.dur < 60 ? 'moins d’une minute' : Math.round(last.dur / 60) + ' min') + '. ' + esc(x.label) + '.</p>';
+    h += encHtml(encourager('fin_examen_blanc'));
     h += '<h2 class="sec">Par thème</h2><table class="plain"><thead><tr><th>Thème</th><th class="n">Score</th><th>Réussite</th></tr></thead><tbody>';
     Object.keys(last.by).sort(function (a, b) { return last.by[a][0] / last.by[a][1] - last.by[b][0] / last.by[b][1]; }).forEach(function (t) {
       var v = last.by[t], p = Math.round(100 * v[0] / v[1]);
@@ -1164,11 +1183,11 @@
 
   /* ---------------------------------------------------------------- QCM automatiques sur les chiffres */
   function unitOf(v) { var m = String(v).match(/[0-9][0-9.,\s]*([^\d\s].*)$/); return m ? m[1].replace(/[)\].;:]+$/, '').trim().toLowerCase() : ''; }
-  var UNITS = null;
+  var PARUNITE = null; // phrases à trous regroupées par unité (choix de réponses des QCM sur les chiffres)
   function numChoices(z) {
-    if (!UNITS) { UNITS = {}; D.clozes.forEach(function (c) { var u = unitOf(c.v); if (!u) return; (UNITS[u] = UNITS[u] || []).push(c); }); }
-    var u = unitOf(z.v); if (!u || !UNITS[u]) return null;
-    var same = UNITS[u].filter(function (c) { return c.v !== z.v; }), theme = F[z.f].theme;
+    if (!PARUNITE) { PARUNITE = {}; D.clozes.forEach(function (c) { var u = unitOf(c.v); if (!u) return; (PARUNITE[u] = PARUNITE[u] || []).push(c); }); }
+    var u = unitOf(z.v); if (!u || !PARUNITE[u]) return null;
+    var same = PARUNITE[u].filter(function (c) { return c.v !== z.v; }), theme = F[z.f].theme;
     var pref = shuffle(same.filter(function (c) { return F[c.f].theme === theme; })).concat(shuffle(same));
     var vals = []; pref.forEach(function (c) { if (vals.indexOf(c.v) < 0 && vals.length < 3) vals.push(c.v); });
     if (vals.length < 3) return null;
@@ -1768,34 +1787,441 @@
     $$('[data-fq]').forEach(function (b) { b.addEventListener('click', function () { bq.q = b.dataset.fq; $('#bqq').value = bq.q; bq.lim = 30; bqRender(); window.scrollTo(0, 0); }); });
     var nAns = P.filter(function (x) { return x.a; }).length;
     $('#bqcount').textContent = P.length + ' question' + (P.length > 1 ? 's' : '') + ', dont ' + nAns + ' avec corrigé.';
-    box.innerHTML = P.slice(0, bq.lim).map(function (x) {
-      var st = mem.bq[x.i], sl = (BSITE[x.t] || []).filter(function (t) { return THEMES[t]; });
-      var h = '<article class="bqq' + (st === 1 ? ' ok' : st === 2 ? ' rev' : '') + '" data-id="' + x.i + '"><div class="bqmeta"><span class="chip lv' + x.l + '">' + esc(BLEV[x.l]) + '</span><span class="small muted">' + esc(x.e) + (x.y && x.e.indexOf(x.y) < 0 ? ' · ' + esc(x.y) : '') + ' · ' + esc(BTH[x.t] || x.t) + '</span></div>';
-      h += '<div class="bqt">' + esc(x.q).replace(/\n/g, '<br>') + '</div>';
-      if (x.m) h += '<p class="small muted">Cette question comportait une image, absente de la banque.</p>';
-      if (x.a) h += '<details class="bqa2"><summary>Corrigé type</summary><div class="bqans">' + esc(x.a).replace(/\n/g, '<br>') + '</div></details>';
-      else {
-        var lk = (window.BANQUE_LIENS || {})[x.i];
-        if (lk) {
-          h += '<details class="bqa2"><summary>Plan type tiré de vos cours <span class="small muted">(rapprochement automatique, à vérifier)</span></summary><div class="bqans">';
-          if (lk.s && SUJ[lk.s]) h += '<p><a href="#/sujet/' + lk.s + '"><b>' + esc(SUJ[lk.s].sujet) + '</b></a></p><ol class="bqplan">' + SUJ[lk.s].plan.map(function (p) { return '<li><b>' + esc(p.partie) + '</b><ul>' + p.points.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></li>'; }).join('') + '</ol>';
-          (lk.o || []).forEach(function (id) { if (OUV[id]) h += '<p><b>' + esc(OUV[id].q) + '</b><br>' + esc(OUV[id].reponse) + '</p>'; });
-          h += '</div></details>';
-        }
-        h += '<p class="small muted">Pas de corrigé dans la banque. Pour construire la réponse à partir des cours : ' + (sl.length ? sl.map(function (t) { return '<a href="#/theme/' + t + '">' + esc(THEMES[t].name) + '</a>'; }).join(', ') : '<a href="#/mescours">Cours</a>') + (x.d ? '' : '') + '.</p>';
-      }
-      h += '<div class="bqact"><button class="btn small' + (st === 1 ? ' on' : '') + '" data-st="1">Je sais</button><button class="btn small' + (st === 2 ? ' on' : '') + '" data-st="2">À revoir</button>' + (x.d ? '<span class="small muted">doublon possible</span>' : '') + '</div></article>';
-      return h;
-    }).join('') || '<p class="empty">Aucune question avec ces filtres.</p>';
+    box.innerHTML = P.slice(0, bq.lim).map(bqItemHtml).join('') || '<p class="empty">Aucune question avec ces filtres.</p>';
     $('#bqmore').hidden = P.length <= bq.lim;
+    bindBqMarks();
+  }
+  function bqItemHtml(x) {
+    mem.bq = mem.bq || {};
+    var st = mem.bq[x.i], sl = (BSITE[x.t] || []).filter(function (t) { return THEMES[t]; });
+    var h = '<article class="bqq' + (st === 1 ? ' ok' : st === 2 ? ' rev' : '') + '" data-id="' + x.i + '"><div class="bqmeta"><span class="chip lv' + x.l + '">' + esc(BLEV[x.l]) + '</span><span class="small muted">' + esc(x.e) + (x.y && x.e.indexOf(x.y) < 0 ? ' · ' + esc(x.y) : '') + ' · ' + esc(BTH[x.t] || x.t) + '</span></div>';
+    h += '<div class="bqt">' + esc(x.q).replace(/\n/g, '<br>') + '</div>';
+    if (x.m) h += '<p class="small muted">Cette question comportait une image, absente de la banque.</p>';
+    if (x.a) h += '<details class="bqa2"><summary>Corrigé type</summary><div class="bqans">' + esc(x.a).replace(/\n/g, '<br>') + '</div></details>';
+    else {
+      var lk = (window.BANQUE_LIENS || {})[x.i];
+      if (lk) {
+        h += '<details class="bqa2"><summary>Plan type tiré de vos cours <span class="small muted">(rapprochement automatique, à vérifier)</span></summary><div class="bqans">';
+        if (lk.s && SUJ[lk.s]) h += '<p><a href="#/sujet/' + lk.s + '"><b>' + esc(SUJ[lk.s].sujet) + '</b></a></p><ol class="bqplan">' + SUJ[lk.s].plan.map(function (p) { return '<li><b>' + esc(p.partie) + '</b><ul>' + p.points.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></li>'; }).join('') + '</ol>';
+        (lk.o || []).forEach(function (id) { if (OUV[id]) h += '<p><b>' + esc(OUV[id].q) + '</b><br>' + esc(OUV[id].reponse) + '</p>'; });
+        h += '</div></details>';
+      }
+      h += '<p class="small muted">Pas de corrigé dans la banque. Pour construire la réponse à partir des cours : ' + (sl.length ? sl.map(function (t) { return '<a href="#/theme/' + t + '">' + esc(THEMES[t].name) + '</a>'; }).join(', ') : '<a href="#/mescours">Cours</a>') + (x.d ? '' : '') + '.</p>';
+    }
+    h += '<div class="bqact"><button class="btn small' + (st === 1 ? ' on' : '') + '" data-st="1">Je sais</button><button class="btn small' + (st === 2 ? ' on' : '') + '" data-st="2">À revoir</button><button class="btn small" data-signal="bq:' + x.i + '" data-titre="Question d’examen ' + x.i + ' (' + esc(x.e) + ')">Signaler</button>' + (x.d ? '<span class="small muted">doublon possible</span>' : '') + '</div></article>';
+    return h;
+  }
+  function bindBqMarks() {
     $$('#bqlist [data-st]').forEach(function (b) {
       b.addEventListener('click', function () {
         var art = b.closest('.bqq'), id = art.dataset.id, v = +b.dataset.st;
-        if (mem.bq[id] === v) delete mem.bq[id]; else mem.bq[id] = v; save();
+        mem.bq = mem.bq || {}; if (mem.bq[id] === v) delete mem.bq[id]; else mem.bq[id] = v; save();
         var s = mem.bq[id]; art.classList.toggle('ok', s === 1); art.classList.toggle('rev', s === 2);
         $$('[data-st]', art).forEach(function (x) { x.classList.toggle('on', s === +x.dataset.st); });
       });
     });
+  }
+
+  /* ================================================================== ENCOURAGEMENTS (contenu/encouragements.json) */
+  var ENC = D.encouragements || {};
+  function encourager(k, n, graine) {
+    var l = ENC[k] || []; if (!l.length) return '';
+    var i = graine === undefined ? Math.floor(Math.random() * l.length) : Math.abs(graine) % l.length;
+    return l[i].replace('{n}', n);
+  }
+  function jourNum() { return Math.floor(parse(today()).getTime() / 864e5); }
+  function joursDeSuite() { // jours consécutifs avec une activité, jusqu'à aujourd'hui (ou hier si rien encore aujourd'hui)
+    var d = today(), n = 0, actif = function (x) { var l = mem.log[x]; return l && Object.keys(l).length; };
+    if (!actif(d)) d = addDays(d, -1);
+    while (actif(d) && n < 999) { n++; d = addDays(d, -1); }
+    return n;
+  }
+  function derniereSeance() { var t = today(), ks = Object.keys(mem.log).filter(function (k) { return k < t && Object.keys(mem.log[k] || {}).length; }).sort(); return ks[ks.length - 1] || ''; }
+  function encouragementDuJour(d, nl) {
+    var g = jourNum();
+    if (mem.examSet && d >= 0 && d <= 14) return encourager('examen_proche', 0, g);
+    if (nl && nl.target && nl.done >= nl.target) return encourager('objectif_atteint', 0, g);
+    var dern = derniereSeance(), aujourdhui = Object.keys(mem.log[today()] || {}).length;
+    if (dern && !aujourdhui && diff(dern, today()) >= 4) return encourager('retour', 0, g);
+    var sr = joursDeSuite(); if (sr >= 3) return encourager('serie', sr, g);
+    return encourager('accueil', 0, g);
+  }
+  function encHtml(txt) { return txt ? '<p class="encourage">' + esc(txt) + '</p>' : ''; }
+  function encScore(ratio) { return encourager(ratio >= .8 ? 'qcm_bien' : ratio >= .5 ? 'qcm_moyen' : 'qcm_difficile'); }
+  var breveT = null;
+  function annonceBreve(txt) { // petit message en bas de l'écran, qui s'efface seul
+    if (!txt) return;
+    var b = $('#breve'); if (!b) { b = document.createElement('div'); b.id = 'breve'; b.className = 'breve'; b.setAttribute('role', 'status'); document.body.appendChild(b); }
+    b.textContent = txt; b.classList.add('on'); clearTimeout(breveT); breveT = setTimeout(function () { b.classList.remove('on'); }, 6000);
+  }
+
+  /* ================================================================== QUE RÉVISER MAINTENANT ? */
+  // Pour chaque thème : fréquence dans la banque (questions de DEMS et de pré-DEMS rattachées au thème) et ce qu'il reste à maîtriser
+  // (fiches non apprises, QCM jamais réussis, questions d'examen marquées « à revoir »). Les thèmes du socle passent d'abord.
+  var SOCLE = 'c1';
+  function bqParTheme() {
+    var o = {}; BQ.forEach(function (x) { if ('DP'.indexOf(x.l) < 0) return; (BSITE[x.t] || []).forEach(function (t) { (o[t] = o[t] || []).push(x); }); });
+    return o;
+  }
+  function etatTheme(t, bqt) {
+    var fs = t.all, appris = fs.filter(function (f) { return (mem.fiches[f] || {}).learned; }).length;
+    var qs = EX_OK ? qcmPool('t:' + t.id) : [], qok = qs.filter(function (id) { return mem.qcm[id] && mem.qcm[id].lastOk === true; }).length;
+    var qko = qs.filter(function (id) { return mem.qcm[id] && mem.qcm[id].lastOk === false; }).length;
+    var bl = bqt || [], bsait = bl.filter(function (x) { return (mem.bq || {})[x.i] === 1; }).length, brev = bl.filter(function (x) { return (mem.bq || {})[x.i] === 2; }).length;
+    var mf = fs.length ? appris / fs.length : 1, mq = qs.length ? qok / qs.length : mf, mb = bl.length ? bsait / bl.length : mf;
+    var maitrise = .5 * mf + .35 * mq + .15 * mb;
+    var suivante = fs.filter(function (f) { return !(mem.fiches[f] || {}).learned; })[0] || '';
+    return { t: t, n: fs.length, appris: appris, nq: qs.length, qok: qok, qko: qko, nb: bl.length, brev: brev, maitrise: maitrise, suivante: suivante };
+  }
+  function pagePriorites() {
+    var bpt = bqParTheme(), max = 1, socle = [], autres = [];
+    Object.keys(bpt).forEach(function (k) { max = Math.max(max, bpt[k].length); });
+    D.cats.forEach(function (c) {
+      c.themes.forEach(function (t) {
+        if (t.id === 'add') return;
+        var e = etatTheme(t, bpt[t.id]);
+        e.prio = (c.id === SOCLE ? 1 : .25 + .75 * (e.nb / max)) * (1 - e.maitrise);
+        (c.id === SOCLE ? socle : autres).push(e);
+      });
+    });
+    autres.sort(function (a, b) { return b.prio - a.prio; });
+    var restantSocle = socle.filter(function (e) { return e.appris < e.n; });
+    var due = dueCards().length, errs = Object.keys(mem.qcm).filter(function (id) { return QCM[id] && mem.qcm[id].lastOk === false; }).length;
+    var h = '<div class="page wide"><h1 class="title">Que réviser maintenant ?</h1>';
+    h += '<p class="lede">Les thèmes sont classés en croisant deux choses : combien de fois ils ont été interrogés aux DEMS et pré-DEMS de la banque, et ce qu’il vous reste à maîtriser (fiches non apprises, QCM pas encore réussis, questions d’examen marquées « à revoir »). Le socle « À apprendre une seule fois » passe en premier tant qu’il n’est pas appris.</p>';
+    var A = [];
+    if (due) A.push('<a class="btn primary" href="#/revision">Réviser ' + plural(due, 'question arrivée', 'questions arrivées') + ' à échéance</a>');
+    var premier = restantSocle[0] || autres.filter(function (e) { return e.suivante; })[0];
+    if (premier && premier.suivante) A.push('<a class="btn' + (A.length ? '' : ' primary') + '" href="' + link(premier.suivante) + '">Apprendre : ' + esc(F[premier.suivante].title) + '</a>');
+    if (errs) A.push('<a class="btn" href="#/qcm?s=erreurs&n=20&go=1">Refaire ' + plural(errs, 'QCM raté', 'QCM ratés') + '</a>');
+    if (A.length) h += '<section class="panel"><div class="eyebrow">Aujourd’hui, en priorité</div><div class="row">' + A.join('') + '</div></section>';
+    if (restantSocle.length) {
+      h += '<h2 class="sec">D’abord le socle : « À apprendre une seule fois »</h2><p class="small muted">Rappels, radiotraceurs, paramètres d’acquisition, indications et éléments communs servent dans tous les chapitres.</p><div class="prio">';
+      restantSocle.forEach(function (e) { h += prioCarte(e, null); });
+      h += '</div>';
+    }
+    h += '<h2 class="sec">Les thèmes, du plus urgent au moins urgent</h2><div class="prio">';
+    autres.slice(0, 12).forEach(function (e) { h += prioCarte(e, bpt[e.t.id]); });
+    h += '</div>';
+    if (autres.length > 12) h += '<details class="panel"><summary>Les ' + (autres.length - 12) + ' autres thèmes</summary><div class="prio">' + autres.slice(12).map(function (e) { return prioCarte(e, bpt[e.t.id]); }).join('') + '</div></details>';
+    if (!EX_OK) h += '<p class="small muted">Les résultats aux QCM seront pris en compte dès le chargement des exercices.</p>';
+    main.innerHTML = h + '</div>';
+  }
+  function prioCarte(e, bl) {
+    var reste = Math.round(100 * (1 - e.maitrise)), bt = Object.keys(BSITE).filter(function (k) { return BSITE[k].indexOf(e.t.id) >= 0; });
+    var P = [e.appris + ' / ' + e.n + ' fiche' + (e.n > 1 ? 's' : '') + ' apprise' + (e.n > 1 ? 's' : '')];
+    if (e.nq) P.push(e.qok + ' / ' + e.nq + ' QCM réussis');
+    if (bl && bl.length) P.push(plural(bl.length, 'question', 'questions') + ' aux DEMS et pré-DEMS');
+    if (e.brev) P.push(e.brev + ' à revoir');
+    var h = '<article class="panel prioc"><h3><a href="#/theme/' + e.t.id + '">' + esc(e.t.name) + '</a></h3><p class="small muted">' + P.join(' · ') + '</p>';
+    h += '<div class="secbar" title="Reste à maîtriser : environ ' + reste + ' %"><i style="width:' + (100 - reste) + '%"></i></div><div class="row">';
+    if (e.suivante) h += '<a class="btn" href="' + link(e.suivante) + '">Fiche suivante</a>';
+    if (e.nq) h += '<a class="btn" href="#/qcm?s=t:' + e.t.id + '&n=20&go=1">20 QCM</a>';
+    if (bt.length && bl && bl.length) h += '<a class="btn" href="#/banque?t=' + encodeURIComponent(bt.join('|')) + '&n=DP">Questions d’examen</a>';
+    return h + '</div></article>';
+  }
+
+  /* ================================================================== ANNALES : une épreuve complète, chronométrée */
+  // Épreuves de la banque datées (libellé avec une année, hors recueils « session non précisée ») ; la durée est choisie par l'étudiant.
+  function annaleCode(e) { return normalize(e).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function annaleNom(e) { return e.replace(/\s*\++\s*/g, ' ').replace(/\s+/g, ' ').trim(); }
+  var ANN = null;
+  function annales() {
+    if (ANN) return ANN;
+    var o = {};
+    BQ.forEach(function (x) {
+      if (!x.e || /non precis/i.test(x.e) || !/(19|20)\d{2}/.test(x.e)) return;
+      var k = annaleCode(x.e), a = o[k] = o[k] || { code: k, nom: annaleNom(x.e), l: x.l, an: (x.e.match(/(19|20)\d{2}/) || [''])[0], qs: [] };
+      a.qs.push(x);
+    });
+    ANN = Object.keys(o).map(function (k) { return o[k]; }).filter(function (a) { return a.qs.length >= 2; }).sort(function (a, b) { return b.an.localeCompare(a.an) || a.nom.localeCompare(b.nom); });
+    return ANN;
+  }
+  function pageAnnales() {
+    var L = annales(), groupes = [['D', 'DEMS'], ['P', 'Pré-DEMS'], ['', 'Autres épreuves (évaluations, contrôles, résidanat)']];
+    mem.annales = mem.annales || {};
+    var h = '<div class="page wide"><h1 class="title">Annales</h1><p class="lede">Composez une épreuve complète d’une année, en temps limité, comme le jour de l’examen : vous écrivez vos réponses, puis vous les comparez au corrigé type quand la banque en contient un, et aux fiches du thème. Seules les épreuves dont l’année est connue figurent ici.</p>';
+    groupes.forEach(function (g) {
+      var sel = L.filter(function (a) { return g[0] ? a.l === g[0] : 'DP'.indexOf(a.l) < 0; }); if (!sel.length) return;
+      h += '<h2 class="sec">' + esc(g[1]) + '</h2><div class="list">' + sel.map(function (a) {
+        var st = mem.annales[a.code], nc = a.qs.filter(function (x) { return x.a; }).length;
+        return '<div class="it"><span></span><div><a class="ttl" href="#/annale/' + a.code + '">' + esc(a.nom) + '</a><div class="small muted">' + plural(a.qs.length, 'question') + ', dont ' + nc + ' avec corrigé type' + (st ? (st.fin ? ' · composée le ' + fdate(st.fin.slice(0, 10)) : ' · en cours') : '') + '</div></div></div>';
+      }).join('') + '</div>';
+    });
+    main.innerHTML = h + '</div>';
+  }
+  var annT = null;
+  function pageAnnale(code) {
+    clearInterval(annT);
+    var a = annales().filter(function (x) { return x.code === code; })[0]; if (!a) { pageAnnales(); return; }
+    mem.annales = mem.annales || {};
+    var st = mem.annales[code];
+    var h = '<div class="page"><div class="crumbs"><a href="#/annales">Annales</a></div><h1 class="title">' + esc(a.nom) + '</h1>';
+    if (!st || (!st.debut && !st.fin)) {
+      var defaut = Math.min(240, Math.max(30, 15 * a.qs.length));
+      h += '<p class="lede">' + plural(a.qs.length, 'question') + '. Fixez la durée de votre épreuve, puis composez sans ouvrir vos fiches. Vos réponses sont enregistrées au fur et à mesure.</p>';
+      h += '<label class="field annd"><b>Durée (en minutes)</b><input class="field-in" type="number" id="annd" min="5" max="600" value="' + defaut + '"></label>';
+      h += '<div class="row"><button class="btn primary" id="anngo">Commencer l’épreuve</button></div>';
+      main.innerHTML = h + '</div>';
+      $('#anngo').addEventListener('click', function () {
+        var m = Math.max(5, Math.min(600, parseInt($('#annd').value, 10) || 60));
+        mem.annales[code] = { debut: Date.now(), duree: m, rep: {} }; save(); route();
+      });
+      return;
+    }
+    if (!st.fin) {
+      h += '<div class="annbar"><span id="annchrono" class="num"></span><button class="btn primary" id="annfin">Terminer et voir la correction</button></div>';
+      h += a.qs.map(function (x, i) {
+        return '<section class="bqq anq"><div class="bqmeta"><b>Question ' + (i + 1) + '</b><span class="small muted">' + esc(BTH[x.t] || x.t) + '</span></div><div class="bqt">' + esc(x.q).replace(/\n/g, '<br>') + '</div>' +
+          (x.m ? '<p class="small muted">Cette question comportait une image, absente de la banque.</p>' : '') +
+          '<label class="field"><b>Votre réponse</b><textarea class="field-in" rows="8" data-anr="' + x.i + '">' + esc((st.rep || {})[x.i] || '') + '</textarea></label></section>';
+      }).join('');
+      main.innerHTML = h + '<div class="row"><button class="btn primary" id="annfin2">Terminer et voir la correction</button></div></div>';
+      $$('[data-anr]').forEach(function (ta) { ta.addEventListener('input', function () { st.rep = st.rep || {}; st.rep[ta.dataset.anr] = ta.value; clearTimeout(ta._t); ta._t = setTimeout(save, 800); }); });
+      var finir = function () { if (!confirm('Terminer l’épreuve et afficher la correction ?')) return; st.fin = new Date().toISOString(); logToday('annale'); save(); clearInterval(annT); route(); window.scrollTo(0, 0); };
+      $('#annfin').addEventListener('click', finir); $('#annfin2').addEventListener('click', finir);
+      var tic = function () {
+        var el = $('#annchrono'); if (!el) { clearInterval(annT); return; }
+        var reste = Math.round((st.debut + st.duree * 60000 - Date.now()) / 1000), neg = reste < 0, r = Math.abs(reste);
+        el.textContent = (neg ? 'Temps dépassé de ' : 'Temps restant : ') + Math.floor(r / 3600) + ' h ' + ('0' + Math.floor(r % 3600 / 60)).slice(-2) + ' min ' + ('0' + r % 60).slice(-2) + ' s';
+        el.classList.toggle('depasse', neg);
+      };
+      tic(); annT = setInterval(tic, 1000);
+      return;
+    }
+    var duree = Math.round((Date.parse(st.fin) - st.debut) / 60000);
+    h += encHtml(encourager('fin_examen_blanc'));
+    h += '<p class="lede">Épreuve composée en ' + plural(duree, 'minute') + ' (durée choisie : ' + st.duree + ' minutes). Comparez chaque réponse au corrigé type quand il existe, puis marquez « Je sais » ou « À revoir » : les questions à revoir remontent dans « Que réviser maintenant ? ».</p>';
+    h += '<div class="row"><button class="btn" id="annre">Recommencer cette épreuve</button><a class="btn" href="#/annales">Autres annales</a></div><div id="bqlist">';
+    h += a.qs.map(function (x) { return '<div class="anrep"><div class="eyebrow">Votre réponse</div><div class="anv">' + (((st.rep || {})[x.i] || '').trim() ? esc(st.rep[x.i]).replace(/\n/g, '<br>') : '<span class="muted">(pas de réponse)</span>') + '</div></div>' + bqItemHtml(x); }).join('');
+    main.innerHTML = h + '</div></div>';
+    bindBqMarks();
+    $('#annre').addEventListener('click', function () { if (!confirm('Effacer vos réponses à cette épreuve et recommencer ?')) return; delete mem.annales[code]; save(); route(); });
+  }
+
+  /* ================================================================== SITE : réglages publics, annonce, signalements, espace responsable */
+  // Réglages publics (collection « reglages » du serveur de comptes) gardés sur l'appareil pour marcher hors ligne.
+  var RKEY = 'revision-dems-reglages';
+  function lireReglages() { try { return JSON.parse(lsGet(RKEY) || 'null') || {}; } catch (e) { return {}; } }
+  function majReglages() {
+    if (!/^https:$/.test(location.protocol) || navigator.onLine === false) return;
+    api('GET', 'collections/reglages/records/reglagesgeneral').then(function (j) {
+      var avant = lsGet(RKEY) || '', r = { examen: j.examen || '', annonce: j.annonce || '', annonceDate: j.annonceDate || '' }, apres = JSON.stringify(r);
+      if (apres === avant) return;
+      lsSet(RKEY, apres);
+      if (mem && !mem.examSet) mem.exam = examDefaut();
+      if (mem && !locked() && parseRoute().name === '') route();
+    }, function () { /* serveur injoignable : on garde la copie locale */ });
+  }
+  function annonceHtml() {
+    var r = lireReglages(); if (!r.annonce || mem.annonceVue === r.annonceDate + ':' + r.annonce.length) return '';
+    return '<section class="panel annonce"><div class="eyebrow">Annonce du responsable du site' + (r.annonceDate ? ' · ' + fdate(r.annonceDate) : '') + '</div><p>' + esc(r.annonce).replace(/\n/g, '<br>') + '</p><button class="linkbtn small" id="annvu">Masquer</button></section>';
+  }
+  function bindAnnonce() {
+    var b = $('#annvu'); if (!b) return;
+    b.addEventListener('click', function () { var r = lireReglages(); mem.annonceVue = r.annonceDate + ':' + (r.annonce || '').length; save(); var s = b.closest('.annonce'); if (s) s.remove(); });
+  }
+  function estResponsable() { return !!(me && me.compte && me.compte.jeton && me.compte.resp); }
+  function majResponsable() {
+    if (!me || !me.compte || !me.compte.jeton || navigator.onLine === false) return;
+    api('GET', 'collections/responsables/records?perPage=1&filter=' + encodeURIComponent("user='" + me.compte.id + "'"), null, me.compte.jeton).then(function (j) {
+      var oui = !!(j.items && j.items.length); if (oui === !!me.compte.resp) return;
+      me.compte.resp = oui; saveProfils(); if (mem && !locked()) renderSide(parseRoute());
+    }, function () { /* hors ligne ou session expirée : on garde l'état connu */ });
+  }
+
+  // Signaler une erreur : envoyée au serveur (avec ou sans compte) ; hors ligne, gardée et envoyée au retour d'internet.
+  var SGKEY = 'revision-dems-signalements-en-attente';
+  function signalerErreur(quoi, adresse, cible) {
+    var sel = ''; try { sel = String(window.getSelection() || '').trim().slice(0, 600); } catch (e) { /* rien */ }
+    var d = document.createElement('div'); d.className = 'modal'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sgtitre');
+    d.innerHTML = '<div class="modal-card"><h2 id="sgtitre">Signaler une erreur</h2><p class="small muted">' + esc(quoi) + '</p>' +
+      '<label class="field"><b>Qu’est-ce qui est faux, et qu’est-ce qui serait juste ?</b><textarea class="field-in" id="sgm" rows="6">' + (sel ? esc('« ' + sel + ' »\n\n') : '') + '</textarea></label>' +
+      '<label class="field"><b>Votre source</b><input class="field-in" id="sgs" placeholder="Recommandation, société savante, année ou traité (facultatif, mais précieux)"></label>' +
+      '<p class="amsg" id="sgmsg" role="status"></p><div class="row"><button class="btn primary" id="sgok">Envoyer</button><button class="btn" id="sgno">Annuler</button></div>' +
+      '<p class="small muted">Le responsable du site lit chaque signalement et corrige en citant la source.' + (me && me.compte ? ' Vous suivrez la réponse dans « Réglages ».' : ' Avec un compte, vous pourriez suivre la réponse.') + '</p></div>';
+    document.body.appendChild(d); $('#sgm').focus();
+    var fermer = function () { d.remove(); };
+    $('#sgno').onclick = fermer;
+    d.addEventListener('click', function (e) { if (e.target === d) fermer(); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
+    $('#sgok').onclick = function () {
+      var m = $('#sgm').value.trim(), s = $('#sgs').value.trim();
+      if (m.length < 5) { $('#sgmsg').textContent = 'Décrivez l’erreur en quelques mots.'; return; }
+      var corps = { cible: String(cible || 'site').slice(0, 120), titre: String(quoi).slice(0, 300), message: (m + (s ? '\n\nSource : ' + s : '')).slice(0, 3000), page: String(adresse || '').slice(0, 400) };
+      $('#sgok').disabled = true; $('#sgmsg').textContent = 'Envoi…';
+      envoyerSignalement(corps).then(function (attente) {
+        d.querySelector('.modal-card').innerHTML = '<h2>Merci</h2><p>' + (attente ? 'Vous êtes hors ligne : le signalement partira tout seul au retour d’internet.' : 'Votre signalement est enregistré. Le responsable du site va le vérifier.') + '</p><div class="row"><button class="btn primary" id="sgfin">Fermer</button></div>';
+        $('#sgfin').onclick = fermer; $('#sgfin').focus();
+      }, function (er) { $('#sgok').disabled = false; $('#sgmsg').textContent = er.message; });
+    };
+  }
+  function posterSignalement(corps) {
+    var c = me && me.compte && me.compte.jeton ? me.compte : null, avec = Object.assign({}, corps);
+    if (c) avec.auteur = c.id;
+    return api('POST', 'collections/signalements/records', avec, c ? c.jeton : '').catch(function (er) {
+      if (c && (er.status === 400 || er.status === 401 || er.status === 403)) return api('POST', 'collections/signalements/records', corps); // session expirée : envoi sans compte
+      throw er;
+    });
+  }
+  function envoyerSignalement(corps) {
+    if (!/^https:$/.test(location.protocol)) return Promise.reject(new Error('Les signalements partent seulement depuis le site en ligne.'));
+    var garder = function () { var l = []; try { l = JSON.parse(lsGet(SGKEY) || '[]'); } catch (e) { l = []; } l.push(corps); lsSet(SGKEY, JSON.stringify(l.slice(-30))); return true; };
+    if (navigator.onLine === false) return Promise.resolve(garder());
+    return posterSignalement(corps).then(function () { return false; }, function (er) { if (er.status === 0) return garder(); throw er; });
+  }
+  function viderSignalements() {
+    var l = []; try { l = JSON.parse(lsGet(SGKEY) || '[]'); } catch (e) { l = []; }
+    if (!l.length || navigator.onLine === false || !/^https:$/.test(location.protocol)) return;
+    var c = l.shift(); lsSet(SGKEY, JSON.stringify(l));
+    posterSignalement(c).then(viderSignalements, function (er) { if (er.status === 0) { l.unshift(c); lsSet(SGKEY, JSON.stringify(l)); } else viderSignalements(); });
+  }
+  window.addEventListener('online', viderSignalements);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-signal]'); if (!b) return;
+    e.preventDefault(); signalerErreur(b.dataset.titre || b.dataset.signal, location.href, b.dataset.signal);
+  });
+  var STATUTS = { '': 'À traiter', en_cours: 'En cours', corrige: 'Corrigé', rejete: 'Rejeté (pas une erreur)' };
+  function mesSignalementsHtml(box) {
+    if (!box || !me || !me.compte || !me.compte.jeton) return;
+    api('GET', 'collections/signalements/records?perPage=30&sort=-created&filter=' + encodeURIComponent("auteur='" + me.compte.id + "'"), null, me.compte.jeton).then(function (j) {
+      var it = j.items || []; if (!it.length) { box.innerHTML = '<p class="small muted">Vous n’avez encore rien signalé.</p>'; return; }
+      box.innerHTML = '<ul class="sigl">' + it.map(function (s) { return '<li><b>' + esc(STATUTS[s.statut || ''] || s.statut) + '</b> · ' + esc(s.titre || s.cible) + ' <span class="small muted">(' + fdate(String(s.created).slice(0, 10)) + ')</span>' + (s.reponse ? '<div class="small">Réponse : ' + esc(s.reponse) + '</div>' : '') + '</li>'; }).join('') + '</ul>';
+    }, function () { box.innerHTML = '<p class="small muted">Vos signalements s’afficheront quand vous serez en ligne.</p>'; });
+  }
+  function cibleHtml(s) {
+    var c = String(s.cible || ''), k = c.split(':')[0], id = c.slice(k.length + 1), h = '';
+    if (k === 'fiche' && F[id]) h = '<a href="#/fiche/' + id + '">Fiche : ' + esc(F[id].title) + '</a>';
+    else if (k === 'qcm' && QCM[id]) h = '<a href="' + link(QCM[id].f) + '">QCM de la fiche « ' + esc(F[QCM[id].f].title) + ' »</a><div class="small muted">' + qt(QCM[id].q) + '</div>';
+    else if (k === 'bq') { var x = BQ.filter(function (q) { return q.i === id; })[0]; h = 'Question d’examen ' + esc(id) + (x ? ' (' + esc(x.e) + ')<div class="small muted">' + esc(x.q.slice(0, 300)) + (x.q.length > 300 ? '…' : '') + '</div>' : ''); }
+    else h = esc(s.titre || c);
+    return h;
+  }
+  function pageResponsable() {
+    var h = '<div class="page wide"><h1 class="title">Espace responsable</h1>';
+    if (!(me && me.compte && me.compte.jeton)) { main.innerHTML = h + '<p class="lede">Connectez-vous à votre compte pour accéder à cet espace.</p></div>'; return; }
+    if (!me.compte.resp) { main.innerHTML = h + '<p class="lede">Cet espace est réservé aux responsables du site. Un responsable peut vous nommer : donnez-lui l’identifiant de votre compte, <code>' + esc(me.compte.id) + '</code>.</p></div>'; majResponsable(); return; }
+    var r = lireReglages(), J = me.compte.jeton;
+    h += '<p class="lede">Vous gardez le site juste et à jour pour les promotions suivantes : traitez les signalements, fixez la date de l’examen, publiez une annonce, et nommez un successeur avant de partir.</p>';
+    h += '<section class="panel"><h2>Signalements</h2><div class="row"><select class="field-in rsel" id="rsf"><option value="ouverts">À traiter et en cours</option><option value="tous">Tous</option></select></div><div id="rsl"><p class="muted">Chargement…</p></div></section>';
+    h += '<section class="panel"><h2>Date officielle de l’examen</h2><p class="small muted">Date proposée à tous les étudiants qui n’ont pas réglé la leur (compte à rebours, plan de révision).</p><div class="row"><input class="field-in rsel" type="date" id="rexam" value="' + esc(r.examen || '') + '"><button class="btn primary" id="rexamok">Enregistrer</button></div><p class="amsg" id="rexammsg" role="status"></p></section>';
+    h += '<section class="panel"><h2>Annonce</h2><p class="small muted">Affichée en haut de la page d’accueil de chaque étudiant, jusqu’à ce qu’il la masque.</p><textarea class="field-in" id="rann" rows="4" maxlength="1500">' + esc(r.annonce || '') + '</textarea><div class="row"><button class="btn primary" id="rannok">Publier</button><button class="btn" id="rannno">Retirer l’annonce</button></div><p class="amsg" id="rannmsg" role="status"></p></section>';
+    h += '<section class="panel"><h2>Responsables</h2><div id="rrl"><p class="muted">Chargement…</p></div><p class="small muted">Pour nommer un responsable : il crée son compte sur le site, puis vous donne l’identifiant affiché dans ses « Réglages ».</p><div class="row"><input class="field-in rsel" id="rrid" placeholder="Identifiant de compte" maxlength="15"><button class="btn" id="rrok">Nommer responsable</button></div><p class="amsg" id="rrmsg" role="status"></p></section>';
+    h += '<section class="panel"><h2>Corriger un contenu</h2><p class="small">Les cours sont dans le dépôt GitHub du site, dossier <code>contenu/</code>. La marche à suivre (corriger, reconstruire, publier) est décrite dans <code>CLAUDE.md</code> et <code>README.md</code>. Chaque correction cite sa source ; un point sans source sûre reste signalé « à vérifier ».</p></section>';
+    main.innerHTML = h + '</div>';
+    var msg = function (id, t) { var e = $('#' + id); if (e) e.textContent = t; };
+    var majReg = function (champs, id, ok) {
+      msg(id, 'Enregistrement…');
+      api('PATCH', 'collections/reglages/records/reglagesgeneral', champs, J).then(function (j) {
+        lsSet(RKEY, JSON.stringify({ examen: j.examen || '', annonce: j.annonce || '', annonceDate: j.annonceDate || '' })); if (mem && !mem.examSet) mem.exam = examDefaut(); msg(id, ok);
+      }, function (er) { msg(id, er.message); });
+    };
+    $('#rexamok').addEventListener('click', function () { majReg({ examen: $('#rexam').value || '' }, 'rexammsg', 'Date enregistrée.'); });
+    $('#rannok').addEventListener('click', function () { var t = $('#rann').value.trim(); if (!t) { msg('rannmsg', 'Écrivez d’abord l’annonce.'); return; } majReg({ annonce: t, annonceDate: today() }, 'rannmsg', 'Annonce publiée.'); });
+    $('#rannno').addEventListener('click', function () { $('#rann').value = ''; majReg({ annonce: '', annonceDate: '' }, 'rannmsg', 'Annonce retirée.'); });
+    var chargerSig = function () {
+      var f = $('#rsf').value === 'tous' ? '' : '&filter=' + encodeURIComponent("statut='' || statut='en_cours'");
+      api('GET', 'collections/signalements/records?perPage=100&sort=-created' + f, null, J).then(function (j) {
+        var it = j.items || [], box = $('#rsl'); if (!box) return;
+        if (!it.length) { box.innerHTML = '<p class="small muted">Aucun signalement ' + ($('#rsf').value === 'tous' ? '' : 'à traiter ') + 'pour le moment.</p>'; return; }
+        box.innerHTML = it.map(function (s) {
+          return '<article class="sig" data-sig="' + esc(s.id) + '"><div class="small muted">' + fdate(String(s.created).slice(0, 10)) + ' · ' + (s.auteur ? 'étudiant avec un compte' : 'sans compte') + (s.page ? ' · <a href="' + esc(s.page.replace(/^https?:\/\/[^#]*/, '')) + '">page signalée</a>' : '') + '</div>' +
+            '<div class="sigc">' + cibleHtml(s) + '</div><div class="sigm">' + esc(s.message).replace(/\n/g, '<br>') + '</div>' +
+            '<div class="grid2"><label class="field"><b>Statut</b><select class="field-in" data-k="statut">' + Object.keys(STATUTS).map(function (k) { return '<option value="' + k + '"' + ((s.statut || '') === k ? ' selected' : '') + '>' + esc(STATUTS[k]) + '</option>'; }).join('') + '</select></label>' +
+            '<label class="field"><b>Réponse (visible par l’auteur)</b><textarea class="field-in" data-k="reponse" rows="2">' + esc(s.reponse || '') + '</textarea></label></div>' +
+            '<div class="row"><button class="btn primary" data-sok>Enregistrer</button><span class="small muted" data-smsg role="status"></span></div></article>';
+        }).join('');
+      }, function (er) { var box = $('#rsl'); if (box) box.innerHTML = '<p class="amsg">' + esc(er.message) + '</p>'; });
+    };
+    $('#rsf').addEventListener('change', chargerSig); chargerSig();
+    $('#rsl').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-sok]'); if (!b) return;
+      var a = b.closest('.sig'), m = $('[data-smsg]', a); m.textContent = 'Enregistrement…';
+      api('PATCH', 'collections/signalements/records/' + a.dataset.sig, { statut: $('[data-k="statut"]', a).value, reponse: $('[data-k="reponse"]', a).value.trim() }, J)
+        .then(function () { m.textContent = 'Enregistré.'; }, function (er) { m.textContent = er.message; });
+    });
+    var chargerResp = function () {
+      api('GET', 'collections/responsables/records?perPage=50&sort=created', null, J).then(function (j) {
+        var it = j.items || [], box = $('#rrl'); if (!box) return;
+        box.innerHTML = '<ul class="sigl">' + it.map(function (x) { var moi = x.user === me.compte.id; return '<li><code>' + esc(x.user) + '</code>' + (moi ? ' (vous)' : '') + ' <span class="small muted">depuis le ' + fdate(String(x.created).slice(0, 10)) + '</span> <button class="linkbtn small" data-rdel="' + esc(x.id) + '" data-moi="' + (moi ? 1 : 0) + '">' + (moi ? 'Me retirer' : 'Retirer') + '</button></li>'; }).join('') + '</ul>';
+        $$('[data-rdel]', box).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var moi = b.dataset.moi === '1';
+            if (moi && it.length < 2) { msg('rrmsg', 'Nommez d’abord un autre responsable : le site ne doit pas rester sans responsable.'); return; }
+            if (!confirm(moi ? 'Vous retirer de la liste des responsables ? Vous perdrez l’accès à cet espace.' : 'Retirer ce responsable ?')) return;
+            api('DELETE', 'collections/responsables/records/' + b.dataset.rdel, null, J).then(function () { if (moi) { me.compte.resp = false; saveProfils(); location.hash = '#/'; } else chargerResp(); }, function (er) { msg('rrmsg', er.message); });
+          });
+        });
+      }, function (er) { var box = $('#rrl'); if (box) box.innerHTML = '<p class="amsg">' + esc(er.message) + '</p>'; });
+    };
+    chargerResp();
+    $('#rrok').addEventListener('click', function () {
+      var id = $('#rrid').value.trim(); if (!/^[a-z0-9]{15}$/.test(id)) { msg('rrmsg', 'Un identifiant de compte compte 15 caractères (lettres minuscules et chiffres).'); return; }
+      msg('rrmsg', 'Enregistrement…');
+      api('POST', 'collections/responsables/records', { user: id }, J).then(function () { $('#rrid').value = ''; msg('rrmsg', 'Responsable nommé.'); chargerResp(); }, function (er) { msg('rrmsg', er.status === 400 ? 'Identifiant inconnu, ou ce compte est déjà responsable.' : er.message); });
+    });
+  }
+
+  /* ================================================================== LEXIQUE DES ABRÉVIATIONS (contenu/lexique.jsonl) */
+  var LEX = D.lexique || [], LEXM = {}, LEXRX = null;
+  LEX.forEach(function (x) { LEXM[x.sigle] = x; });
+  function lexRegex() {
+    if (LEXRX !== null) return LEXRX;
+    if (!LEX.length) return (LEXRX = false);
+    var alt = LEX.map(function (x) { return x.sigle; }).sort(function (a, b) { return b.length - a.length; }).map(function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|');
+    try { LEXRX = new RegExp('(^|[^A-Za-zÀ-ÖØ-öø-ÿ0-9-])(' + alt + ')(?![A-Za-zÀ-ÖØ-öø-ÿ0-9-])', 'g'); } catch (e) { LEXRX = false; }
+    return LEXRX;
+  }
+  // Souligne chaque sigle connu à sa première apparition dans chaque partie (titre de niveau 2) de la fiche.
+  function lexiquer(root) {
+    var rx = lexRegex(); if (!rx || !root || !document.createTreeWalker) return;
+    var horsTexte = /^(A|ABBR|CODE|H1|H2|H3|BUTTON|SUMMARY|SCRIPT|STYLE|TEXTAREA|SELECT|LABEL)$/;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (n.nodeType === 1) return n.nodeName === 'H2' ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+        for (var p = n.parentNode; p && p !== root; p = p.parentNode) if (horsTexte.test(p.nodeName)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var noeuds = []; while (w.nextNode()) noeuds.push(w.currentNode);
+    var vus = {};
+    noeuds.forEach(function (n) {
+      if (n.nodeType === 1) { vus = {}; return; }
+      var t = n.nodeValue, m, last = 0, frag = null;
+      rx.lastIndex = 0;
+      while ((m = rx.exec(t))) {
+        var s = m[2], debut = m.index + m[1].length;
+        if (vus[s] || !LEXM[s]) continue;
+        vus[s] = 1; frag = frag || document.createDocumentFragment();
+        frag.appendChild(document.createTextNode(t.slice(last, debut)));
+        var ab = document.createElement('abbr'); ab.className = 'lex'; ab.tabIndex = 0; ab.textContent = s; ab.title = LEXM[s].sens;
+        frag.appendChild(ab); last = debut + s.length;
+      }
+      if (!frag) return;
+      frag.appendChild(document.createTextNode(t.slice(last))); n.parentNode.replaceChild(frag, n);
+    });
+  }
+  function lexTexte(x) { return x.sigle + ' : ' + x.sens + (x.en ? ' (en anglais : ' + x.en + ')' : ''); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('abbr.lex'); if (!a || !LEXM[a.textContent]) return;
+    annonceBreve(lexTexte(LEXM[a.textContent]));
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !e.target.matches || !e.target.matches('abbr.lex') || !LEXM[e.target.textContent]) return;
+    annonceBreve(lexTexte(LEXM[e.target.textContent]));
+  });
+  function pageLexique(params) {
+    var h = '<div class="page wide"><h1 class="title">Lexique des abréviations</h1><p class="lede">' + plural(LEX.length, 'sigle') + ' employés dans les fiches, avec leur sens. Dans une fiche, touchez un sigle souligné en pointillé pour voir son sens.</p>';
+    h += '<div class="field"><input class="field-in" id="lexq" type="search" placeholder="Chercher un sigle ou un mot : TEMP, fixation, thyroïde…" aria-label="Chercher dans le lexique"></div><div id="lexl"></div></div>';
+    main.innerHTML = h;
+    var rendre = function () {
+      var v = normalize($('#lexq').value.trim()), L = LEX.filter(function (x) { return !v || normalize(x.sigle + ' ' + x.sens + ' ' + (x.en || '')).indexOf(v) >= 0; });
+      $('#lexl').innerHTML = L.length ? '<dl class="lexl">' + L.map(function (x) {
+        var fs = (x.f || []).filter(function (f) { return F[f]; }).slice(0, 4);
+        return '<dt id="lex-' + esc(x.sigle) + '">' + esc(x.sigle) + '</dt><dd>' + esc(x.sens) + (x.en ? ' <span class="muted">(en anglais : ' + esc(x.en) + ')</span>' : '') + (fs.length ? '<div class="small">Dans : ' + fs.map(function (f) { return '<a href="' + link(f) + '">' + esc(F[f].title) + '</a>'; }).join(' · ') + '</div>' : '') + '</dd>';
+      }).join('') + '</dl>' : '<p class="empty">Aucun sigle ne correspond.</p>';
+    };
+    $('#lexq').value = params.q || ''; $('#lexq').addEventListener('input', rendre); rendre();
   }
 
   /* ------------------------------------------------------------------ routeur */
@@ -1817,6 +2243,8 @@
     if (r.name !== 'ouvertes') oq = null;
     if (r.name !== 'cas') cst = null;
     if (r.name !== 'monprogramme') mpEdit = false;
+    if (r.name !== 'annale') clearInterval(annT);
+    if (EXO_ATTENTE[r.name] && !EX_OK) { pageAttenteExercices(); renderSide(r); chargerExercices(); window.scrollTo(0, 0); return; }
     if (r.name !== 'oral') { clearInterval(oralTimer); oralStopRec(); if (oral && !r.params.go) oral = null; }
     switch (r.name) {
       case 'fiche': pageFiche(r.arg, r.params.ancre, r.params); break;
@@ -1844,12 +2272,17 @@
       case 'section': pageSection(r.arg); break;
       case 'sections': pageSections(); break;
       case 'mescours': pageMesCours(); break;
+      case 'priorites': pagePriorites(); break;
+      case 'lexique': pageLexique(r.params); break;
+      case 'responsable': pageResponsable(); break;
+      case 'annales': pageAnnales(); break;
+      case 'annale': pageAnnale(r.arg); break;
       case 'banque': pageBanque(r.params); break;
       case 'donnees': pageData(r.params); break;
       default: pageToday();
     }
     renderSide(r);
-    var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours', banque: 'Questions de DEMS et pré-DEMS' };
+    var titles = { lexique: 'Lexique', responsable: 'Espace responsable', priorites: 'Que réviser maintenant ?', annales: 'Annales', annale: 'Annale', fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours', banque: 'Questions de DEMS et pré-DEMS' };
     document.title = (titles[r.name] ? titles[r.name] + ' – ' : '') + 'Révision d’examen';
     if (r.name !== 'fiche' && r.name !== 'revision' && r.name !== 'chiffres') window.scrollTo(0, 0);
   }
@@ -2110,6 +2543,42 @@
 
   /* ================================================================== CAS CLINIQUES PROGRESSIFS */
   var CAS = {}; (D.cas || []).forEach(function (c) { CAS[c.id] = c; });
+  function indexerExercices() {
+    QCM = {}; QBYF = {}; SUJ = {}; SBYF = {}; OUV = {}; OBYF = {}; CAS = {}; ZB = null; PARUNITE = null;
+    D.qcm.forEach(function (q) { QCM[q.id] = q; (QBYF[q.f] = QBYF[q.f] || []).push(q.id); });
+    D.sujets.forEach(function (s) { SUJ[s.id] = s; (SBYF[s.f] = SBYF[s.f] || []).push(s.id); });
+    D.ouvertes.forEach(function (o) { OUV[o.id] = o; (OBYF[o.f] = OBYF[o.f] || []).push(o.id); });
+    D.cas.forEach(function (c) { CAS[c.id] = c; });
+  }
+  // pages qui attendent les exercices ; pages redessinées à leur arrivée (compteurs, liens)
+  var EXO_ATTENTE = { qcm: 1, examen: 1, sujets: 1, sujet: 1, erreurs: 1, stats: 1, chiffres: 1, ouvertes: 1, cas: 1, defi: 1, oral: 1, programme: 1 };
+  var EXO_REDESSIN = { '': 1, theme: 1, section: 1, banque: 1, donnees: 1, planning: 1, priorites: 1, annales: 1 }, exEchec = false, exEnCours = false;
+  function exercicesArrives() {
+    var X = window.DEMS_EX; if (!X) return;
+    EXO.forEach(function (k) { D[k] = X[k] || []; }); EX_OK = true; indexerExercices();
+    if (!mem || locked()) return;
+    var r = parseRoute();
+    if (EXO_ATTENTE[r.name]) route();
+    else if (EXO_REDESSIN[r.name]) { var y = window.scrollY; route(); window.scrollTo(0, y); }
+    else renderSide(r);
+  }
+  function chargerExercices() {
+    if (EX_OK || exEnCours) return;
+    if (window.DEMS_EX) { exercicesArrives(); return; }
+    exEnCours = true;
+    var s0 = document.querySelector('script[src*="donnees.js"]'), s = document.createElement('script');
+    s.src = ((s0 && s0.getAttribute('src')) || 'fichiers/donnees.js').replace('donnees.js', 'exercices.js'); s.async = true;
+    s.onload = function () { exEnCours = false; exercicesArrives(); };
+    s.onerror = function () { exEnCours = false; s.remove(); exEchec = true; if (mem && !locked() && EXO_ATTENTE[parseRoute().name]) route(); };
+    document.head.appendChild(s);
+  }
+  window.addEventListener('online', function () { if (!EX_OK) { exEchec = false; chargerExercices(); } });
+  function pageAttenteExercices() {
+    main.innerHTML = '<div class="page"><h1 class="title">Un instant…</h1>' + (exEchec
+      ? '<p class="lede">Les exercices n’ont pas pu être chargés. Connectez-vous à internet, puis <button class="linkbtn" id="exre">réessayez</button>. Les cours restent disponibles.</p>'
+      : '<p class="lede">Chargement des exercices (QCM, questions, cas cliniques)…</p><div class="attente" aria-hidden="true"><i></i></div>') + '</div>';
+    var b = $('#exre'); if (b) b.addEventListener('click', function () { exEchec = false; chargerExercices(); route(); });
+  }
   var cst = null; // cas en cours
   function casFor(fids) { return (D.cas || []).filter(function (c) { return c.fids.some(function (f) { return fids.indexOf(f) >= 0; }); }); }
   function themeOfCas(c) { var f = F[c.fids[0]]; return f ? THEMES[f.theme] : null; }
@@ -2705,37 +3174,15 @@
   }
 
   /* ------------------------------------------------------------------ changement d'adresse : dems → examen */
-  var NOUVELLE = 'examen.nucleatlas.org', ANCIENNE = 'dems.nucleatlas.org';
-  function bandeauDemenagement() { // sur l'ancienne adresse : inviter à passer sur la nouvelle
-    if (location.hostname !== ANCIENNE || $('#demgt')) return;
-    var d = document.createElement('div'); d.className = 'toast'; d.id = 'demgt'; d.setAttribute('role', 'status');
-    d.innerHTML = '<span>Le site a une nouvelle adresse : <b>' + NOUVELLE + '</b>. Votre progression y sera reprise automatiquement à la première ouverture. Pensez à réinstaller l’appli depuis la nouvelle adresse.</span><a class="btn primary" href="https://' + NOUVELLE + '/">Y aller</a><button class="btn" id="demno">Plus tard</button>';
-    document.body.appendChild(d); $('#demno').onclick = function () { d.remove(); };
-  }
-  function repriseAncienneAdresse() { // sur la nouvelle adresse : lire, avec accord, la progression gardée par l'ancienne
-    if (location.hostname !== NOUVELLE || lsGet('revision-dems-reprise')) return;
-    var fr = document.createElement('iframe'); fr.hidden = true; fr.src = 'https://' + ANCIENNE + '/transfert.html';
-    function fin() { window.removeEventListener('message', recu); if (fr.parentNode) fr.remove(); }
-    function recu(e) {
-      if (e.origin !== 'https://' + ANCIENNE || !e.data || e.data.type !== 'revision-dems-transfert') return;
-      fin(); var data = e.data.data || {}, keys = Object.keys(data);
-      if (!keys.length) { lsSet('revision-dems-reprise', 'rien'); return; }
-      var ici = !!lsGet(KEY); try { var po = JSON.parse(lsGet(PKEY) || 'null'); ici = ici || !!(po && po.list && po.list.length); } catch (er) { /* rien */ }
-      if (ici && !confirm('Une progression existe déjà sur cette adresse. La remplacer par celle de l’ancienne adresse (' + ANCIENNE + ') ?')) { lsSet('revision-dems-reprise', 'refusee'); return; }
-      keys.forEach(function (k) { lsSet(k, data[k]); }); lsSet('revision-dems-reprise', 'faite'); location.reload();
-    }
-    window.addEventListener('message', recu); setTimeout(fin, 15000); document.body.appendChild(fr);
-  }
-
   /* ------------------------------------------------------------------ démarrage */
   function locked() { return document.body.classList.contains('locked'); }
   var booted = false;
   function boot() {
-    bandeauDemenagement(); repriseAncienneAdresse();
     load(); setTheme(); appliquerPrefs();
     if (!booted) { booted = true; renderPomo(); renderInstall(); }
     route();
     if (me && me.compte) syncTirer();
+    majReglages(); majResponsable(); viderSignalements();
   }
   window.addEventListener('hashchange', function () { if (!locked()) route(); });
   document.addEventListener('click', function (e) {
@@ -2775,6 +3222,7 @@
   });
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { lutRGB = null; if (!locked()) route(); });
   loadProfils();
+  setTimeout(chargerExercices, 300); // exercices : juste après le premier affichage, même sur l'écran de connexion
   if (!canStore) boot(); // stockage bloqué : pas de profils possibles, avertissement sur la page d'accueil
   else if (profils.current && profById(profils.current)) { me = profById(profils.current); boot(); }
   else sonderComptes().then(function () { showAuth(); });
