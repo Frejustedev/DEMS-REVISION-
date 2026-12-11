@@ -38,6 +38,7 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
 2. Le relecteur écrit `travail/decisions-<thème>.json` (format en tête de `outils/appliquer-corrections.js`) : chaque point « à vérifier » et chaque lecture déduite reçoit « corrige », « confirme » ou « a-verifier », avec une source nommée.
 3. `node outils/appliquer-corrections.js travail/decisions-<thème>.json` (contrôle à blanc), puis avec `--appliquer`.
 4. Reconstruire `donnees.js`, nouvelle version, essai local, publication.
+5. Un doute sur un passage d'une fiche (hors valeurs à vérifier et lectures déduites) qui reste « a-verifier » s'inscrit aussi dans `contenu/points-en-suspens.jsonl` (`id`, `f`, `date`, `t`) : le site l'affiche en tête de la fiche et dans l'onglet « Autres points » de « À vérifier ». Une fois le point tranché (correction ou confirmation journalisée), supprimez sa ligne.
 
 ## Remettre en forme une fiche (plan type, tirets)
 Fait pour les 171 fiches le 11/12/2026. Pour une fiche nouvelle ou réécrite :

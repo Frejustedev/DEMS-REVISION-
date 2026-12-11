@@ -398,6 +398,8 @@
     var rr = rereadsDue().filter(function (r) { return r.f === fid; })[0];
     if (rr) h += '<button class="btn" id="breread">Relecture J+' + rr.step + ' faite</button>';
     h += '</div><p class="status planhint" id="planhint" hidden>Récitez chaque partie de tête, puis cliquez sur son titre pour vérifier.</p>';
+    var su = SUSP[fid] || [];
+    if (su.length) h += '<details class="suspens"><summary><b>' + (su.length > 1 ? su.length + ' passages de cette fiche restent en suspens' : 'Un passage de cette fiche reste en suspens') + '</b> : la relecture n’a pas pu ' + (su.length > 1 ? 'les' : 'le') + ' trancher faute de source sûre. Vérifiez-' + (su.length > 1 ? 'les' : 'le') + ' dans un ouvrage de référence. <span class="small">Lire ' + (su.length > 1 ? 'les notes' : 'la note') + '</span></summary>' + su.map(suspHtml).join('') + '</details>';
     h += '<article class="fiche" id="art">' + f.html + '</article>';
     h += '<div class="notes"><label for="notes"><b>Mes notes</b> <span class="muted small">(corrections après vérification, moyens mnémotechniques…)</span></label><textarea id="notes">' + esc(st.notes || '') + '</textarea><div class="row"><button class="btn" id="ndict">Dicter une note</button><span class="status" id="ndst"></span></div></div>';
     h += '<div class="pager">' + (prev ? '<a href="' + link(prev) + '">Précédente : ' + F[prev].th + '</a>' : '<span></span>') + (next ? '<a href="' + link(next) + '" style="text-align:right">Suivante : ' + F[next].th + '</a>' : '') + '</div>';
@@ -590,12 +592,34 @@
   /* ------------------------------------------------------------------ page : à vérifier */
   // Point tranché par la relecture (outils/appliquer-corrections.js) : etat « corrige » ou « confirme », avec résolution et source.
   function tranche(x) { return x.etat === 'corrige' || x.etat === 'confirme'; }
+  function suspHtml(x) {
+    return '<div class="resolu a-verifier"><b>Non tranché' + (x.date ? ' (relecture du ' + fdate(x.date).replace(/\.$/, '') + ')' : '') + ' :</b> ' + esc(x.t) + (x.r ? ' <span class="src">' + esc(x.r) + '</span>' : '') + '</div>';
+  }
+  function verifTabs(tab) {
+    return '<a class="btn' + (tab === 'chks' ? ' on' : '') + '" href="#/a-verifier">Valeurs à vérifier (' + D.chks.length + ')</a><a class="btn' + (tab === 'devs' ? ' on' : '') + '" href="#/a-verifier?onglet=deduites">Lectures déduites (' + D.devs.length + ')</a>' +
+      '<a class="btn' + (tab === 'susp' ? ' on' : '') + '" href="#/a-verifier?onglet=autres">Autres points (' + (D.susp || []).length + ')</a>';
+  }
+  function pageSusp() {
+    var L = D.susp || [], lastTheme = null;
+    var h = '<div class="page"><h1 class="title">À vérifier</h1>';
+    h += '<p class="lede">Passages des fiches que la relecture a mis en doute sans pouvoir trancher, faute de source sûre. Ils restent écrits tels quels dans les fiches, sous un encadré d’avertissement : vérifiez-les dans un ouvrage de référence.</p>';
+    h += '<div class="tabs">' + verifTabs('susp') + '</div>';
+    if (!L.length) h += '<div class="empty">Rien dans cette liste.</div>';
+    h += '<div class="list">';
+    L.forEach(function (x) {
+      var f = F[x.f]; if (!f) return;
+      if (f.theme !== lastTheme) { lastTheme = f.theme; h += '<div class="it" style="background:var(--sunk)"><span></span><b>' + esc(THEMES[f.theme].name) + '</b></div>'; }
+      h += '<div class="it"><span></span><div><a class="ttl" href="#/fiche/' + x.f + '">' + f.th + '</a>' + suspHtml(x) + '</div></div>';
+    });
+    main.innerHTML = h + '</div></div>';
+  }
   function pageVerif(params) {
+    if (params.onglet === 'autres') { pageSusp(); return; }
     var tab = params.onglet === 'deduites' ? 'devs' : 'chks', items = D[tab], hide = params.masquer === '1';
     var open = items.filter(function (x) { return !tranche(x) && !(mem[tab][x.id] || {}).done; }).length, nT = items.filter(tranche).length;
     var h = '<div class="page"><h1 class="title">À vérifier</h1>';
     h += '<p class="lede">' + (tab === 'chks' ? 'Endroits où les cours s’écartaient des valeurs usuelles. Les points tranchés par la relecture indiquent la correction retenue et sa source ; les autres restent à vérifier avec un ouvrage de référence.' : 'Passages des notes d’origine dont la lecture a été déduite du contexte (soulignés en pointillés dans les fiches). Les lectures vérifiées indiquent leur source.') + '</p>';
-    h += '<div class="tabs"><a class="btn' + (tab === 'chks' ? ' on' : '') + '" href="#/a-verifier">Valeurs à vérifier (' + D.chks.length + ')</a><a class="btn' + (tab === 'devs' ? ' on' : '') + '" href="#/a-verifier?onglet=deduites">Lectures déduites (' + D.devs.length + ')</a>' +
+    h += '<div class="tabs">' + verifTabs(tab) +
       '<a class="btn' + (hide ? ' on' : '') + '" href="#/a-verifier?' + (tab === 'devs' ? 'onglet=deduites&' : '') + 'masquer=' + (hide ? '0' : '1') + '">' + (hide ? 'Afficher les éléments traités' : 'Masquer les éléments traités') + '</a></div>';
     h += '<p class="small muted">' + open + ' restant' + (open > 1 ? 's' : '') + ' sur ' + items.length + (nT ? ' ; ' + nT + ' tranché' + (nT > 1 ? 's' : '') + ' par la relecture' : '') + '.</p>';
     if (!items.length) h += '<div class="empty">Rien dans cette liste.</div>';
@@ -748,6 +772,8 @@
   var QCM = {}, QBYF = {}, SUJ = {}, SBYF = {};
   (D.qcm || []).forEach(function (q) { QCM[q.id] = q; (QBYF[q.f] = QBYF[q.f] || []).push(q.id); });
   (D.sujets || []).forEach(function (s) { SUJ[s.id] = s; (SBYF[s.f] = SBYF[s.f] || []).push(s.id); });
+  // Passages mis en doute par la relecture sans source sûre pour trancher (contenu/points-en-suspens.jsonl).
+  var SUSP = {}; (D.susp || []).forEach(function (s) { (SUSP[s.f] = SUSP[s.f] || []).push(s); });
   var LET = ['A', 'B', 'C', 'D', 'E', 'F'];
 
   function learnedFiches() { return ORDER.filter(function (f) { return (mem.fiches[f] || {}).learned; }); }
