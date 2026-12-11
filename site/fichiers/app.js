@@ -1730,7 +1730,7 @@
     MP.pdfs.forEach(function (g) {
       h += '<details class="mcit"><summary>' + esc(g.n) + ' <span class="small muted">' + g.l.length + ' PDF</span></summary><ul class="pdfl one">' + g.l.map(function (p) { return '<li class="mcit"><a target="_blank" href="' + p[1] + '">' + esc(p[0]) + '</a></li>'; }).join('') + '</ul></details>';
     });
-    h += '<h2 class="sec">S’entraîner</h2><div class="row"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/sujets">Sujets rédactionnels</a><a class="btn" href="#/cas">Cas cliniques</a><a class="btn" href="#/qcm">QCM</a><a class="btn" href="#/oral">Oral blanc</a><a class="btn" href="#/chiffres">Chiffres</a></div>';
+    h += '<h2 class="sec">S’entraîner</h2><div class="row"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/sujets">Sujets rédactionnels</a><a class="btn" href="#/cas">Cas cliniques</a><a class="btn" href="#/qcm">QCM</a><a class="btn" href="#/oral">Oral blanc</a><a class="btn" href="#/chiffres">Chiffres</a>' + (LEX.length ? '<a class="btn" href="#/lexique">Lexique des abréviations</a>' : '') + '</div>';
     main.innerHTML = h + '</div>';
     $('#mcq').addEventListener('input', function () {
       var v = normalize(this.value.trim());

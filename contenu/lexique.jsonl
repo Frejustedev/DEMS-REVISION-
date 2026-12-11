@@ -1,0 +1,254 @@
+{"id":"5-HIAA","sigle":"5-HIAA","sens":"acide 5-hydroxy-indol-acétique (acide 5-hydroxyindolacétique)","src":"tne-05","f":["rappels-03","indications-07","communs-02","communs-03","communs-08","tne-05"]}
+{"id":"AADC","sigle":"AADC","sens":"décarboxylase des acides aminés aromatiques","en":"aromatic amino acid decarboxylase","src":"nb-01","f":["rappels-03","traceurs-10","indications-07","tne-05","nb-01"]}
+{"id":"ADK","sigle":"ADK","sens":"adénocarcinome","src":"add-03","f":["traceurs-11","indications-04","indications-08","indications-09","communs-10","poumon-03"]}
+{"id":"ADP","sigle":"ADP","sens":"adénopathie(s)","src":"tep-03","f":["traceurs-11","indications-05","indications-07","indications-08","indications-09","communs-07"]}
+{"id":"AFSD","sigle":"AFSD","sens":"analyse factorielle d'une séquence dynamique","src":"pth-01","f":["traceurs-10","acquisition-01","acquisition-06","acquisition-07","indications-06","pth-01"]}
+{"id":"AG","sigle":"AG","sens":"acides gras (métabolisme myocardique) ; anesthésie générale (chirurgie parathyroïdienne)","src":"indications-03","f":["traceurs-02","traceurs-06","traceurs-10","traceurs-11","acquisition-07","indications-03"]}
+{"id":"AINS","sigle":"AINS","sens":"anti-inflammatoires non stéroïdiens","src":"usage","f":["rappels-01","traceurs-03","traceurs-12","indications-02","communs-03","os-02"]}
+{"id":"AIT","sigle":"AIT","sens":"apical iodide transporter (transporteur apical de l'iodure)","src":"cdt-13","f":["traceurs-02","traceurs-07","traceurs-12","acquisition-10","indications-11","cdt-13"]}
+{"id":"AL","sigle":"AL","sens":"amylose AL (à chaînes légères d'immunoglobulines)","en":"amyloid light chain","src":"coeur-09","f":["traceurs-03","traceurs-06","acquisition-03","indications-03","communs-09","communs-10"]}
+{"id":"ALARA","sigle":"ALARA","sens":"niveau d'exposition le plus bas raisonnablement possible","en":"as low as reasonably achievable","src":"communs-05","f":["acquisition-12","indications-13","communs-01","communs-02","communs-04","communs-05"]}
+{"id":"AMM","sigle":"AMM","sens":"autorisation de mise sur le marché","src":"usage","f":["traceurs-04","traceurs-10","traceurs-11","traceurs-12","indications-02","indications-05"]}
+{"id":"APUD","sigle":"APUD","sens":"amine precursor uptake and decarboxylation (captation et décarboxylation des précurseurs d'amines)","src":"nb-01","f":["rappels-03","traceurs-10","nb-01"]}
+{"id":"AR","sigle":"AR","sens":"activité résiduelle","src":"rein-02","f":["indications-01","communs-09","rein-02","rein-06","rein-07"]}
+{"id":"ASC","sigle":"ASC","sens":"aire sous la courbe","src":"rein-04","f":["rappels-01","traceurs-04","acquisition-05","indications-01","communs-09","rein-04"]}
+{"id":"ATB","sigle":"ATB","sens":"antibiotique(s), antibiothérapie","src":"usage","f":["traceurs-03","traceurs-08","acquisition-05","indications-01","indications-02","communs-02"]}
+{"id":"ATCD","sigle":"ATCD","sens":"antécédents","src":"usage","f":["traceurs-05","traceurs-10","traceurs-12","acquisition-02","acquisition-05","indications-01"]}
+{"id":"ATS","sigle":"ATS","sens":"antithyroïdiens de synthèse","src":"cdt-14","f":["traceurs-02","traceurs-10","traceurs-12","acquisition-07","indications-05","indications-06"]}
+{"id":"ATTR","sigle":"ATTR","sens":"amylose à transthyrétine","en":"transthyretin amyloidosis","src":"coeur-09","f":["rappels-03","traceurs-03","traceurs-06","traceurs-10","acquisition-03","indications-03"]}
+{"id":"BBG","sigle":"BBG","sens":"bloc de branche gauche","src":"usage","f":["acquisition-03","indications-03","communs-09","communs-10","coeur-02","coeur-05"]}
+{"id":"BCE","sigle":"BCE","sens":"balayage corps entier","src":"cdt-11","f":["traceurs-02","traceurs-10","acquisition-02","acquisition-06","cdt-11","tne-05"]}
+{"id":"BDF","sigle":"BDF","sens":"bruit de fond","src":"gamma-02","f":["traceurs-02","traceurs-03","traceurs-04","traceurs-10","traceurs-11","traceurs-12"]}
+{"id":"BDT","sigle":"BDT","sens":"balayage diagnostique (à l'iode radioactif)","src":"indications-05","f":["traceurs-01","traceurs-02","traceurs-10","traceurs-12","acquisition-01","acquisition-06"]}
+{"id":"BEHR","sigle":"BEHR","sens":"basse énergie haute résolution (collimateur)","en":"low energy high resolution (LEHR)","src":"acquisition-09","f":["traceurs-01","traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-06"]}
+{"id":"BOM","sigle":"BOM","sens":"biopsie ostéomédullaire","src":"usage","f":["traceurs-08","traceurs-11","indications-08","communs-08","communs-10","tep-03"]}
+{"id":"BPT","sigle":"BPT","sens":"balayage post-thérapeutique","src":"indications-05","f":["traceurs-01","traceurs-02","traceurs-10","traceurs-12","acquisition-01","acquisition-06"]}
+{"id":"CAC","sigle":"CAC","sens":"score calcique coronaire","en":"coronary artery calcium","src":"coeur-06","f":["indications-03","communs-09","coeur-06"]}
+{"id":"CCM","sigle":"CCM","sens":"chromatographie sur couche mince","src":"os-02","f":["traceurs-02","traceurs-03","traceurs-08","communs-06","os-02"]}
+{"id":"CDA","sigle":"CDA","sens":"couche de demi-atténuation","src":"communs-05","f":["communs-05","mn-01"]}
+{"id":"CDT","sigle":"CDT","sens":"cancer différencié de la thyroïde","src":"communs-08","f":["traceurs-01","traceurs-02","traceurs-10","traceurs-11","traceurs-12","acquisition-01"]}
+{"id":"CGA","sigle":"CGA","sens":"chromogranine A","src":"tne-01","f":["tne-01","tne-03"]}
+{"id":"CgA","sigle":"CgA","sens":"chromogranine A","src":"tne-05","f":["rappels-03","indications-07","tne-05"]}
+{"id":"CHC","sigle":"CHC","sens":"carcinome hépatocellulaire","src":"os-03","f":["traceurs-11","traceurs-12","acquisition-08","acquisition-11","indications-08","indications-09"]}
+{"id":"CI","sigle":"CI","sens":"contre-indication","src":"usage","f":["traceurs-02","traceurs-03","traceurs-05","traceurs-06","traceurs-07","traceurs-08"]}
+{"id":"CID","sigle":"CID","sens":"cystographie isotopique directe","src":"indications-01","f":["indications-01","rein-04","rein-03","rein-05"]}
+{"id":"CII","sigle":"CII","sens":"cystographie isotopique indirecte","src":"indications-01","f":["indications-01","rein-04","rein-03","rein-05"]}
+{"id":"CMH","sigle":"CMH","sens":"cardiomyopathie hypertrophique","src":"coeur-06","f":["traceurs-06","indications-03","communs-09","coeur-06"]}
+{"id":"CMO","sigle":"CMO","sens":"cardiomyopathie obstructive","src":"tne-03","f":["traceurs-06","indications-03","communs-09","coeur-06","tne-03"]}
+{"id":"CMT","sigle":"CMT","sens":"carcinome médullaire (de la thyroïde)","src":"cdt-01","f":["rappels-03","traceurs-04","traceurs-10","traceurs-12","acquisition-01","acquisition-08"]}
+{"id":"CNE","sigle":"CNE","sens":"carcinome neuroendocrine (peu différencié)","src":"tne-01","f":["rappels-03","traceurs-10","indications-07","communs-08","tne-01","tne-05"]}
+{"id":"CP","sigle":"CP","sens":"carcinome papillaire (de la thyroïde)","src":"cdt-01","f":["communs-08","cdt-01","cdt-02","add-12"]}
+{"id":"CPM","sigle":"CPM","sens":"coups par minute","src":"acquisition-09","f":["traceurs-08","acquisition-09","indications-10","communs-09","add-22","dig-04"]}
+{"id":"CPT","sigle":"CPT","sens":"carcinome papillaire (de la thyroïde)","src":"cdt-01","f":["communs-08","cdt-01","cdt-04","add-12","add-16"]}
+{"id":"CPVF","sigle":"CPVF","sens":"carcinome papillaire variante folliculaire","src":"add-12","f":["communs-08","add-12"]}
+{"id":"CQ","sigle":"CQ","sens":"contrôle de qualité","src":"usage","f":["traceurs-01","traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-06"]}
+{"id":"CT","sigle":"CT","sens":"tomodensitométrie, de l'anglais computed tomography (imagerie : SPECT/CT, PET/CT) ; chimiothérapie (traitement)","src":"add-04","f":["traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-06","traceurs-08"]}
+{"id":"CTC","sigle":"CTC","sens":"corticoïdes","src":"os-01","f":["traceurs-12","indications-14","os-01","os-02","os-06","cdt-14"]}
+{"id":"ctDNA","sigle":"ctDNA","sens":"ADN tumoral circulant","en":"circulating tumor DNA","src":"add-01","f":["indications-08","communs-08","add-01"]}
+{"id":"CVT","sigle":"CVT","sens":"carcinome vésiculaire (de la thyroïde)","src":"cdt-01","f":["communs-08","cdt-01","cdt-04","add-16"]}
+{"id":"CZT","sigle":"CZT","sens":"cadmium-zinc-tellure (semi-conducteur des caméras CZT)","src":"coeur-14","f":["traceurs-06","acquisition-01","acquisition-03","indications-03","communs-04","communs-05"]}
+{"id":"DAT","sigle":"DAT","sens":"transporteur de la dopamine","en":"dopamine transporter","src":"traceurs-07","f":["rappels-03","traceurs-07","indications-11","cer-03"]}
+{"id":"DAVD","sigle":"DAVD","sens":"dysplasie arythmogène du ventricule droit","src":"usage","f":["traceurs-10","indications-03","coeur-18"]}
+{"id":"DCL","sigle":"DCL","sens":"démence à corps de Lewy","src":"coeur-11","f":["traceurs-06","traceurs-10","indications-03","communs-09","coeur-11","coeur-18"]}
+{"id":"DFG","sigle":"DFG","sens":"débit de filtration glomérulaire","src":"rein-04","f":["rappels-01","traceurs-01","traceurs-04","traceurs-11","traceurs-12","acquisition-05"]}
+{"id":"DIPO","sigle":"DIPO","sens":"détection isotopique peropératoire","src":"indications-06","f":["rappels-02","traceurs-01","traceurs-03","traceurs-06","traceurs-10","traceurs-11"]}
+{"id":"DLBCL","sigle":"DLBCL","sens":"lymphome diffus à grandes cellules B","en":"diffuse large B-cell lymphoma","src":"add-01","f":["traceurs-08","communs-10","tep-03","add-01"]}
+{"id":"DM","sigle":"DM","sens":"diverticule de Meckel","src":"dig-02","f":["traceurs-02","traceurs-08","indications-10","communs-10","dig-02","ped-01"]}
+{"id":"DMSA","sigle":"DMSA","sens":"acide dimercaptosuccinique","src":"traceurs-04","f":["rappels-01","traceurs-02","traceurs-04","acquisition-01","acquisition-05","acquisition-07"]}
+{"id":"DN","sigle":"DN","sens":"dérivés nitrés","src":"coeur-02","f":["coeur-02","coeur-05","coeur-08"]}
+{"id":"DOPA","sigle":"DOPA","sens":"dihydroxyphénylalanine (18F-DOPA : fluoro-dihydroxyphénylalanine)","src":"tne-05","f":["rappels-03","traceurs-01","traceurs-10","acquisition-01","acquisition-08","indications-07"]}
+{"id":"DOTATATE","sigle":"DOTATATE","sens":"DOTA-Tyr3-octréotate","src":"usage","f":["rappels-03","traceurs-01","riv-02"]}
+{"id":"DOTATOC","sigle":"DOTATOC","sens":"DOTA-Tyr3-octréotide","src":"usage","f":["rappels-03","traceurs-01","traceurs-10","traceurs-12","riv-02"]}
+{"id":"DPD","sigle":"DPD","sens":"2,3-dicarboxypropane-1,1-diphosphonate","src":"inf-01","f":["rappels-02","traceurs-03","acquisition-02","acquisition-03","acquisition-12","indications-02"]}
+{"id":"DTPA","sigle":"DTPA","sens":"diéthylène triamine penta-acétate","src":"lcr-01","f":["rappels-01","traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-07"]}
+{"id":"DV","sigle":"DV","sens":"décubitus ventral","src":"coeur-17","f":["acquisition-03","indications-09","coeur-02","coeur-06","coeur-17","sein-01"]}
+{"id":"EAP","sigle":"EAP","sens":"échographie abdomino-pelvienne (dans cdt-03, « EAP » reprend une abréviation des notes signalée comme non développée)","src":"nb-01","f":["cdt-03","rein-04","rein-05","nb-01"]}
+{"id":"ECD","sigle":"ECD","sens":"éthyl cystéinate dimère (bicisate)","en":"ethyl cysteinate dimer","src":"usage","f":["traceurs-07","acquisition-01","acquisition-10","indications-11","add-22","cer-01"]}
+{"id":"ECG","sigle":"ECG","sens":"électrocardiogramme","src":"usage","f":["traceurs-06","traceurs-11","acquisition-01","acquisition-03","acquisition-08","acquisition-10"]}
+{"id":"ECL","sigle":"ECL","sens":"(cellules) entérochromaffines-like","en":"enterochromaffin-like","src":"tne-05","f":["rappels-03","tne-05"]}
+{"id":"EDTA","sigle":"EDTA","sens":"éthylène diamine tétra-acétate","src":"traceurs-04","f":["rappels-01","traceurs-04","traceurs-07","acquisition-05","pth-01","rein-01"]}
+{"id":"EDTMP","sigle":"EDTMP","sens":"éthylène diamine tétraméthylène phosphonate","src":"traceurs-03","f":["traceurs-01","traceurs-03","acquisition-02","os-02","prostate-01"]}
+{"id":"EE","sigle":"EE","sens":"épreuve d'effort","src":"coeur-17","f":["indications-03","communs-02","communs-03","communs-09","add-08","coeur-01"]}
+{"id":"EETm","sigle":"EETm","sens":"extension extrathyroïdienne microscopique","src":"add-13","f":["indications-05","add-13","add-16"]}
+{"id":"EP","sigle":"EP","sens":"embolie pulmonaire","src":"poumon-01","f":["traceurs-05","acquisition-04","indications-03","indications-04","communs-01","communs-09"]}
+{"id":"EPE","sigle":"EPE","sens":"effet photoélectrique","src":"mn-01","f":["communs-06","gamma-02","mn-01"]}
+{"id":"ERNA","sigle":"ERNA","sens":"angiographie radionucléidique à l'équilibre","en":"equilibrium radionuclide angiography","src":"coeur-15","f":["traceurs-06","traceurs-08","acquisition-01","acquisition-03","acquisition-12","indications-03"]}
+{"id":"FAPI","sigle":"FAPI","sens":"inhibiteur de la protéine d'activation des fibroblastes","en":"fibroblast activation protein inhibitor","src":"usage","f":["traceurs-06","traceurs-10","traceurs-11","indications-08","indications-09","communs-10"]}
+{"id":"FBP","sigle":"FBP","sens":"rétroprojection filtrée","en":"filtered back projection","src":"coeur-06","f":["acquisition-01","acquisition-03","acquisition-06","communs-07","gamma-03","add-06"]}
+{"id":"FC","sigle":"FC","sens":"fréquence cardiaque","src":"usage","f":["traceurs-06","traceurs-12","acquisition-01","acquisition-03","indications-03","communs-02"]}
+{"id":"FDA","sigle":"FDA","sens":"fluorodopamine (18F-FDA) ; Food and Drug Administration (agence américaine, dans « approbation FDA »)","src":"tne-01","f":["indications-09","tne-01"]}
+{"id":"FDG","sigle":"FDG","sens":"fluorodésoxyglucose","en":"fluorodeoxyglucose","src":"usage","f":["rappels-02","rappels-03","traceurs-01","traceurs-02","traceurs-06","traceurs-07"]}
+{"id":"FDR","sigle":"FDR","sens":"facteur(s) de risque","src":"add-14","f":["traceurs-12","indications-03","communs-09","coeur-01","coeur-02","coeur-05"]}
+{"id":"FE","sigle":"FE","sens":"fraction d'éjection (cardiologie) ; fraction d'extraction (traceurs de perfusion) ; femme enceinte (radioprotection)","src":"coeur-03","f":["traceurs-06","acquisition-03","indications-03","communs-09","communs-10","add-22"]}
+{"id":"FES","sigle":"FES","sens":"fluoroestradiol (18F-FES)","src":"usage","f":["traceurs-11","indications-09","communs-03","sein-01","add-21"]}
+{"id":"FEVG","sigle":"FEVG","sens":"fraction d'éjection du ventricule gauche","src":"usage","f":["traceurs-06","acquisition-01","acquisition-03","indications-03","indications-09","communs-09"]}
+{"id":"FF","sigle":"FF","sens":"fraction de filtration (physiologie rénale) ; fracture de fatigue (os)","src":"rappels-01","f":["rappels-01","os-12"]}
+{"id":"FLT","sigle":"FLT","sens":"fluorothymidine (18F-FLT)","src":"usage","f":["traceurs-11","indications-09"]}
+{"id":"FN","sigle":"FN","sens":"faux négatif","src":"traceurs-10","f":["traceurs-02","traceurs-04","traceurs-06","traceurs-08","traceurs-09","traceurs-10"]}
+{"id":"FNS","sigle":"FNS","sens":"formule numération sanguine (équivalent de NFS)","src":"usage","f":["communs-02","os-13","cdt-14","tne-04","dig-01","nb-01"]}
+{"id":"FOV","sigle":"FOV","sens":"champ de vue","en":"field of view","src":"os-02","f":["acquisition-02","indications-02","communs-07","os-02"]}
+{"id":"FP","sigle":"FP","sens":"faux positif (interprétation) ; face postérieure (incidence planaire)","src":"traceurs-04","f":["traceurs-02","traceurs-04","traceurs-06","traceurs-08","traceurs-09","traceurs-10"]}
+{"id":"FRR","sigle":"FRR","sens":"fonction rénale relative","src":"indications-01","f":["rappels-01","traceurs-04","acquisition-05","indications-01","communs-09","rein-04"]}
+{"id":"FT4","sigle":"FT4","sens":"thyroxine libre (T4 libre)","en":"free thyroxine","src":"usage","f":["traceurs-12","indications-05","indications-13","indications-14","communs-09","cdt-02"]}
+{"id":"G-CSF","sigle":"G-CSF","sens":"facteur de stimulation des colonies de granulocytes (facteur de croissance)","en":"granulocyte colony-stimulating factor","src":"usage","f":["traceurs-11","indications-08","communs-03","communs-10"]}
+{"id":"GB","sigle":"GB","sens":"globules blancs","src":"usage","f":["traceurs-12","acquisition-11","indications-14","communs-08","communs-09","tne-04"]}
+{"id":"GMHN","sigle":"GMHN","sens":"goitre multihétéronodulaire","src":"cdt-14","f":["traceurs-12","cdt-14"]}
+{"id":"GMN","sigle":"GMN","sens":"goitre multinodulaire","src":"tne-05","f":["traceurs-12","acquisition-11","indications-05","indications-07","indications-14","communs-04"]}
+{"id":"GMNT","sigle":"GMNT","sens":"goitre multinodulaire toxique","src":"usage","f":["traceurs-02","traceurs-07","traceurs-10","traceurs-12","acquisition-06","acquisition-07"]}
+{"id":"GNS","sigle":"GNS","sens":"ganglion non sentinelle","src":"sein-01","f":["indications-09","sein-01"]}
+{"id":"GR","sigle":"GR","sens":"globules rouges (hématies)","src":"coeur-15","f":["traceurs-01","traceurs-02","traceurs-06","acquisition-01","acquisition-03","acquisition-11"]}
+{"id":"GS","sigle":"GS","sens":"ganglion sentinelle","src":"gg-01","f":["traceurs-08","acquisition-01","indications-09","indications-12","communs-07","communs-08"]}
+{"id":"HAMA","sigle":"HAMA","sens":"anticorps humains anti-souris","en":"human anti-mouse antibodies","src":"indications-14","f":["traceurs-09","traceurs-12","acquisition-10","indications-02","indications-13","indications-14"]}
+{"id":"HAP","sigle":"HAP","sens":"hyperaldostéronisme primaire","src":"ctc-01","f":["indications-06","communs-09","ctc-01"]}
+{"id":"HCG","sigle":"HCG","sens":"hormone chorionique placentaire (hormone chorionique gonadotrope)","en":"human chorionic gonadotropin","src":"cdt-14","f":["traceurs-10","traceurs-12","acquisition-02","acquisition-07","indications-02","indications-03"]}
+{"id":"hCG","sigle":"hCG","sens":"hormone chorionique gonadotrope (dosage de la β-hCG)","en":"human chorionic gonadotropin","src":"usage","f":["ria-01"]}
+{"id":"HDN","sigle":"HDN","sens":"hydronéphrose","src":"rein-05","f":["rein-02","rein-05"]}
+{"id":"HMDP","sigle":"HMDP","sens":"hydroxyméthylène diphosphonate","src":"traceurs-03","f":["rappels-02","traceurs-03","traceurs-06","acquisition-02","acquisition-03","indications-02"]}
+{"id":"HMPAO","sigle":"HMPAO","sens":"hexaméthylpropylène amine oxime (examétazime)","en":"hexamethylpropyleneamine oxime","src":"usage","f":["traceurs-07","traceurs-09","acquisition-01","acquisition-10","indications-11","indications-13"]}
+{"id":"HPN","sigle":"HPN","sens":"hydrocéphalie à pression normale","src":"lcr-01","f":["indications-11","communs-09","lcr-01"]}
+{"id":"HPT","sigle":"HPT","sens":"hyperparathyroïdie","src":"pth-01","f":["rappels-02","traceurs-06","traceurs-10","traceurs-11","acquisition-07","indications-06"]}
+{"id":"HTA","sigle":"HTA","sens":"hypertension artérielle","src":"usage","f":["rappels-01","rappels-03","traceurs-04","traceurs-12","acquisition-01","acquisition-05"]}
+{"id":"HTAP","sigle":"HTAP","sens":"hypertension artérielle pulmonaire","src":"poumon-01","f":["traceurs-05","traceurs-06","acquisition-04","indications-03","indications-04","communs-02"]}
+{"id":"HVA","sigle":"HVA","sens":"acide homovanillique","src":"rappels-03","f":["rappels-03","communs-08","tne-03","nb-01"]}
+{"id":"IDM","sigle":"IDM","sens":"infarctus du myocarde","src":"usage","f":["rappels-03","traceurs-06","acquisition-03","indications-03","communs-07","communs-09"]}
+{"id":"IEC","sigle":"IEC","sens":"inhibiteur de l'enzyme de conversion","src":"usage","f":["rappels-01","rappels-03","traceurs-10","acquisition-01","acquisition-05","acquisition-06"]}
+{"id":"IgG","sigle":"IgG","sens":"immunoglobuline G","src":"usage","f":["traceurs-09","traceurs-12","acquisition-10","indications-02","indications-13","indications-14"]}
+{"id":"IM","sigle":"IM","sens":"index mitotique ; intramusculaire (voie d'administration)","src":"riv-01","f":["traceurs-02","traceurs-12","acquisition-06","indications-05","communs-02","cdt-02"]}
+{"id":"IPP","sigle":"IPP","sens":"inhibiteurs de la pompe à protons","src":"usage","f":["rappels-03","traceurs-08","traceurs-11","traceurs-12","acquisition-09","indications-07"]}
+{"id":"IR","sigle":"IR","sens":"insuffisance rénale","src":"usage","f":["rappels-01","traceurs-03","traceurs-04","acquisition-02","indications-01","indications-02"]}
+{"id":"IRM","sigle":"IRM","sens":"imagerie par résonance magnétique","en":"magnetic resonance imaging (MRI)","src":"usage","f":["rappels-02","rappels-03","traceurs-03","traceurs-04","traceurs-07","traceurs-08"]}
+{"id":"IRMA","sigle":"IRMA","sens":"dosage immunoradiométrique","en":"immunoradiometric assay","src":"ria-01","f":["traceurs-01","traceurs-11","acquisition-06","indications-07","indications-09","communs-06"]}
+{"id":"iTEP","sigle":"iTEP","sens":"TEP précoce ou intermédiaire (TEP intérimaire)","src":"tep-03","f":["communs-08","tep-03"]}
+{"id":"ITG","sigle":"ITG","sens":"interruption thérapeutique de grossesse","src":"communs-01","f":["communs-01","communs-04","communs-05","mn-01"]}
+{"id":"IU","sigle":"IU","sens":"infection urinaire","src":"rein-04","f":["rappels-01","traceurs-04","acquisition-05","indications-01","indications-13","communs-02"]}
+{"id":"JCC","sigle":"JCC","sens":"jonctions chondro-costales","src":"os-10","f":["communs-09","os-10"]}
+{"id":"JPU","sigle":"JPU","sens":"jonction pyélo-urétérale","src":"rappels-01","f":["rappels-01","traceurs-04","indications-01"]}
+{"id":"LBDGC","sigle":"LBDGC","sens":"lymphome B diffus à grandes cellules","src":"usage","f":["traceurs-08","traceurs-11","acquisition-08","indications-08","communs-08","tep-03"]}
+{"id":"LCR","sigle":"LCR","sens":"liquide céphalorachidien (liquide cérébrospinal)","src":"usage","f":["traceurs-01","traceurs-07","acquisition-01","acquisition-08","acquisition-10","indications-11"]}
+{"id":"LEAP","sigle":"LEAP","sens":"basse énergie tout usage (collimateur)","en":"low energy all purpose","src":"acquisition-01","f":["traceurs-06","traceurs-08","acquisition-01","acquisition-03","acquisition-09","coeur-07"]}
+{"id":"LEHR","sigle":"LEHR","sens":"basse énergie haute résolution (collimateur), équivalent anglais de BEHR","en":"low energy high resolution","src":"usage","f":["rappels-03","traceurs-06","traceurs-08","traceurs-10","acquisition-01","acquisition-03"]}
+{"id":"LF","sigle":"LF","sens":"lymphome folliculaire","src":"tep-03","f":["traceurs-08","traceurs-11","indications-08","communs-08","communs-10","tep-03"]}
+{"id":"LH","sigle":"LH","sens":"lymphome de Hodgkin (hématologie) ; hormone lutéinisante (dosages hormonaux, LH-RH)","en":"luteinizing hormone (sens hormonal)","src":"tep-03","f":["traceurs-08","traceurs-11","indications-08","communs-08","communs-10","ria-01"]}
+{"id":"LI","sigle":"LI","sens":"lobo-isthmectomie (thyroïde) ; lobe inférieur (poumon)","src":"add-10","f":["indications-04","add-07","add-10"]}
+{"id":"LNH","sigle":"LNH","sens":"lymphome non hodgkinien","src":"tep-03","f":["traceurs-03","traceurs-05","traceurs-08","traceurs-12","acquisition-08","indications-02"]}
+{"id":"LNR","sigle":"LNR","sens":"lymph node ratio (rapport ganglions envahis / ganglions prélevés)","src":"add-16","f":["communs-08","add-16"]}
+{"id":"LNY","sigle":"LNY","sens":"lymph node yield (nombre total de ganglions prélevés)","src":"add-16","f":["communs-08","add-16"]}
+{"id":"LOR","sigle":"LOR","sens":"ligne de réponse","en":"line of response","src":"add-06","f":["traceurs-01","acquisition-01","acquisition-08","tep-01","add-06"]}
+{"id":"LT4","sigle":"LT4","sens":"lévothyroxine","src":"communs-03","f":["traceurs-02","traceurs-10","traceurs-12","acquisition-06","acquisition-12","indications-05"]}
+{"id":"MAA","sigle":"MAA","sens":"macroagrégats d'albumine (humaine)","en":"macroaggregated albumin","src":"poumon-01","f":["traceurs-01","traceurs-02","traceurs-05","traceurs-08","traceurs-12","acquisition-04"]}
+{"id":"MACIS","sigle":"MACIS","sens":"métastases, âge, complétude de la chirurgie, invasion, taille (size) : score pronostique","src":"cdt-01","f":["communs-08","cdt-01"]}
+{"id":"MAG3","sigle":"MAG3","sens":"mercaptoacétyltriglycine","src":"traceurs-04","f":["rappels-01","traceurs-02","traceurs-04","acquisition-05","acquisition-12","indications-01"]}
+{"id":"MALT","sigle":"MALT","sens":"tissu lymphoïde associé aux muqueuses (lymphome du MALT)","en":"mucosa-associated lymphoid tissue","src":"usage","f":["traceurs-08","traceurs-11","indications-08","communs-08","communs-10","tep-03"]}
+{"id":"MB","sigle":"MB","sens":"maladie de Basedow","src":"riv-02","f":["cdt-14","riv-02"]}
+{"id":"mCRPC","sigle":"mCRPC","sens":"cancer de la prostate métastatique résistant à la castration","en":"metastatic castration-resistant prostate cancer","src":"indications-14","f":["traceurs-11","traceurs-12","indications-14","riv-01","riv-02"]}
+{"id":"MDP","sigle":"MDP","sens":"méthylène diphosphonate","src":"traceurs-03","f":["rappels-02","traceurs-03","traceurs-06","acquisition-02","acquisition-03","acquisition-12"]}
+{"id":"MDR1","sigle":"MDR1","sens":"multidrug resistance (gène de résistance multiple aux médicaments)","src":"sein-01","f":["traceurs-06","indications-09","sein-01"]}
+{"id":"MET","sigle":"MET","sens":"équivalent métabolique","en":"metabolic equivalent of task","src":"usage","f":["communs-09","coeur-05","coeur-17"]}
+{"id":"MIBG","sigle":"MIBG","sens":"méta-iodobenzylguanidine","en":"meta-iodobenzylguanidine","src":"traceurs-10","f":["rappels-02","rappels-03","traceurs-01","traceurs-02","traceurs-03","traceurs-04"]}
+{"id":"mIBG","sigle":"mIBG","sens":"méta-iodo-benzylguanidine","en":"meta-iodobenzylguanidine","src":"coeur-11","f":["rappels-03","traceurs-06","traceurs-10","acquisition-01","acquisition-03","acquisition-06"]}
+{"id":"MIBI","sigle":"MIBI","sens":"méthoxy-isobutyl-isonitrile (sestamibi)","en":"methoxyisobutylisonitrile","src":"traceurs-06","f":["traceurs-02","traceurs-06","traceurs-10","acquisition-01","acquisition-03","acquisition-06"]}
+{"id":"MIRP","sigle":"MIRP","sens":"parathyroïdectomie mini-invasive radioguidée","en":"minimally invasive radioguided parathyroidectomy","src":"indications-06","f":["acquisition-06","acquisition-07","indications-06","pth-01"]}
+{"id":"MJPU","sigle":"MJPU","sens":"malformation (ou maladie) de la jonction pyélo-urétérale","src":"ped-01","f":["indications-01","rein-03","ped-01"]}
+{"id":"MO","sigle":"MO","sens":"moelle osseuse","src":"riv-01","f":["communs-08","communs-10","add-22","tep-02","tep-03","tep-04"]}
+{"id":"MP","sigle":"MP","sens":"maladie de Parkinson","src":"coeur-11","f":["indications-03","indications-11","communs-09","coeur-11"]}
+{"id":"MRP","sigle":"MRP","sens":"médicament radiopharmaceutique","src":"tne-06","f":["traceurs-02","traceurs-04","traceurs-05","traceurs-08","traceurs-10","traceurs-11"]}
+{"id":"MUGA","sigle":"MUGA","sens":"acquisition multi-gated (ventriculographie isotopique à l'équilibre)","en":"multigated acquisition","src":"coeur-15","f":["traceurs-06","traceurs-08","acquisition-01","acquisition-03","acquisition-12","indications-03"]}
+{"id":"NET","sigle":"NET","sens":"transporteur de la noradrénaline","en":"norepinephrine transporter","src":"riv-01","f":["rappels-03","traceurs-06","traceurs-10","traceurs-12","indications-03","indications-07"]}
+{"id":"NFS","sigle":"NFS","sens":"numération formule sanguine","src":"usage","f":["traceurs-10","traceurs-12","acquisition-07","indications-07","indications-14","communs-02"]}
+{"id":"NIFTP","sigle":"NIFTP","sens":"non-invasive follicular thyroid neoplasm with papillary-like nuclear features","src":"cdt-01","f":["indications-05","communs-08","cdt-01","add-12","add-16"]}
+{"id":"NIS","sigle":"NIS","sens":"symporteur Na⁺/I⁻ (sodium/iodure)","en":"sodium/iodide symporter","src":"traceurs-02","f":["traceurs-02","traceurs-07","traceurs-08","traceurs-10","traceurs-11","traceurs-12"]}
+{"id":"NSE","sigle":"NSE","sens":"neuro-énolase spécifique (énolase neurospécifique)","en":"neuron-specific enolase","src":"tne-05","f":["rappels-03","indications-07","communs-08","tne-05","tne-06","nb-01"]}
+{"id":"NT","sigle":"NT","sens":"nodule toxique (irathérapie de l'hyperthyroïdie) ; nodule thyroïdien (cdt-01)","src":"riv-02","f":["traceurs-12","communs-04","cdt-01","cdt-14","riv-02"]}
+{"id":"NTA","sigle":"NTA","sens":"nécrose tubulaire aiguë","src":"rein-06","f":["rappels-01","traceurs-04","indications-01","communs-09","rein-06"]}
+{"id":"OAF","sigle":"OAF","sens":"facteur d'activation des ostéoclastes","en":"osteoclast activating factor","src":"usage","f":["rappels-02","indications-02","os-03"]}
+{"id":"OE","sigle":"OE","sens":"efficacité d'excrétion","en":"output efficiency","src":"rein-02","f":["rappels-01","acquisition-05","acquisition-12","indications-01","communs-09","rein-02"]}
+{"id":"OO","sigle":"OO","sens":"ostéome ostéoïde","src":"os-04","f":["acquisition-02","indications-02","communs-07","os-02","os-04"]}
+{"id":"OPA","sigle":"OPA","sens":"ostéome para-articulaire","src":"os-12","f":["os-02","os-12"]}
+{"id":"ORL","sigle":"ORL","sens":"oto-rhino-laryngologie","src":"usage","f":["traceurs-08","acquisition-09","indications-08","indications-12","communs-10","tep-02"]}
+{"id":"OSEM","sigle":"OSEM","sens":"ordered subsets expectation maximization (reconstruction itérative par sous-ensembles ordonnés)","src":"usage","f":["traceurs-10","traceurs-11","acquisition-01","acquisition-02","acquisition-04","acquisition-07"]}
+{"id":"PAC","sigle":"PAC","sens":"pontage aorto-coronarien","src":"coeur-05","f":["indications-03","coeur-05"]}
+{"id":"PCR","sigle":"PCR","sens":"personne compétente en radioprotection","src":"communs-05","f":["communs-05","mn-01"]}
+{"id":"PDC","sigle":"PDC","sens":"produit(s) de contraste","src":"usage","f":["traceurs-02","traceurs-10","traceurs-12","acquisition-01","acquisition-04","indications-04"]}
+{"id":"PEC","sigle":"PEC","sens":"prise en charge","src":"usage","f":["rappels-01","traceurs-02","traceurs-04","traceurs-10","traceurs-11","traceurs-12"]}
+{"id":"PERCIST","sigle":"PERCIST","sens":"PET Response Criteria In Solid Tumors (critères de réponse métabolique en TEP)","src":"usage","f":["traceurs-11","acquisition-08","indications-04","indications-08","communs-08","poumon-03"]}
+{"id":"PFR","sigle":"PFR","sens":"débit de remplissage maximal","en":"peak filling rate","src":"coeur-15","f":["indications-03","communs-09","coeur-15"]}
+{"id":"PFS","sigle":"PFS","sens":"survie sans progression","en":"progression-free survival","src":"nb-01","f":["tep-03","add-04","nb-01"]}
+{"id":"PGL","sigle":"PGL","sens":"paragangliome","src":"indications-07","f":["traceurs-10","traceurs-12","indications-07","indications-14"]}
+{"id":"PNA","sigle":"PNA","sens":"pyélonéphrite aiguë","src":"usage","f":["rappels-01","traceurs-04","indications-01","indications-13","communs-09","rein-04"]}
+{"id":"PPT","sigle":"PPT","sens":"probabilité pré-test","src":"coeur-01","f":["indications-04","coeur-01","poumon-01","poumon-02"]}
+{"id":"PR","sigle":"PR","sens":"polyarthrite rhumatoïde","src":"os-11","f":["rappels-02","traceurs-03","indications-02","indications-03","indications-14","communs-09"]}
+{"id":"PRC","sigle":"PRC","sens":"pureté radiochimique","src":"traceurs-02","f":["traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-06","traceurs-08"]}
+{"id":"PRN","sigle":"PRN","sens":"pureté radionucléidique","src":"traceurs-02","f":["traceurs-02","traceurs-03","traceurs-04","traceurs-08","communs-06","mn-01"]}
+{"id":"PROMISE","sigle":"PROMISE","sens":"Prostate Cancer Molecular Imaging Standardized Evaluation","src":"prostate-02","f":["traceurs-11","acquisition-08","indications-09","communs-08","prostate-02","add-20"]}
+{"id":"PRRT","sigle":"PRRT","sens":"radiopeptidothérapie (radiothérapie interne vectorisée ciblant les récepteurs peptidiques)","en":"peptide receptor radionuclide therapy","src":"indications-14","f":["rappels-03","traceurs-10","acquisition-08","acquisition-12","indications-07","indications-14"]}
+{"id":"PSA","sigle":"PSA","sens":"antigène prostatique spécifique","en":"prostate-specific antigen","src":"prostate-01","f":["rappels-02","traceurs-03","traceurs-11","traceurs-12","acquisition-02","acquisition-06"]}
+{"id":"PSMA","sigle":"PSMA","sens":"antigène membranaire spécifique de la prostate","en":"prostate-specific membrane antigen","src":"prostate-02","f":["traceurs-01","traceurs-11","traceurs-12","acquisition-01","acquisition-08","acquisition-11"]}
+{"id":"PTH","sigle":"PTH","sens":"parathormone","src":"pth-01","f":["rappels-01","rappels-02","traceurs-03","traceurs-06","traceurs-10","acquisition-06"]}
+{"id":"PTP","sigle":"PTP","sens":"probabilité pré-test","src":"indications-03","f":["indications-03","communs-09","coeur-16"]}
+{"id":"QGS","sigle":"QGS","sens":"Quantitative Gated SPECT (logiciel de traitement de la TEMP synchronisée)","src":"coeur-07","f":["acquisition-03","communs-09","coeur-17","coeur-07"]}
+{"id":"RC","sigle":"RC","sens":"réponse complète (suivi des cancers) ; réserve coronaire (cardiologie)","src":"add-10","f":["communs-08","coeur-17","coeur-14","coeur-19","add-10"]}
+{"id":"RECIP","sigle":"RECIP","sens":"Response Evaluation Criteria In PSMA Imaging","src":"prostate-02","f":["traceurs-11","acquisition-08","indications-09","indications-14","communs-08","prostate-02"]}
+{"id":"RECIST","sigle":"RECIST","sens":"Response Evaluation Criteria In Solid Tumors (critères de réponse morphologique)","src":"usage","f":["traceurs-02","traceurs-12","indications-05","indications-14","communs-08","cdt-05"]}
+{"id":"RGO","sigle":"RGO","sens":"reflux gastro-œsophagien","src":"indications-10","f":["traceurs-02","traceurs-04","traceurs-08","acquisition-01","acquisition-06","acquisition-09"]}
+{"id":"RIA","sigle":"RIA","sens":"radio-immunoanalyse (dosage radio-immunologique)","en":"radioimmunoassay","src":"ria-01","f":["traceurs-01","traceurs-11","indications-13","communs-05","communs-06","communs-10"]}
+{"id":"RIT","sigle":"RIT","sens":"radio-immunothérapie","src":"tep-03","f":["traceurs-12","indications-14","tep-03"]}
+{"id":"RIV","sigle":"RIV","sens":"radiothérapie interne vectorisée","src":"tne-01","f":["rappels-02","rappels-03","traceurs-01","traceurs-02","traceurs-03","traceurs-04"]}
+{"id":"RMC","sigle":"RMC","sens":"réponse métabolique complète","src":"communs-08","f":["indications-08","communs-08","tep-04","add-05"]}
+{"id":"ROI","sigle":"ROI","sens":"région d'intérêt","en":"region of interest","src":"usage","f":["rappels-01","traceurs-06","traceurs-10","acquisition-01","acquisition-02","acquisition-03"]}
+{"id":"RPP","sigle":"RPP","sens":"double produit (fréquence cardiaque × pression artérielle systolique)","en":"rate-pressure product","src":"coeur-05","f":["acquisition-03","indications-03","communs-09","coeur-05"]}
+{"id":"RRP","sigle":"RRP","sens":"règles de radioprotection du patient","src":"acquisition-11","f":["acquisition-11","communs-05","cdt-02","cdt-14","riv-01"]}
+{"id":"RSO","sigle":"RSO","sens":"radiosynoviorthèse","src":"riv-01","f":["traceurs-01","traceurs-12","indications-14","communs-01","communs-02","communs-09"]}
+{"id":"RTE","sigle":"RTE","sens":"radiothérapie externe","src":"add-03","f":["traceurs-02","traceurs-11","traceurs-12","acquisition-08","acquisition-11","indications-05"]}
+{"id":"RVU","sigle":"RVU","sens":"reflux vésico-urétéral","src":"rein-05","f":["rappels-01","traceurs-02","traceurs-04","traceurs-08","acquisition-01","acquisition-05"]}
+{"id":"SAPHO","sigle":"SAPHO","sens":"synovite, acné, pustulose, hyperostose, ostéite","src":"os-11","f":["rappels-02","traceurs-03","indications-02","communs-09","os-02","os-11"]}
+{"id":"SBS","sigle":"SBS","sens":"super bone scan (hyperfixation osseuse diffuse)","src":"os-03","f":["traceurs-12","os-02","os-03","os-10","pth-01","riv-01"]}
+{"id":"SDRC","sigle":"SDRC","sens":"syndrome douloureux régional complexe","src":"os-05","f":["indications-02","os-05"]}
+{"id":"SIRT","sigle":"SIRT","sens":"radioembolisation (radiothérapie interne sélective)","en":"selective internal radiation therapy","src":"indications-14","f":["traceurs-01","traceurs-05","traceurs-12","acquisition-04","acquisition-11","indications-04"]}
+{"id":"SMS","sigle":"SMS","sens":"somatostatine (le plus souvent pour « analogues de la somatostatine »)","src":"tne-01","f":["traceurs-10","traceurs-12","indications-04","indications-07","indications-14","communs-08"]}
+{"id":"SO","sigle":"SO","sens":"scintigraphie osseuse","src":"indications-02","f":["rappels-02","traceurs-02","traceurs-03","traceurs-04","traceurs-08","traceurs-09"]}
+{"id":"SPA","sigle":"SPA","sens":"spondylarthrite ankylosante","src":"os-11","f":["rappels-02","traceurs-03","traceurs-12","indications-02","indications-14","communs-09"]}
+{"id":"SPECT","sigle":"SPECT","sens":"tomographie par émission monophotonique (équivalent anglais de TEMP)","en":"single photon emission computed tomography","src":"usage","f":["traceurs-02","traceurs-03","traceurs-04","traceurs-05","traceurs-06","traceurs-08"]}
+{"id":"SRD","sigle":"SRD","sens":"scintigraphie rénale dynamique","src":"rein-02","f":["rappels-01","traceurs-04","acquisition-01","acquisition-05","acquisition-12","indications-01"]}
+{"id":"SRS","sigle":"SRS","sens":"scintigraphie des récepteurs de la somatostatine (tumeurs neuroendocrines) ; somme des scores segmentaires au repos, summed rest score (perfusion myocardique) ; scintigraphie rénale statique au DMSA (néphrologie)","src":"indications-07","f":["traceurs-04","traceurs-10","acquisition-01","acquisition-07","acquisition-08","indications-04"]}
+{"id":"SSI","sigle":"SSI","sens":"sérum salé isotonique","src":"usage","f":["traceurs-04","traceurs-12","acquisition-11","communs-02","communs-04","add-08"]}
+{"id":"SSS","sigle":"SSS","sens":"somme des scores segmentaires au stress","en":"summed stress score","src":"communs-09","f":["communs-09","coeur-02","coeur-06"]}
+{"id":"SSTR","sigle":"SSTR","sens":"récepteurs de la somatostatine","en":"somatostatin receptors","src":"riv-01","f":["rappels-03","traceurs-04","traceurs-10","traceurs-12","acquisition-08","indications-04"]}
+{"id":"SSTR2","sigle":"SSTR2","sens":"récepteur de la somatostatine de sous-type 2","en":"somatostatin receptor subtype 2","src":"riv-01","f":["rappels-03","traceurs-04","traceurs-10","traceurs-12","indications-07","indications-14"]}
+{"id":"SUL","sigle":"SUL","sens":"SUV normalisé à la masse maigre","en":"standardized uptake value normalized to lean body mass","src":"communs-08","f":["traceurs-08","traceurs-11","acquisition-01","acquisition-08","acquisition-12","indications-08"]}
+{"id":"SUV","sigle":"SUV","sens":"valeur standardisée de la fixation","en":"standardized uptake value","src":"tep-02","f":["rappels-02","rappels-03","traceurs-08","traceurs-10","traceurs-11","traceurs-12"]}
+{"id":"SUVmax","sigle":"SUVmax","sens":"valeur maximale du SUV (pixel le plus actif)","en":"maximum standardized uptake value","src":"communs-08","f":["traceurs-08","traceurs-10","traceurs-11","acquisition-07","acquisition-08","indications-04"]}
+{"id":"SUVpeak","sigle":"SUVpeak","sens":"SUV pic : moyenne d'un petit volume autour du maximum","en":"peak standardized uptake value","src":"communs-08","f":["acquisition-01","indications-08","communs-08","tep-01","tep-04"]}
+{"id":"TA","sigle":"TA","sens":"tension artérielle","src":"usage","f":["traceurs-06","traceurs-10","traceurs-12","acquisition-03","acquisition-05","acquisition-06"]}
+{"id":"TAP","sigle":"TAP","sens":"thoraco-abdomino-pelvien (TDM TAP)","src":"usage","f":["traceurs-08","acquisition-07","indications-05","indications-07","indications-08","indications-09"]}
+{"id":"TCP","sigle":"TCP","sens":"tube contourné proximal","src":"rappels-01","f":["rappels-01","traceurs-04","indications-01","rein-01","inf-01"]}
+{"id":"TDM","sigle":"TDM","sens":"tomodensitométrie","en":"computed tomography (CT)","src":"cdt-11","f":["rappels-01","rappels-02","rappels-03","traceurs-02","traceurs-03","traceurs-04"]}
+{"id":"TEDC","sigle":"TEDC","sens":"tomographie d'émission avec détection de coïncidence","src":"tep-02","f":["traceurs-11","acquisition-08","communs-06","tep-02"]}
+{"id":"TEMP","sigle":"TEMP","sens":"tomographie par émission monophotonique","en":"single photon emission computed tomography (SPECT)","src":"os-02","f":["rappels-01","rappels-02","rappels-03","traceurs-01","traceurs-02","traceurs-03"]}
+{"id":"TEP","sigle":"TEP","sens":"tomographie par émission de positons","en":"positron emission tomography (PET)","src":"tep-01","f":["rappels-02","rappels-03","traceurs-01","traceurs-02","traceurs-03","traceurs-04"]}
+{"id":"TF","sigle":"TF","sens":"taux de fixation","src":"traceurs-10","f":["traceurs-02","traceurs-07","traceurs-10","traceurs-12","acquisition-06","acquisition-07"]}
+{"id":"Tg","sigle":"Tg","sens":"thyroglobuline","src":"usage","f":["traceurs-02","traceurs-10","traceurs-11","traceurs-12","acquisition-06","acquisition-08"]}
+{"id":"TID","sigle":"TID","sens":"dilatation ischémique transitoire","en":"transient ischemic dilation","src":"coeur-07","f":["acquisition-03","indications-03","communs-09","communs-10","coeur-02","coeur-05"]}
+{"id":"TMTV","sigle":"TMTV","sens":"volume métabolique tumoral total","en":"total metabolic tumor volume","src":"add-01","f":["traceurs-08","traceurs-11","acquisition-08","indications-08","communs-08","add-01"]}
+{"id":"TNE","sigle":"TNE","sens":"tumeurs neuroendocrines","src":"tne-05","f":["rappels-03","traceurs-01","traceurs-02","traceurs-04","traceurs-10","traceurs-11"]}
+{"id":"TNM","sigle":"TNM","sens":"tumeur, ganglions (node), métastases : classification TNM","en":"tumor, node, metastasis","src":"usage","f":["traceurs-02","traceurs-12","indications-05","indications-09","indications-12","communs-08"]}
+{"id":"TOF","sigle":"TOF","sens":"temps de vol","en":"time of flight","src":"add-06","f":["acquisition-01","acquisition-08","add-06"]}
+{"id":"TPFR","sigle":"TPFR","sens":"temps jusqu'au pic de remplissage (temps jusqu'au PFR)","en":"time to peak filling rate","src":"coeur-15","f":["indications-03","communs-09","coeur-15"]}
+{"id":"TR","sigle":"TR","sens":"toucher rectal","src":"prostate-01","f":["indications-09","prostate-01","add-20"]}
+{"id":"TSH","sigle":"TSH","sens":"thyréostimuline (hormone thyréotrope)","en":"thyroid-stimulating hormone","src":"usage","f":["rappels-03","traceurs-02","traceurs-10","traceurs-12","acquisition-06","acquisition-08"]}
+{"id":"TSHrh","sigle":"TSHrh","sens":"TSH recombinante humaine (thyrotropine alfa)","en":"recombinant human TSH","src":"usage","f":["traceurs-02","traceurs-11","traceurs-12","acquisition-08","indications-05","indications-08"]}
+{"id":"TSM","sigle":"TSM","sens":"tomoscintigraphie myocardique de perfusion","src":"indications-03","f":["traceurs-02","traceurs-06","acquisition-01","acquisition-03","indications-03","communs-01"]}
+{"id":"TT","sigle":"TT","sens":"thyroïdectomie totale","src":"usage","f":["indications-05","communs-08","cdt-08","cdt-10","cdt-07","add-10"]}
+{"id":"TTM","sigle":"TTM","sens":"temps de transit moyen","src":"rein-02","f":["rappels-01","traceurs-04","acquisition-05","indications-01","communs-09","rein-02"]}
+{"id":"TV","sigle":"TV","sens":"tachycardie ventriculaire","src":"usage","f":["traceurs-06","traceurs-10","traceurs-11","indications-03","communs-09","coeur-05"]}
+{"id":"VD","sigle":"VD","sens":"ventricule droit","src":"usage","f":["traceurs-06","acquisition-03","indications-03","indications-04","communs-09","communs-10"]}
+{"id":"VEMS","sigle":"VEMS","sens":"volume expiratoire maximal par seconde","src":"poumon-03","f":["traceurs-05","acquisition-04","indications-04","communs-07","communs-09","add-08"]}
+{"id":"VG","sigle":"VG","sens":"ventricule gauche","src":"usage","f":["traceurs-06","traceurs-10","acquisition-03","acquisition-07","indications-03","indications-04"]}
+{"id":"VIP","sigle":"VIP","sens":"peptide vasoactif intestinal","en":"vasoactive intestinal peptide","src":"usage","f":["rappels-03","tne-05","tne-03","nb-01"]}
+{"id":"VMA","sigle":"VMA","sens":"acide vanillylmandélique","src":"tne-03","f":["rappels-03","communs-08","tne-03","nb-01"]}
+{"id":"VMAT","sigle":"VMAT","sens":"transporteur vésiculaire des monoamines","en":"vesicular monoamine transporter","src":"usage","f":["rappels-03","traceurs-10","indications-07","tne-05","nb-01"]}
+{"id":"VPN","sigle":"VPN","sens":"valeur prédictive négative","src":"add-03","f":["traceurs-03","traceurs-06","traceurs-08","traceurs-09","traceurs-10","traceurs-11"]}
+{"id":"VPP","sigle":"VPP","sens":"valeur prédictive positive","src":"usage","f":["traceurs-06","traceurs-08","traceurs-10","traceurs-11","indications-03","indications-07"]}
+{"id":"VTD","sigle":"VTD","sens":"volume télédiastolique","src":"usage","f":["traceurs-06","acquisition-03","indications-03","communs-09","coeur-02","coeur-17"]}
+{"id":"VTS","sigle":"VTS","sens":"volume télésystolique","src":"usage","f":["traceurs-06","acquisition-01","acquisition-03","indications-03","communs-09","communs-10"]}
+{"id":"VUP","sigle":"VUP","sens":"valve de l'urètre postérieur","src":"rein-05","f":["rappels-01","acquisition-05","indications-01","rein-03","rein-05"]}
+{"id":"WOR","sigle":"WOR","sens":"clairance cardiaque du traceur (washout rate)","en":"washout rate","src":"coeur-11","f":["traceurs-06","traceurs-10","acquisition-03","acquisition-07","communs-09","coeur-11"]}
