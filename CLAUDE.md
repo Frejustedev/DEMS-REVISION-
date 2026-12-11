@@ -26,7 +26,9 @@ Contenu : ses cours et résumés (fiches, PDF), la banque des questions d'examen
 - `site/` : racine web. `index.html`, `sw.js` (hors ligne), `manifest.webmanifest`, `transfert.html`, `fichiers/`.
   - `fichiers/app.js` : l'application (JavaScript sans framework).
   - `fichiers/donnees.js` : fiches, cartes, phrases à trous, QCM, questions ouvertes, sujets, cas (`window.DEMS`).
-  - `fichiers/monprogramme.js` : programme intensif de 9 jours (`window.MONPROG`) ; dates calculées à partir du premier jour choisi par l'utilisateur.
+  - `fichiers/monprogramme.js` : modèle de programme intensif de 9 jours (`window.MONPROG`), simple point de départ. Chaque profil a son propre programme dans `mem.mprog` (généré à partir de ses thèmes, copié du modèle ou construit à la main, puis modifiable : jours, créneaux, fiches, questions). Les identifiants `s01…` du modèle sont gardés (cases cochées dans `mem.mp`) ; les nouveaux créneaux prennent `u` + 8 caractères. Dates calculées à partir du premier jour choisi (`mem.mpStart`).
+  - Les programmes ciblés de `structure.json` (`programmes`) sont des modèles : ils n'entrent dans le planning d'un profil qu'à la date qu'il choisit (`mem.progDebut`).
+  - Ordre d'apprentissage (`order` de `structure.json`) : celui des catégories de cours (« À apprendre une seule fois », puis les bases physiques, puis les spécialités), chaque complément (`add-…`) placé juste après le thème qu'il complète.
   - `fichiers/sections.js` : sections par thème (`window.MONSEC`).
   - `fichiers/banque.js` : 1 158 questions d'examens (`window.BANQUE`), générée (voir plus bas).
   - `fichiers/pdf/` : cours et fiches en PDF.

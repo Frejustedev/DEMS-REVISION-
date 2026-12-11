@@ -723,3 +723,51 @@ iframe.secpdf { width: 100%; height: 82vh; border: 1px solid var(--line, rgba(12
 .auth-brand b{display:block; line-height:1.15}
 .auth-brand small{display:block; color:var(--red); font-weight:700; font-size:.82rem; margin-top:2px}
 .auth-brand svg.mark{width:38px; height:38px; flex:none}
+
+/* ---------- barre latérale : les cours d'abord ---------- */
+.side .tree{flex:none; padding:0 8px 6px}
+.side .tree > .navhead{margin-top:6px}
+.side .nav{flex:1; border-bottom:0; border-top:1px solid var(--line-2); padding-top:4px}
+
+/* ---------- page Cours ---------- */
+.mccat > summary .mcn{display:inline-grid; place-items:center; min-width:1.6em; height:1.6em; margin-right:4px; border-radius:999px; background:var(--teal-soft); color:var(--teal); font-size:.8rem; font-weight:800}
+
+/* ---------- crédit de conception ---------- */
+.credit{font-size:.82rem; color:var(--muted)}
+.credit a{color:var(--ink-2); font-weight:700; text-decoration:underline; text-underline-offset:3px}
+.credit a:hover{color:var(--teal)}
+.side-credit{padding:0 18px 14px}
+.page-credit{max-width:1060px; margin:56px 0 0; padding-top:14px; border-top:1px solid var(--line-2)}
+.auth{flex-wrap:wrap; align-content:flex-start}
+.auth-credit{flex-basis:100%; text-align:center; margin:18px auto 0}
+
+/* ---------- programme intensif personnel ---------- */
+.mptools{display:flex; flex-wrap:wrap; align-items:flex-end; gap:8px 16px}
+.mptools .field{margin:6px 0}
+.mptools .btn{margin-bottom:6px}
+.mpstart3{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; align-items:start; margin-top:8px}
+.mpstart3 .panel h2{margin:0 0 6px; font-size:1.12rem}
+.mpstart3 details{margin:8px 0}
+.mpstart3 ol{margin:6px 0 0; padding-left:1.4em}
+.mpthemes{display:flex; flex-direction:column; gap:10px; max-height:340px; overflow:auto; padding:10px 12px; border:1px solid var(--line); border-radius:6px; background:var(--sunk)}
+.mpthc{display:flex; flex-wrap:wrap; gap:4px 14px; align-items:center; font-size:.9rem}
+.mpthc b{width:100%; font-size:.8rem; color:var(--red)}
+.mpthc label{display:inline-flex; gap:6px; align-items:center}
+.mpedhead{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px 12px}
+.mpedhead .row{margin:0}
+.mpform .field{margin:8px 0}
+.mpform textarea.field-in{resize:vertical; min-height:3.2em; line-height:1.4}
+.mpform .mpadd{margin-top:8px}
+.mpsegact{margin-top:6px}
+.mpchip{display:inline-flex; align-items:center; gap:2px}
+.mpchip a{text-decoration:none; color:inherit}
+.chipx{border:0; background:none; cursor:pointer; padding:0 2px 0 6px; font-size:1rem; line-height:1; color:var(--muted)}
+.chipx:hover{color:var(--rose)}
+.mpaddday{margin:18px 0}
+.mpaddday h2{margin:0 0 8px; font-size:1.06rem}
+.mpaddday select.field-in{width:auto; max-width:100%}
+.pmod{margin-top:6px}
+.pmod .field-in{width:auto}
+.pdeb{max-width:260px}
+@media (max-width:760px){ .mpform .grid2, .mpform .mpadd{grid-template-columns:1fr} .mpedhead .row .btn, .mpsegact .btn{flex:1 1 auto} }
+.btn:disabled{opacity:.45; cursor:default}

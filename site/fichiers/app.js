@@ -31,6 +31,8 @@
     var m = Object.assign(blank(), o || {});
     if (!m.examSet) m.exam = examDefaut(); // date par défaut tant qu'elle n'a pas été réglée à la main
     ['fiches', 'cards', 'clozes', 'chks', 'devs', 'log', 'qcm', 'sujets'].forEach(function (k) { m[k] = m[k] || {}; }); m.exams = m.exams || [];
+    // programme intensif : un profil qui suivait déjà le modèle de 9 jours (date de départ ou cases s01…) en garde une copie modifiable
+    if (m.mprog === undefined && (m.mpStart || Object.keys(m.mp || {}).some(function (k) { return /^s\d\d$/.test(k); }))) m.mprog = mpModele();
     return m;
   }
   function load() {
@@ -86,7 +88,7 @@
     var e = mem.exam, total = Math.max(21, diff(mem.start, e));
     var p3 = addDays(e, -Math.max(7, Math.round(total * .2))), p2 = addDays(p3, -Math.max(7, Math.round(total * .25)));
     return [
-      { n: 1, name: 'Premier passage', from: mem.start < p2 ? mem.start : today(), to: addDays(p2, -1), what: 'Apprendre toutes les fiches une première fois, gros thèmes d’abord.' },
+      { n: 1, name: 'Premier passage', from: mem.start < p2 ? mem.start : today(), to: addDays(p2, -1), what: 'Apprendre toutes les fiches une première fois, dans l’ordre des cours : « À apprendre une seule fois », puis les bases physiques, puis chaque spécialité.' },
       { n: 2, name: 'Deuxième passage', from: p2, to: addDays(p3, -1), what: 'Repasser vite sur tout, insister sur les fiches ratées, rédiger des plans chronométrés.' },
       { n: 3, name: 'Consolidation', from: p3, to: e, what: 'Encadrés « À retenir », questions et examens blancs. Rien de nouveau.' }
     ];
@@ -169,6 +171,14 @@
 
   /* ------------------------------------------------------------------ rendu général */
   var app = $('#app'), main = $('#main');
+  // crédit de conception, toujours en bas de la page affichée (y compris quand une page se redessine elle-même)
+  var CREDIT = 'Conception : <a href="https://frejusteagboton.info/" target="_blank" rel="noopener">Frejuste Agboton</a>';
+  function creditEnBas() {
+    var c = main.querySelector(':scope > .page-credit'); if (c && main.lastElementChild === c) return;
+    if (!c) { c = document.createElement('footer'); c.className = 'credit page-credit'; c.innerHTML = CREDIT; }
+    main.appendChild(c);
+  }
+  if (window.MutationObserver) new MutationObserver(creditEnBas).observe(main, { childList: true });
   function setTheme() {
     if (mem.theme === 'auto') document.documentElement.removeAttribute('data-theme');
     else document.documentElement.setAttribute('data-theme', mem.theme);
@@ -178,18 +188,18 @@
     var due = dueCards().length, chkOpen = D.chks.filter(function (c) { return !tranche(c) && !(mem.chks[c.id] || {}).done; }).length;
     var errN = Object.keys(mem.qcm).filter(function (id) { return QCM[id] && mem.qcm[id].lastOk === false; }).length;
     var G = function (nom) { return ['', nom, '', 'head']; };
+    // les cours d'abord (arbre #tree, placé au-dessus du menu), puis leurs outils, puis l'organisation des révisions
     var nav = [
-      ['#/', 'Aujourd’hui', ''],
-      G('Programme'),
-      ['#/monprogramme', 'Programme intensif', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
-      ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()]
-    ].concat((function () { var fp = featuredProg(); if (!fp) return []; var i = progDayIdx(fp.p); return [['#/programme/' + fp.p.id, fp.p.court || fp.p.titre, fp.st === 0 ? 'jour ' + (i + 1) + '/' + fp.p.jours.length : fp.st === 1 ? 'bientôt' : 'fini']]; })(), [
-      ['#/planning', 'Planning', ''],
-      G('Cours'),
       ['#/mescours', 'Cours et PDF', ''],
       ['#/carte', 'Cartes mentales', ''],
       ['#/chiffres', 'Chiffres', ''],
       ['#/pdf', 'Fiches en PDF', ''],
+      G('Programme'),
+      ['#/', 'Aujourd’hui', ''],
+      ['#/monprogramme', 'Programme intensif', (function () { var f = mpFlat(); return f.length ? f.filter(function (x) { return mpDone(x.s.id); }).length + '/' + f.length : ''; })()],
+      ['#/sections', 'Sections', (function () { var t = 0, n = 0; (SEC.ordre || []).forEach(function (id) { var d = secDone(id); t += d.tot; n += d.n; }); return t ? n + '/' + t : ''; })()]
+    ].concat((function () { var fp = featuredProg(); if (!fp) return []; var i = progDayIdx(fp.p); return [['#/programme/' + fp.p.id, fp.p.court || fp.p.titre, fp.st === 0 ? 'jour ' + (i + 1) + '/' + fp.p.jours.length : fp.st === 1 ? 'bientôt' : 'fini']]; })(), [
+      ['#/planning', 'Planning', ''],
       G('Questions'),
       ['#/banque', 'Questions de DEMS', ''],
       ['#/revision', 'Réviser les questions', due ? due : ''],
@@ -217,9 +227,12 @@
     var tbd = $('#tabdue'); if (tbd) { tbd.textContent = due ? (due > 99 ? '99+' : due) : ''; tbd.hidden = !due; }
     var cur = route.name === 'fiche' ? route.arg : null;
     var curTheme = cur && F[cur] ? F[cur].theme : (route.name === 'theme' ? route.arg : null);
-    $('#tree').innerHTML = D.cats.map(function (c) {
-      var openC = curTheme && THEMES[curTheme].cat === c.id;
-      return '<details class="cat"' + (openC ? ' open' : '') + '><summary>' + esc(c.name) + '</summary>' +
+    // les catégories restent ouvertes d'une page à l'autre ; au premier affichage, « À apprendre une seule fois » est ouverte
+    var wasOpen = {}; $$('#tree details.cat[open]').forEach(function (x) { wasOpen[x.dataset.cat] = 1; });
+    var first = !$('#tree details');
+    $('#tree').innerHTML = '<div class="navhead">Cours</div>' + D.cats.map(function (c, ci) {
+      var openC = wasOpen[c.id] || (curTheme ? THEMES[curTheme].cat === c.id : first && ci === 0);
+      return '<details class="cat" data-cat="' + c.id + '"' + (openC ? ' open' : '') + '><summary>' + esc(c.name) + '</summary>' +
         c.themes.map(function (t) {
           var inner = t.groups.map(function (g) {
             return (g.name ? '<div class="grp">' + esc(g.name) + '</div>' : '') + g.fiches.map(function (fid) {
@@ -1166,11 +1179,23 @@
   var JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
   function wday(s) { return JOURS[parse(s).getDay()]; }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  // programmes ciblés : les modèles du site n'entrent dans le planning qu'à la date choisie par ce profil (mem.progDebut), plus ceux qu'il a créés
   function progs() {
-    var hid = mem.hiddenProgs || {};
-    return (D.programmes || []).filter(function (p) { return !hid[p.id]; }).concat(mem.progs || []);
+    var hid = mem.hiddenProgs || {}, pd = mem.progDebut || {};
+    return (D.programmes || []).filter(function (p) { return !hid[p.id] && pd[p.id]; }).map(progDate0).concat(mem.progs || []);
   }
-  function progById(id) { var all = (D.programmes || []).concat(mem.progs || []); for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i]; return null; }
+  var progCopies = {};
+  function progDate0(p) { // copie du modèle datée au premier jour choisi (aujourd'hui tant qu'aucun n'est choisi)
+    var d = (mem.progDebut || {})[p.id] || today(), k = p.id + '@' + d;
+    if (!progCopies[k]) progCopies[k] = Object.assign({}, p, { debut: d });
+    return progCopies[k];
+  }
+  function progModele(id) { return (D.programmes || []).some(function (p) { return p.id === id; }); }
+  function progById(id) {
+    for (var i = 0; i < (D.programmes || []).length; i++) if (D.programmes[i].id === id) return progDate0(D.programmes[i]);
+    var u = mem.progs || []; for (var j = 0; j < u.length; j++) if (u[j].id === id) return u[j];
+    return null;
+  }
   function progEnd(p) { return addDays(p.debut, p.jours.length - 1); }
   function progDayIdx(p, t) { var i = diff(p.debut, t || today()); return i >= 0 && i < p.jours.length ? i : -1; }
   function progDate(p, i) { return addDays(p.debut, i); }
@@ -1277,7 +1302,9 @@
     var p = progById(id); if (!p) { main.innerHTML = '<div class="page"><p class="empty">Programme introuvable.</p></div>'; return; }
     var s = progStats(p), t = today(), cur = progDayIdx(p, t);
     var h = '<div class="page wide"><div class="crumbs"><a href="#/planning">Planning</a> / Programmes</div><h1 class="title">' + esc(p.titre) + '</h1>';
-    h += '<p class="lede">' + esc(cap(wday(p.debut))) + ' ' + fdate(p.debut) + ' → ' + wday(progEnd(p)) + ' ' + fdate(progEnd(p)).replace(/\.$/, '') + '. ' + esc(p.intro || '') + '</p>';
+    var modele = progModele(p.id), sched = modele && (mem.progDebut || {})[p.id];
+    h += '<p class="lede">' + (modele && !sched ? 'Modèle : les dates partent d’aujourd’hui tant que vous n’avez pas choisi votre premier jour. ' : '') + esc(cap(wday(p.debut))) + ' ' + fdate(p.debut) + ' → ' + wday(progEnd(p)) + ' ' + fdate(progEnd(p)).replace(/\.$/, '') + '. ' + esc(p.intro || '') + '</p>';
+    if (modele) h += '<label class="field pdeb"><b>Premier jour</b><input class="field-in" type="date" id="pdeb" value="' + esc(sched || '') + '"></label>';
     h += '<div class="kpis"><div><b>' + s.done + '</b><span>/ ' + s.items + ' fiches faites</span></div><div><b>' + s.pages + '</b><span>pages environ</span></div><div><b>' + s.qdone + '</b><span>/ ' + s.qcm + ' QCM faits</span></div><div><b>' + (s.qdone ? Math.round(100 * s.qok / s.qdone) + ' %' : '–') + '</b><span>de réussite</span></div><div><b>' + progSujets(p).length + '</b><span>sujets rédactionnels</span></div></div>';
     h += '<div class="row" style="margin:14px 0 4px"><a class="btn primary" href="#/qcm?s=p:' + p.id + '&n=20&go=1">20 QCM sur tout le programme</a><a class="btn" href="#/examen?s=p:' + p.id + '">Examen blanc du programme</a><a class="btn" href="#/chiffres?portee=p:' + p.id + '&mode=qcm">Chiffres</a><a class="btn" href="#/sujet/' + pickFrom(progSujets(p)) + '">Sujet rédactionnel</a></div>';
     h += '<div class="pgrid">' + p.jours.map(function (j, k) {
@@ -1288,17 +1315,23 @@
     }).join('') + '</div>';
     h += '<p class="small muted">Une fiche est cochée quand vous cliquez sur « J’ai appris cette fiche ». Pour les extraits (une partie d’un chapitre transversal), utilisez le bouton « Extrait fait » en haut de la fiche ouverte depuis ce programme.</p>';
     if ((mem.progs || []).some(function (x) { return x.id === p.id; })) h += '<button class="btn" id="pdel">Supprimer ce programme</button>';
-    else h += '<button class="linkbtn small" id="phide">Masquer ce programme</button>';
+    else if (sched) h += '<button class="linkbtn small" id="punsched">Retirer de mon planning</button>';
+    else h += '<button class="linkbtn small" id="phide">Masquer ce modèle</button>';
     main.innerHTML = h + '</div>';
     var del = $('#pdel'); if (del) del.addEventListener('click', function () { mem.progs = (mem.progs || []).filter(function (x) { return x.id !== p.id; }); save(); location.hash = '#/planning'; });
     var hide = $('#phide'); if (hide) hide.addEventListener('click', function () { mem.hiddenProgs = mem.hiddenProgs || {}; mem.hiddenProgs[p.id] = 1; save(); location.hash = '#/planning'; });
+    var uns = $('#punsched'); if (uns) uns.addEventListener('click', function () { if (mem.progDebut) delete mem.progDebut[p.id]; save(); location.hash = '#/planning'; });
+    var pdb = $('#pdeb'); if (pdb) pdb.addEventListener('change', function () { mem.progDebut = mem.progDebut || {}; if (this.value) mem.progDebut[p.id] = this.value; else delete mem.progDebut[p.id]; save(); route(); });
   }
   // bloc « Programmes » de la page Planning, avec création d'un programme par thèmes
   function progPlanningHtml() {
     var h = '<h2 class="sec">Programmes ciblés</h2><p class="small muted">Un thème sur quelques jours (un week-end, par exemple) : fiches réparties par jour, QCM, questions, chiffres et sujets limités à ce thème, examen blanc le dernier jour.</p>';
     var list = progs();
     if (list.length) h += '<div class="list">' + list.map(function (p) { var s = progStats(p); return '<div class="it"><span></span><div><a class="ttl" href="#/programme/' + p.id + '">' + esc(p.titre) + '</a><div class="small muted">' + cap(wday(p.debut)) + ' ' + fdate(p.debut) + ' → ' + wday(progEnd(p)) + ' ' + fdate(progEnd(p)) + ', ' + s.done + ' / ' + s.items + ' fiches faites, ' + s.qcm + ' QCM</div></div></div>'; }).join('') + '</div>';
-    var hidden = (D.programmes || []).filter(function (p) { return (mem.hiddenProgs || {})[p.id]; });
+    var pd = mem.progDebut || {}, hid = mem.hiddenProgs || {};
+    var modeles = (D.programmes || []).filter(function (p) { return !pd[p.id] && !hid[p.id]; });
+    if (modeles.length) h += '<h3>Modèles prêts à l’emploi</h3><p class="small muted">Choisissez le premier jour pour ajouter un modèle à votre planning.</p><div class="list">' + modeles.map(function (p) { return '<div class="it"><span></span><div><a class="ttl" href="#/programme/' + p.id + '">' + esc(p.titre) + '</a><div class="small muted">' + p.jours.length + ' jour' + (p.jours.length > 1 ? 's' : '') + '. ' + esc(p.intro || '') + '</div><div class="row pmod"><input class="field-in" type="date" data-pdate="' + p.id + '" value="' + addDays(today(), 1) + '" aria-label="Premier jour de « ' + esc(p.titre) + ' »"><button type="button" class="btn" data-pgo="' + p.id + '">Ajouter à mon planning</button></div></div></div>'; }).join('') + '</div>';
+    var hidden = (D.programmes || []).filter(function (p) { return hid[p.id]; });
     if (hidden.length) h += '<p class="small"><button class="linkbtn" id="punhide">Réafficher les programmes masqués (' + hidden.length + ')</button></p>';
     h += '<details class="panel pnew"><summary><b>Créer un programme</b></summary><div class="grid2" style="margin-top:12px">' +
       '<label class="field"><b>Nom</b><input class="field-in" id="pn-name" placeholder="Week-end cœur"></label>' +
@@ -1311,6 +1344,7 @@
   }
   function bindProgPlanning() {
     var un = $('#punhide'); if (un) un.addEventListener('click', function () { mem.hiddenProgs = {}; save(); route(); });
+    $$('[data-pgo]').forEach(function (b) { b.addEventListener('click', function () { var v = $('[data-pdate="' + b.dataset.pgo + '"]').value; if (!v) return; mem.progDebut = mem.progDebut || {}; mem.progDebut[b.dataset.pgo] = v; save(); route(); }); });
     var go = $('#pn-go'); if (!go) return;
     go.addEventListener('click', function () {
       var themes = $$('.pthemes input:checked').map(function (x) { return x.value; }), n = +$('#pn-days').value, start = $('#pn-start').value, name = $('#pn-name').value.trim();
@@ -1363,55 +1397,215 @@
   var BTH = { 'Coeur/Cardiologie': 'Cardiologie', 'Thyroide': 'Thyroïde', 'Therapie (Iode131 etc)': 'Thérapie (iode 131…)', 'Uro-nephrologie/Rein': 'Rein et urologie', 'Os': 'Os', 'Autre': 'Autres sujets', 'Parathyroide (PTH)': 'Parathyroïdes', 'Infectieux': 'Infection', 'Cerveau/Neurologie': 'Cerveau', 'Poumon/Pneumologie': 'Poumon', 'TNE (tumeurs neuroendocrines)': 'Tumeurs neuroendocrines', 'Octreoscan': 'Octréoscan', 'Prostate': 'Prostate', 'TEP': 'TEP', 'Pediatrie': 'Pédiatrie', 'MIBG': 'MIBG', 'Physique et instrumentation': 'Physique et instrumentation', 'RIV (Radio-Immuno-Vectorisation)': 'RIV', 'Neuroblastome': 'Neuroblastome', 'Oncologie': 'Oncologie', 'Digestif/Hepato-biliaire': 'Digestif', 'Gynecologie': 'Gynécologie', 'Hematologie': 'Hématologie', 'Surrenale': 'Surrénale', 'Radioprotection': 'Radioprotection' };
   var BSITE = { 'Coeur/Cardiologie': ['coeur'], 'Thyroide': ['cdt'], 'Therapie (Iode131 etc)': ['cdt', 'riv'], 'Uro-nephrologie/Rein': ['rein'], 'Os': ['os'], 'Parathyroide (PTH)': ['pth'], 'Infectieux': ['inf'], 'Cerveau/Neurologie': ['cer', 'lcr'], 'Poumon/Pneumologie': ['poumon'], 'TNE (tumeurs neuroendocrines)': ['tne'], 'Octreoscan': ['tne'], 'Prostate': ['prostate'], 'TEP': ['tep'], 'Pediatrie': ['ped'], 'MIBG': ['tne'], 'Physique et instrumentation': ['gamma'], 'RIV (Radio-Immuno-Vectorisation)': ['riv'], 'Neuroblastome': ['nb'], 'Digestif/Hepato-biliaire': ['dig'], 'Surrenale': ['ctc'] };
   var BLEV = { D: 'DEMS', P: 'Pré-DEMS', C: 'Contrôle pré-thèse', R: 'Résidanat', A: 'Autre épreuve' };
-  function mpDates() { // jours du programme calculés à partir de la date de départ choisie (mem.mpStart)
-    MP.jours.forEach(function (j, i) { j.d = mem.mpStart ? addDays(mem.mpStart, i) : ''; j.lab = 'Jour ' + (i + 1) + (j.d ? ' · ' + fdate(j.d) : ''); });
+  /* Programme intensif : chaque profil construit le sien, enregistré dans mem.mprog = { jours: [{ segs: [créneau…] }] }.
+     Un créneau : { id, h, t, ch: [], q: [], f: [], th: [], pdf: [[libellé, lien]], lk: [[libellé, #/…]], bt: [thèmes de la banque], dom }.
+     Le modèle de 9 jours (monprogramme.js) n'est qu'un point de départ : il est copié dans le profil, puis modifiable.
+     Les identifiants s01… du modèle sont gardés (cases déjà cochées) ; les nouveaux créneaux prennent « u » + 8 caractères. */
+  var MPH = ['8 h – 12 h', '14 h – 18 h', '20 h – 00 h'], mpEdit = false, mpFicheOpts = null;
+  function mpJours() { return (mem.mprog && mem.mprog.jours) || []; }
+  function mpDays() { // jours datés à partir du premier jour choisi (mem.mpStart), sans écrire les dates dans le profil
+    return mpJours().map(function (j, i) { var d = mem.mpStart ? addDays(mem.mpStart, i) : ''; return { i: i, d: d, lab: 'Jour ' + (i + 1) + (d ? ' · ' + cap(wday(d)) + ' ' + fdate(d) : ''), segs: j.segs || [] }; });
   }
-  function mpFlat() { var o = []; MP.jours.forEach(function (j) { j.segs.forEach(function (s) { o.push({ j: j, s: s }); }); }); return o; }
+  function mpModele() { return { jours: JSON.parse(JSON.stringify((window.MONPROG || { jours: [] }).jours)).map(function (j) { return { segs: j.segs }; }) }; }
+  function mpSegVide(k) { return { id: 'u' + rndHex(4), h: MPH[k] || '', t: '', ch: [], q: [], f: [], th: [], pdf: [], lk: [], bt: [] }; }
+  function mpFlat() { var o = []; mpDays().forEach(function (j) { j.segs.forEach(function (s) { o.push({ j: j, s: s }); }); }); return o; }
   function mpDone(id) { return !!(mem.mp || {})[id]; }
   function mpNow() {
-    mpDates(); var t = today(), hr = new Date().getHours(), fl = mpFlat(), best = null;
-    fl.forEach(function (x) { if (x.j.d !== t) return; var st = parseInt(x.s.h, 10); if (st <= hr || !best) best = x; });
+    var t = today(), hr = new Date().getHours(), best = null;
+    mpFlat().forEach(function (x) { if (x.j.d !== t) return; var st = parseInt(x.s.h, 10); if (st <= hr || !best) best = x; });
     return best;
   }
+  function mpBt(themes) { // thèmes de la banque de questions qui correspondent à des thèmes du site
+    return Object.keys(BSITE).filter(function (k) { return BSITE[k].some(function (t) { return themes.indexOf(t) >= 0; }); });
+  }
+  function mpSegThemes(s) { var o = (s.th || []).slice(); (s.f || []).forEach(function (f) { var t = F[f] && F[f].theme; if (t && t !== 'add' && o.indexOf(t) < 0) o.push(t); }); return o; }
   function bqCount(themes, lv) { var n = 0; BQ.forEach(function (q) { if (themes.indexOf(q.t) >= 0 && (lv ? lv.indexOf(q.l) >= 0 : true)) n++; }); return n; }
   function mpSegHtml(x, now) {
-    var s = x.s, done = mpDone(s.id), h = '';
-    h += '<article class="mpseg' + (now ? ' now' : '') + (done ? ' done' : '') + '" id="mp-' + s.id + '" style="--dc:' + (DOMC[s.dom] || '#6b7280') + '">';
-    h += '<div class="mphead"><label class="mpck"><input type="checkbox" data-mp="' + s.id + '"' + (done ? ' checked' : '') + '><span>Fait</span></label><span class="mphour num">' + esc(s.h) + '</span><h3>' + esc(s.t) + '</h3>' + (now ? '<span class="mpnow">en ce moment</span>' : '') + '</div>';
-    h += '<div class="mpcols"><div><h4>Chapitres à faire</h4><ul>' + s.ch.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
-    h += '<div><h4>Vous devez savoir répondre à</h4><ul>' + s.q.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div></div>';
+    var s = x.s, done = mpDone(s.id), h = '', ch = s.ch || [], q = s.q || [];
+    h += '<article class="mpseg' + (now ? ' now' : '') + (done ? ' done' : '') + '" id="mp-' + esc(s.id) + '" style="--dc:' + (DOMC[s.dom] || '#6b7280') + '">';
+    h += '<div class="mphead"><label class="mpck"><input type="checkbox" data-mp="' + esc(s.id) + '"' + (done ? ' checked' : '') + '><span>Fait</span></label><span class="mphour num">' + esc(s.h || '') + '</span><h3>' + esc(s.t || 'Créneau sans titre') + '</h3>' + (now ? '<span class="mpnow">en ce moment</span>' : '') + '</div>';
+    if (ch.length || q.length) {
+      h += '<div class="mpcols">';
+      if (ch.length) h += '<div><h4>Chapitres à faire</h4><ul>' + ch.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
+      if (q.length) h += '<div><h4>Vous devez savoir répondre à</h4><ul>' + q.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
+      h += '</div>';
+    }
     var L = [];
     (s.f || []).forEach(function (f) { if (F[f]) L.push('<a class="chip" href="#/fiche/' + f + '">' + esc(F[f].th) + '</a>'); });
     (s.th || []).forEach(function (t) { if (THEMES[t]) L.push('<a class="chip" href="#/theme/' + t + '">Thème : ' + esc(THEMES[t].name) + '</a>'); });
-    (s.pdf || []).forEach(function (p) { L.push('<a class="chip pdf" target="_blank" href="' + p[1] + '">PDF · ' + esc(p[0]) + '</a>'); });
-    (s.lk || []).forEach(function (p) { L.push('<a class="chip" href="' + p[1] + '">' + esc(p[0]) + '</a>'); });
+    (s.pdf || []).forEach(function (p) { L.push('<a class="chip pdf" target="_blank" rel="noopener" href="' + esc(p[1]) + '">PDF · ' + esc(p[0]) + '</a>'); });
+    (s.lk || []).forEach(function (p) { if (/^#\//.test(p[1])) L.push('<a class="chip" href="' + esc(p[1]) + '">' + esc(p[0]) + '</a>'); });
     var bt = (s.bt || []);
     if (bt.length) { var n = bqCount(bt, 'DP'); L.push('<a class="chip bq" href="#/banque?t=' + encodeURIComponent(bt.join('|')) + '">Questions de DEMS et pré-DEMS · ' + n + '</a>'); }
     if (L.length) h += '<div class="mplinks"><span class="small muted">Pour réviser :</span> ' + L.join('') + '</div>';
     return h + '</article>';
   }
-  function pageMonProgramme() {
-    mpDates(); var fl = mpFlat(), nd = fl.filter(function (x) { return mpDone(x.s.id); }).length, nw = mpNow(), t = today();
-    var h = '<div class="page wide"><h1 class="title">Programme intensif</h1>';
-    h += '<p class="lede">Un programme type de ' + MP.jours.length + ' jours pour la dernière ligne droite, thème par thème : trois créneaux par jour (8 h – 12 h, 14 h – 18 h, 20 h – 00 h), la dernière heure du soir en oral blanc. Choisissez le jour où vous commencez : les dates se calculent seules. Cochez « Fait » en fin de créneau.</p>';
-    h += '<div class="field"><label for="mpstart"><b>Premier jour du programme</b></label><input type="date" id="mpstart" value="' + (mem.mpStart || '') + '"></div>';
-    h += '<div class="kpis mpk"><div><b>' + nd + ' / ' + fl.length + '</b><span>créneaux faits</span></div><div><b>' + Math.max(0, diff(t, mem.exam)) + '</b><span>jours avant l’examen</span></div><div><b>' + (nw ? esc(nw.s.h) : '–') + '</b><span>' + (nw ? esc(nw.s.t) : 'pas de créneau en cours') + '</span></div></div>';
-    h += '<div class="row" style="margin:12px 0"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/mescours">Cours et PDF</a>' + (nw ? '<a class="btn" href="#mp-' + nw.s.id + '" data-jump="' + nw.s.id + '">Aller au créneau en cours</a>' : '') + '</div>';
-    MP.jours.forEach(function (j) {
-      var dn = j.segs.filter(function (s) { return mpDone(s.id); }).length;
-      h += '<section class="mpday' + (j.d === t ? ' istoday' : '') + '"><h2 class="sec">' + esc(j.lab) + (j.d === t ? ' <span class="mpnow">aujourd’hui</span>' : '') + ' <span class="small muted">' + dn + ' / ' + j.segs.length + '</span></h2>';
-      j.segs.forEach(function (s) { h += mpSegHtml({ j: j, s: s }, nw && nw.s.id === s.id); });
-      h += '</section>';
+  function mpThemeChecks() {
+    return D.cats.map(function (c) {
+      var ts = c.themes.filter(function (t) { return t.id !== 'add'; }); if (!ts.length) return '';
+      return '<div class="mpthc"><b>' + esc(c.name) + '</b>' + ts.map(function (t) { return '<label><input type="checkbox" value="' + t.id + '"> ' + esc(t.short || t.name) + '</label>'; }).join('') + '</div>';
+    }).join('');
+  }
+  function mpGenerer(themes, n, c) { // fiches des thèmes choisis (et leurs compléments), réparties sur n × c créneaux selon leurs pages
+    var sel = {}; themes.forEach(function (t) { sel[t] = 1; });
+    var fs = [], last = null;
+    ORDER.forEach(function (f) { var th = F[f].theme; if (th !== 'add') last = th; if (sel[th] || (th === 'add' && sel[last])) fs.push(f); });
+    var slots = n * c, total = fs.reduce(function (a, f) { return a + fpages(f); }, 0) || 1, per = total / slots, acc = 0, S = [], jours = [];
+    for (var k = 0; k < slots; k++) S.push([]);
+    fs.forEach(function (f) { S[Math.min(slots - 1, Math.floor(acc / per))].push(f); acc += fpages(f); });
+    for (var d = 0; d < n; d++) {
+      var segs = [];
+      for (var k2 = 0; k2 < c; k2++) {
+        var fl = S[d * c + k2]; if (!fl.length) continue;
+        var ths = []; fl.forEach(function (f) { var t = F[f].theme; if (t !== 'add' && ths.indexOf(t) < 0) ths.push(t); });
+        var s = mpSegVide(k2);
+        s.t = ths.map(function (t) { return THEMES[t].short || THEMES[t].name; }).join(' · ') || 'Compléments';
+        s.ch = fl.map(function (f) { return F[f].title; }); s.f = fl; s.bt = mpBt(ths);
+        segs.push(s);
+      }
+      if (segs.length) jours.push({ segs: segs });
+    }
+    return { jours: jours };
+  }
+  function mpJourSection(id) { // une section (déroulé heure par heure d'un thème) devient une journée du programme
+    var sec = SEC[id], segs = sec.etapes.map(function (e) {
+      var s = mpSegVide(0); s.h = e.h || ''; s.t = e.t || ''; s.ch = e.d ? [e.d] : []; s.f = (e.f || []).slice(); s.pdf = (e.pdf || []).slice(); s.lk = (e.lk || []).slice(); s.bt = e.bq ? e.bq[0].split('|') : []; s.dom = 'e';
+      return s;
     });
+    if (segs.length) { segs[0].lk = [['Section : ' + sec.titre, '#/section/' + id]].concat(segs[0].lk); if (!segs[0].bt.length && sec.bt) segs[0].bt = sec.bt.split('|'); }
+    return { segs: segs };
+  }
+  function mpFicheOptions() {
+    if (!mpFicheOpts) mpFicheOpts = '<option value="">Ajouter une fiche…</option>' + D.cats.map(function (c) { return c.themes.map(function (t) { return '<optgroup label="' + esc(t.short || t.name) + '">' + t.all.map(function (f) { return '<option value="' + f + '">' + esc(F[f].title) + '</option>'; }).join('') + '</optgroup>'; }).join(''); }).join('');
+    return mpFicheOpts;
+  }
+  function mpThemeOptions() { return '<option value="">Ajouter un thème entier…</option>' + D.cats.map(function (c) { return c.themes.map(function (t) { return '<option value="' + t.id + '">' + esc(t.name) + '</option>'; }).join(''); }).join(''); }
+  function mpChipX(label, kind, i, href) {
+    return '<span class="chip mpchip">' + (href ? '<a href="' + esc(href) + '"' + (/^#\//.test(href) ? '' : ' target="_blank" rel="noopener"') + '>' + esc(label) + '</a>' : esc(label)) + '<button type="button" class="chipx" data-act="rm" data-kind="' + kind + '" data-i="' + i + '" aria-label="Retirer « ' + esc(label) + ' »">×</button></span>';
+  }
+  function mpEditorHtml(days) {
+    var h = '<div id="mped"><p class="small muted">Chaque changement est enregistré tout de suite dans votre profil. Dans « Chapitres à faire » et « Vous devez savoir répondre à », une ligne = un point.</p>';
+    days.forEach(function (j, di) {
+      h += '<section class="mpday mped"><div class="mpedhead"><h2 class="sec">' + esc(j.lab) + '</h2><div class="row">' +
+        '<button type="button" class="btn" data-act="jup" data-d="' + di + '"' + (di ? '' : ' disabled') + '>Monter</button>' +
+        '<button type="button" class="btn" data-act="jdown" data-d="' + di + '"' + (di < days.length - 1 ? '' : ' disabled') + '>Descendre</button>' +
+        '<button type="button" class="btn" data-act="jdel" data-d="' + di + '">Supprimer ce jour</button></div></div>';
+      if (!j.segs.length) h += '<p class="small muted">Aucun créneau ce jour-là.</p>';
+      j.segs.forEach(function (s, si) {
+        var C = [];
+        (s.f || []).forEach(function (f, i) { if (F[f]) C.push(mpChipX(F[f].title, 'f', i, '#/fiche/' + f)); });
+        (s.th || []).forEach(function (t, i) { if (THEMES[t]) C.push(mpChipX('Thème : ' + THEMES[t].name, 'th', i, '#/theme/' + t)); });
+        (s.pdf || []).forEach(function (p, i) { C.push(mpChipX('PDF · ' + p[0], 'pdf', i, p[1])); });
+        (s.lk || []).forEach(function (p, i) { if (/^#\//.test(p[1])) C.push(mpChipX(p[0], 'lk', i, p[1])); });
+        h += '<article class="mpseg mpform" data-d="' + di + '" data-s="' + si + '" style="--dc:' + (DOMC[s.dom] || '#6b7280') + '">' +
+          '<div class="grid2"><label class="field"><b>Horaire</b><input class="field-in" data-k="h" value="' + esc(s.h || '') + '" placeholder="8 h – 12 h"></label>' +
+          '<label class="field"><b>Titre du créneau</b><input class="field-in" data-k="t" value="' + esc(s.t || '') + '" placeholder="Thyroïde : cancers différenciés"></label></div>' +
+          '<label class="field"><b>Chapitres à faire</b><textarea class="field-in" data-k="ch" rows="' + mpRows(s.ch) + '" placeholder="Une ligne par point">' + esc((s.ch || []).join('\n')) + '</textarea></label>' +
+          '<label class="field"><b>Vous devez savoir répondre à</b><textarea class="field-in" data-k="q" rows="' + mpRows(s.q) + '" placeholder="Une ligne par question">' + esc((s.q || []).join('\n')) + '</textarea></label>' +
+          '<div class="field"><b>Fiches et liens</b>' + (C.length ? '<div class="mplinks">' + C.join('') + '</div>' : '<span class="small muted">Aucun pour l’instant.</span>') +
+          '<div class="grid2 mpadd"><select class="field-in" data-add="f" aria-label="Ajouter une fiche">' + mpFicheOptions() + '</select><select class="field-in" data-add="th" aria-label="Ajouter un thème entier">' + mpThemeOptions() + '</select></div></div>' +
+          '<div class="row mpsegact"><button type="button" class="btn" data-act="sup"' + (si ? '' : ' disabled') + '>Monter</button><button type="button" class="btn" data-act="sdown"' + (si < j.segs.length - 1 ? '' : ' disabled') + '>Descendre</button><button type="button" class="btn" data-act="sdel">Supprimer ce créneau</button></div></article>';
+      });
+      h += '<button type="button" class="btn" data-act="sadd" data-d="' + di + '">Ajouter un créneau à ce jour</button></section>';
+    });
+    h += '<section class="panel mpaddday"><h2>Ajouter un jour</h2><div class="row"><button type="button" class="btn primary" data-act="jadd">Ajouter un jour vide</button>' +
+      ((SEC.ordre || []).length ? '<select class="field-in" id="mpsec" aria-label="Ajouter une journée depuis une section"><option value="">Ajouter une journée toute faite depuis une section…</option>' + SEC.ordre.map(function (id) { return '<option value="' + id + '">' + esc(SEC[id].titre) + '</option>'; }).join('') + '</select>' : '') + '</div></section>';
+    h += '<p class="row"><button type="button" class="btn primary" id="mpfin">Terminer les modifications</button><button type="button" class="linkbtn" data-act="tout">Supprimer tout mon programme</button></p></div>';
+    return h;
+  }
+  function mpRows(l) { var n = (l || []).reduce(function (a, x) { return a + Math.ceil((x.length || 1) / 60); }, 0); return Math.min(12, Math.max(3, n + 1)); }
+  function mpRedraw() { var y = window.scrollY; save(); route(); window.scrollTo(0, y); }
+  function bindMpEditor() {
+    var box = $('#mped'); if (!box) return;
+    function segOf(el) { var a = el.closest('[data-s]'); return a ? { d: +a.dataset.d, i: +a.dataset.s, s: mpJours()[+a.dataset.d].segs[+a.dataset.s] } : null; }
+    function swap(arr, i, k) { if (k < 0 || k >= arr.length) return; var x = arr[i]; arr[i] = arr[k]; arr[k] = x; }
+    box.addEventListener('change', function (e) {
+      var el = e.target, x = segOf(el);
+      if (el.id === 'mpsec') { if (el.value) { mpJours().push(mpJourSection(el.value)); mpRedraw(); } return; }
+      if (!x) return;
+      if (el.dataset.k === 'h' || el.dataset.k === 't') { x.s[el.dataset.k] = el.value.trim(); save(); route0(); return; }
+      if (el.dataset.k === 'ch' || el.dataset.k === 'q') { x.s[el.dataset.k] = el.value.split(/\n/).map(function (l) { return l.trim(); }).filter(Boolean); save(); return; }
+      if (el.dataset.add && el.value) {
+        var k = el.dataset.add; x.s[k] = x.s[k] || [];
+        if (x.s[k].indexOf(el.value) < 0) x.s[k].push(el.value);
+        if (k === 'f' && !x.s.t && F[el.value]) x.s.t = F[el.value].title;
+        if (k === 'th' && !x.s.t && THEMES[el.value]) x.s.t = THEMES[el.value].name;
+        x.s.bt = mpBt(mpSegThemes(x.s)); mpRedraw();
+      }
+    });
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-act]'); if (!b) return;
+      var act = b.dataset.act, js = mpJours(), x = segOf(b), d = +b.dataset.d;
+      if (act === 'jup') swap(js, d, d - 1);
+      else if (act === 'jdown') swap(js, d, d + 1);
+      else if (act === 'jdel') { var nS = js[d].segs.length; if (nS && !confirm('Supprimer le jour ' + (d + 1) + ' et ses ' + nS + ' créneau' + (nS > 1 ? 'x' : '') + ' ?')) return; js.splice(d, 1); }
+      else if (act === 'sadd') js[d].segs.push(mpSegVide(Math.min(2, js[d].segs.length)));
+      else if (act === 'jadd') js.push({ segs: [mpSegVide(0)] });
+      else if (act === 'tout') { if (!confirm('Supprimer tout votre programme intensif ? Les cases cochées des créneaux seront perdues.')) return; mem.mprog = { jours: [] }; mpEdit = false; }
+      else if (x && act === 'sup') swap(js[x.d].segs, x.i, x.i - 1);
+      else if (x && act === 'sdown') swap(js[x.d].segs, x.i, x.i + 1);
+      else if (x && act === 'sdel') { if ((x.s.t || (x.s.ch || []).length || (x.s.f || []).length) && !confirm('Supprimer le créneau « ' + (x.s.t || 'sans titre') + ' » ?')) return; delete (mem.mp || {})[x.s.id]; js[x.d].segs.splice(x.i, 1); }
+      else if (x && act === 'rm') { var kind = b.dataset.kind; (x.s[kind] || []).splice(+b.dataset.i, 1); if (kind === 'f' || kind === 'th') x.s.bt = mpBt(mpSegThemes(x.s)); }
+      else return;
+      mpRedraw();
+    });
+    $('#mpfin').addEventListener('click', function () { mpEdit = false; mpRedraw(); });
+  }
+  function pageMpVide() {
+    var M = (window.MONPROG || { jours: [] }).jours;
+    var h = '<div class="page wide"><h1 class="title">Programme intensif</h1>';
+    h += '<p class="lede">Construisez votre programme pour la dernière ligne droite : le nombre de jours, les créneaux et ce que vous y travaillez. Il reste modifiable à tout moment et il est enregistré dans votre profil.</p><div class="mpstart3">';
+    h += '<section class="panel"><h2>À partir de vos thèmes</h2><p class="small muted">Les fiches des thèmes cochés, avec leurs compléments, sont réparties sur les créneaux selon leur nombre de pages, dans l’ordre des cours.</p>' +
+      '<div class="grid2"><label class="field"><b>Nombre de jours</b><input class="field-in" type="number" id="mpg-n" min="1" max="60" value="7"></label>' +
+      '<label class="field"><b>Créneaux par jour</b><select class="field-in" id="mpg-c"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option></select></label></div>' +
+      '<div class="field"><b>Thèmes</b><div class="mpthemes">' + mpThemeChecks() + '</div></div>' +
+      '<div class="row"><button type="button" class="btn primary" id="mpg-go">Générer mon programme</button><span class="small muted" id="mpg-msg" role="status"></span></div></section>';
+    h += '<section class="panel"><h2>À partir du modèle de ' + M.length + ' jours</h2><p class="small muted">Un programme complet, trois créneaux par jour, que vous adaptez ensuite.</p>' +
+      '<details><summary class="small">Voir le contenu du modèle</summary><ol class="small">' + M.map(function (j) { return '<li>' + esc(j.segs.map(function (s) { return s.t; }).join(' ; ')) + '</li>'; }).join('') + '</ol></details>' +
+      '<div class="row"><button type="button" class="btn" id="mp-modele">Utiliser ce modèle</button></div></section>';
+    h += '<section class="panel"><h2>Page blanche</h2><p class="small muted">Un premier jour vide : vous ajoutez vous-même les jours, les créneaux et les fiches, ou des journées toutes faites tirées des sections.</p><div class="row"><button type="button" class="btn" id="mp-vide">Créer un programme vide</button></div></section></div>';
     main.innerHTML = h + '</div>';
+    $('#mp-modele').addEventListener('click', function () { mem.mprog = mpModele(); save(); route(); });
+    $('#mp-vide').addEventListener('click', function () { mem.mprog = { jours: [{ segs: [mpSegVide(0)] }] }; mpEdit = true; save(); route(); });
+    $('#mpg-go').addEventListener('click', function () {
+      var themes = $$('.mpthemes input:checked').map(function (x) { return x.value; }), n = Math.max(1, Math.min(60, parseInt($('#mpg-n').value, 10) || 0)), c = +$('#mpg-c').value;
+      if (!themes.length) { $('#mpg-msg').textContent = 'Cochez au moins un thème.'; return; }
+      var p = mpGenerer(themes, n, c);
+      if (!p.jours.length) { $('#mpg-msg').textContent = 'Aucune fiche dans ces thèmes.'; return; }
+      mem.mprog = p; save(); route();
+    });
+  }
+  function pageMonProgramme() {
+    if (!mpJours().length) { mpEdit = false; pageMpVide(); return; }
+    var days = mpDays(), fl = mpFlat(), nd = fl.filter(function (x) { return mpDone(x.s.id); }).length, nw = mpNow(), t = today();
+    var h = '<div class="page wide"><h1 class="title">Programme intensif</h1>';
+    h += '<p class="lede">Votre programme pour la dernière ligne droite. Choisissez le premier jour : les dates se calculent seules. Cochez « Fait » en fin de créneau. « Modifier le programme » permet de changer les jours, les horaires, les titres, les fiches et les questions à savoir.</p>';
+    h += '<div class="mptools"><label class="field"><b>Premier jour du programme</b><input class="field-in" type="date" id="mpstart" value="' + esc(mem.mpStart || '') + '"></label>' +
+      (mpEdit ? '' : '<button type="button" class="btn" id="mpedit">Modifier le programme</button>') + '</div>';
+    if (mpEdit) {
+      h += mpEditorHtml(days);
+    } else {
+      h += '<div class="kpis mpk"><div><b>' + nd + ' / ' + fl.length + '</b><span>créneaux faits</span></div><div><b>' + Math.max(0, diff(t, mem.exam)) + '</b><span>jours avant l’examen</span></div><div><b>' + (nw ? esc(nw.s.h || '–') : '–') + '</b><span>' + (nw ? esc(nw.s.t || 'créneau en cours') : 'pas de créneau en cours') + '</span></div></div>';
+      h += '<div class="row" style="margin:12px 0"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/mescours">Cours et PDF</a>' + (nw ? '<a class="btn" href="#mp-' + esc(nw.s.id) + '" data-jump="' + esc(nw.s.id) + '">Aller au créneau en cours</a>' : '') + '</div>';
+      days.forEach(function (j) {
+        var dn = j.segs.filter(function (s) { return mpDone(s.id); }).length;
+        h += '<section class="mpday' + (j.d === t ? ' istoday' : '') + '"><h2 class="sec">' + esc(j.lab) + (j.d === t ? ' <span class="mpnow">aujourd’hui</span>' : '') + ' <span class="small muted">' + dn + ' / ' + j.segs.length + '</span></h2>';
+        if (!j.segs.length) h += '<p class="small muted">Aucun créneau ce jour-là.</p>';
+        j.segs.forEach(function (s) { h += mpSegHtml({ j: j, s: s }, nw && nw.s.id === s.id); });
+        h += '</section>';
+      });
+    }
+    main.innerHTML = h + '</div>';
+    $('#mpstart').addEventListener('change', function () { mem.mpStart = this.value || ''; mpRedraw(); });
+    if (mpEdit) { bindMpEditor(); return; }
+    $('#mpedit').addEventListener('click', function () { mpEdit = true; mpRedraw(); });
     $$('input[data-mp]').forEach(function (cb) {
       cb.addEventListener('change', function () {
         mem.mp = mem.mp || {}; if (cb.checked) mem.mp[cb.dataset.mp] = today(); else delete mem.mp[cb.dataset.mp]; save();
         var art = cb.closest('.mpseg'); art.classList.toggle('done', cb.checked); route0();
       });
     });
-    $$('[data-jump]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = $('#mp-' + a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
-    $('#mpstart').addEventListener('change', function () { mem.mpStart = this.value || ''; save(); route(); });
+    $$('[data-jump]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = document.getElementById('mp-' + a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
     var cur = $('.mpseg.now'); if (cur) setTimeout(function () { cur.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }, 60);
   }
   /* Sections : une page par thème complet (données : sections.js) */
@@ -1494,29 +1688,30 @@
   }
   function route0() { renderSide(parseRoute()); }
   function mpTodayHtml() {
-    mpDates(); var t = today(), j = MP.jours.filter(function (x) { return x.d === t; })[0]; if (!j) return '';
+    var t = today(), j = mpDays().filter(function (x) { return x.d === t; })[0]; if (!j || !j.segs.length) return '';
     var nw = mpNow();
     return '<section class="panel mptoday"><div class="eyebrow">Programme intensif · ' + esc(j.lab) + '</div>' + j.segs.map(function (s) {
-      return '<div class="mprow' + (mpDone(s.id) ? ' done' : '') + (nw && nw.s.id === s.id ? ' now' : '') + '"><span class="num">' + esc(s.h) + '</span><a href="#/monprogramme">' + esc(s.t) + '</a><span class="small muted">' + (mpDone(s.id) ? 'fait' : '') + '</span></div>';
+      return '<div class="mprow' + (mpDone(s.id) ? ' done' : '') + (nw && nw.s.id === s.id ? ' now' : '') + '"><span class="num">' + esc(s.h || '') + '</span><a href="#/monprogramme">' + esc(s.t || 'Créneau sans titre') + '</a><span class="small muted">' + (mpDone(s.id) ? 'fait' : '') + '</span></div>';
     }).join('') + '<a class="btn primary" href="#/monprogramme">Ouvrir le programme</a></section>';
   }
 
   function pageMesCours() {
-    var h = '<div class="page wide"><h1 class="title">Cours et PDF</h1><p class="lede">Tout au même endroit : les cours en PDF, les fiches du site par spécialité et les outils d’entraînement. Tapez un mot pour filtrer.</p>';
+    var h = '<div class="page wide"><h1 class="title">Cours</h1><p class="lede">Les cours dans l’ordre où les apprendre : d’abord « À apprendre une seule fois » (rappels, radiotraceurs, paramètres d’acquisition, indications et éléments communs, qui servent dans tous les chapitres), puis les bases physiques, puis chaque spécialité. Les cours en PDF et les outils d’entraînement suivent. Tapez un mot pour filtrer.</p>';
     h += '<div class="field"><input class="field-in" id="mcq" type="search" placeholder="Filtrer : cardiologie, TEP, rein, C1, O3…" aria-label="Filtrer"></div>';
-    h += '<h2 class="sec">S’entraîner</h2><div class="row"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/sujets">Sujets rédactionnels</a><a class="btn" href="#/cas">Cas cliniques</a><a class="btn" href="#/qcm">QCM</a><a class="btn" href="#/oral">Oral blanc</a><a class="btn" href="#/chiffres">Chiffres</a></div>';
-    h += '<h2 class="sec">Cours en PDF</h2>';
-    MP.pdfs.forEach(function (g) {
-      h += '<details class="mcit" open><summary>' + esc(g.n) + ' <span class="small muted">' + g.l.length + ' PDF</span></summary><ul class="pdfl one">' + g.l.map(function (p) { return '<li class="mcit"><a target="_blank" href="' + p[1] + '">' + esc(p[0]) + '</a></li>'; }).join('') + '</ul></details>';
-    });
-    h += '<h2 class="sec">Fiches du site, par spécialité</h2><p class="small muted">Chaque thème s’ouvre en page propre ; les fiches sont listées dessous.</p>';
-    D.cats.forEach(function (c) {
-      h += '<details class="mcit"><summary>' + esc(c.name) + '</summary>';
+    h += '<h2 class="sec">Cours, par spécialité</h2><p class="small muted">Chaque thème s’ouvre en page propre ; les fiches sont listées dessous.</p>';
+    D.cats.forEach(function (c, ci) {
+      var nf = c.themes.reduce(function (a, t) { return a + t.all.length; }, 0);
+      h += '<details class="mcit mccat"' + (ci === 0 ? ' open' : '') + '><summary><span class="mcn num">' + (ci + 1) + '</span> ' + esc(c.name) + ' <span class="small muted">' + nf + ' fiche' + (nf > 1 ? 's' : '') + '</span></summary>';
       c.themes.forEach(function (t) {
         h += '<div class="mcth"><a class="ttl" href="#/theme/' + t.id + '">' + esc(t.name) + '</a><ul class="pdfl one">' + t.all.map(function (f) { return '<li class="mcit"><a href="#/fiche/' + f + '">' + esc(F[f].title) + '</a></li>'; }).join('') + '</ul></div>';
       });
       h += '</details>';
     });
+    h += '<h2 class="sec">Cours en PDF</h2>';
+    MP.pdfs.forEach(function (g) {
+      h += '<details class="mcit"><summary>' + esc(g.n) + ' <span class="small muted">' + g.l.length + ' PDF</span></summary><ul class="pdfl one">' + g.l.map(function (p) { return '<li class="mcit"><a target="_blank" href="' + p[1] + '">' + esc(p[0]) + '</a></li>'; }).join('') + '</ul></details>';
+    });
+    h += '<h2 class="sec">S’entraîner</h2><div class="row"><a class="btn primary" href="#/banque">Questions de DEMS et pré-DEMS</a><a class="btn" href="#/sujets">Sujets rédactionnels</a><a class="btn" href="#/cas">Cas cliniques</a><a class="btn" href="#/qcm">QCM</a><a class="btn" href="#/oral">Oral blanc</a><a class="btn" href="#/chiffres">Chiffres</a></div>';
     main.innerHTML = h + '</div>';
     $('#mcq').addEventListener('input', function () {
       var v = normalize(this.value.trim());
@@ -1587,7 +1782,7 @@
           (lk.o || []).forEach(function (id) { if (OUV[id]) h += '<p><b>' + esc(OUV[id].q) + '</b><br>' + esc(OUV[id].reponse) + '</p>'; });
           h += '</div></details>';
         }
-        h += '<p class="small muted">Pas de corrigé dans la banque. Pour construire la réponse à partir des cours : ' + (sl.length ? sl.map(function (t) { return '<a href="#/theme/' + t + '">' + esc(THEMES[t].name) + '</a>'; }).join(', ') : '<a href="#/mescours">Mes cours</a>') + (x.d ? '' : '') + '.</p>';
+        h += '<p class="small muted">Pas de corrigé dans la banque. Pour construire la réponse à partir des cours : ' + (sl.length ? sl.map(function (t) { return '<a href="#/theme/' + t + '">' + esc(THEMES[t].name) + '</a>'; }).join(', ') : '<a href="#/mescours">Cours</a>') + (x.d ? '' : '') + '.</p>';
       }
       h += '<div class="bqact"><button class="btn small' + (st === 1 ? ' on' : '') + '" data-st="1">Je sais</button><button class="btn small' + (st === 2 ? ' on' : '') + '" data-st="2">À revoir</button>' + (x.d ? '<span class="small muted">doublon possible</span>' : '') + '</div></article>';
       return h;
@@ -1621,6 +1816,7 @@
     if (tts && tts.blocks.some(function (b) { return b.el; })) ttsStop();
     if (r.name !== 'ouvertes') oq = null;
     if (r.name !== 'cas') cst = null;
+    if (r.name !== 'monprogramme') mpEdit = false;
     if (r.name !== 'oral') { clearInterval(oralTimer); oralStopRec(); if (oral && !r.params.go) oral = null; }
     switch (r.name) {
       case 'fiche': pageFiche(r.arg, r.params.ancre, r.params); break;
@@ -1653,7 +1849,7 @@
       default: pageToday();
     }
     renderSide(r);
-    var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours et PDF', banque: 'Questions de DEMS et pré-DEMS' };
+    var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours', banque: 'Questions de DEMS et pré-DEMS' };
     document.title = (titles[r.name] ? titles[r.name] + ' – ' : '') + 'Révision DEMS';
     if (r.name !== 'fiche' && r.name !== 'revision' && r.name !== 'chiffres') window.scrollTo(0, 0);
   }
@@ -2348,7 +2544,7 @@
     h += '<p class="amsg" id="amsg" role="status">' + (msg ? esc(msg) : '') + '</p>';
     if (mode !== 'compte' && mode !== 'inscription') h += '<p class="small muted anote">Les profils sans compte sont enregistrés dans ce navigateur seulement. Avec un compte, la progression vous suit sur tous vos appareils.</p>';
     h += '</div>';
-    authBox.innerHTML = h;
+    authBox.innerHTML = h + '<footer class="credit auth-credit">' + CREDIT + '</footer>';
     var am = $('#amsg'), say = function (t) { am.textContent = t; };
     $$('.who button', authBox).forEach(function (b) { b.addEventListener('click', function () { showAuth('login', b.dataset.id); }); });
     var bn = $('#anew'); if (bn) bn.addEventListener('click', function () { showAuth('create'); });
