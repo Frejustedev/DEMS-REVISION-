@@ -12,44 +12,58 @@
 <li><b>CQ journalier</b> : pic, uniformité, sensibilité ; <b>CQ hebdomadaire</b> : centre de rotation, linéarité, résolution.</li>
 </ul>
 </div>
-<h2>I. Introduction</h2>
-<ol>
+<h2>I. Définitions</h2>
+<ul>
 <li><span class="def">γ caméra</span> : appareil d'imagerie médicale qui permet la détection de photons γ émis par un MRP administré à l'organisme, suivie d'une reconstruction des images de la distribution et/ou de son évolution dans le temps au sein de cet organe.</li>
-<li><b>Principe</b> : basée le plus souvent sur le principe d'Anger (« Auger » dans les notes). Une γ caméra comprend une ou plusieurs têtes de détection ; chaque tête est composée d'un collimateur, d'un cristal scintillateur (NaI(Tl)), d'un guide optique et d'une série de tubes photomultiplicateurs, le tout relié à une électronique spécifique.</li>
 <li><span class="def">Contrôle qualité</span> : ensemble des mesures et des opérations visant à maintenir ou à améliorer la qualité de fonctionnement de la γ caméra (<b>maintenir à un niveau optimal toutes les caractéristiques mesurables et régulées d'une γ caméra</b>).</li>
-</ol>
-<h2>II. Contrôle qualité de la γ caméra</h2>
-<p>Les tests retenus par la majorité des services de médecine nucléaire sont ceux recommandés par la <b>NEMA</b> et concernent les paramètres suivants : résolution spatiale, résolution en énergie, linéarité spatiale, uniformité, index de sensibilité et centre de rotation (si SPECT).</p>
+<li><span class="def">Résolution spatiale</span> : distance minimale séparant 2 sources radioactives ponctuelles pour laquelle le détecteur est capable de fournir 2 images distinctes.</li>
+</ul>
+<h2>II. Principe</h2>
+<ul>
+<li><b>Principe</b> : basée le plus souvent sur le principe d'Anger (« Auger » dans les notes).</li>
+<li>Une γ caméra comprend une ou plusieurs têtes de détection ; chaque tête est composée d'un collimateur, d'un cristal scintillateur (NaI(Tl)), d'un guide optique et d'une série de tubes photomultiplicateurs, le tout relié à une électronique spécifique.</li>
+<li>Les tests retenus par la majorité des services de médecine nucléaire sont ceux recommandés par la <b>NEMA</b> et concernent les paramètres suivants : résolution spatiale, résolution en énergie, linéarité spatiale, uniformité, index de sensibilité et centre de rotation (si SPECT).</li>
+</ul>
+<h2>III. Grandeurs, unités et valeurs à connaître : paramètres du contrôle qualité</h2>
 <h3>1. Résolution spatiale</h3>
 <ul>
-<li><span class="def">Résolution spatiale</span> : distance minimale séparant 2 sources radioactives ponctuelles pour laquelle le détecteur est capable de fournir 2 images distinctes.</li>
 <li>Elle est mesurée par la <b>largeur à mi-hauteur</b> de la fonction de dispersion ponctuelle obtenue en enregistrant l'image d'une source ponctuelle.</li>
 <li>La résolution spatiale d'une γ caméra est la résultante de la contribution de la résolution intrinsèque R<sub>i</sub> et de la résolution du collimateur R<sub>c</sub> selon la formule :
-      <p><b>R<sub>t</sub> = √(R<sub>c</sub>² + R<sub>i</sub>²)</b></p>
 <ul>
+<li><b>R<sub>t</sub> = √(R<sub>c</sub>² + R<sub>i</sub>²)</b> ;</li>
 <li>R<sub>i</sub> = résolution intrinsèque : fixe (<span class="v">3–4 mm</span>) ;</li>
 <li>R<sub>c</sub> = résolution du collimateur : fonction de la distance source–collimateur.</li>
 </ul>
 </li>
 </ul>
 <h3>2. Résolution en énergie</h3>
-<p>C'est la précision avec laquelle la tête de détection détermine l'énergie d'un photon détecté ; déterminée par le rapport de la largeur à mi-hauteur du pic photoélectrique (ΔE) sur l'énergie d'émission du photon E, exprimée en % :</p>
-<p><b>RE = ΔE / E × 100</b></p>
+<ul>
+<li>C'est la précision avec laquelle la tête de détection détermine l'énergie d'un photon détecté ; déterminée par le rapport de la largeur à mi-hauteur du pic photoélectrique (ΔE) sur l'énergie d'émission du photon E, exprimée en % :
+<ul>
+<li><b>RE = ΔE / E × 100</b>.</li>
+</ul>
+</li>
+</ul>
 <h3>3. Linéarité spatiale</h3>
-<p>Capacité à reproduire une image conforme à l'objet sans distorsion géométrique.</p>
+<ul>
+<li>Capacité à reproduire une image conforme à l'objet sans distorsion géométrique.</li>
+</ul>
 <h3>4. Uniformité et homogénéité</h3>
 <ul>
 <li>Capacité de la γ caméra à reproduire des images uniformes à partir d'une source radioactive uniforme.</li>
 <li><b>Uniformité intégrale</b> : caractérise la variation extrême d'intensité de pixel dans le champ de vue du détecteur ; elle est calculée par :
-      <p><b>UI (%) = (Max − Min) / (Max + Min) × 100</b></p>
-      Max et Min = nombre de coups maximal et minimal détecté dans un pixel.</li>
+<ul>
+<li><b>UI (%) = (Max − Min) / (Max + Min) × 100</b> ;</li>
+<li>Max et Min = nombre de coups maximal et minimal détecté dans un pixel.</li>
+</ul>
+</li>
 </ul>
 <h3>5. Sensibilité</h3>
 <ul>
 <li>C'est la proportion de photons γ incidents détectés par la γ caméra ; elle est dépendante du type de collimateur utilisé.</li>
+<li><b>Se = (C total des ROI − C total du BDF) / A<sub>0</sub></b> (BDF = bruit de fond ; A<sub>0</sub> = activité de la source).</li>
 </ul>
 <div class="nb"><b>NB</b> — Un collimateur à grand nombre de trous de grand diamètre permet d'atteindre une grande sensibilité au détriment de la résolution spatiale.</div>
-<p><b>Se = (C total des ROI − C total du BDF) / A<sub>0</sub></b> (BDF = bruit de fond ; A<sub>0</sub> = activité de la source).</p>
 <h3>6. Centre de rotation</h3>
 <ul>
 <li>Le test du centre de rotation a pour but de vérifier que la position de l'axe de rotation de la γ caméra est constante au cours de l'acquisition tomographique.</li>
@@ -63,11 +77,14 @@
 <li>Pense-bête : <b>échappement</b> = X de réarrangement.</li>
 </ul>
 <h3>8. Calibrage</h3>
-<p>De l'énergie et de l'uniformité – le centre de rotation.</p>
+<ul>
+<li>De l'énergie et de l'uniformité – le centre de rotation.</li>
+</ul>
 <h3>9. Temps mort de l'électronique</h3>
-<p>Le comptage passe d'un maximum à un minimum suite à la saturation de l'électronique → <span class="v">1 ms à 10<sup>−9</sup> s</span>.</p>
-<h2>III. Conclusion</h2>
-<p>Un contrôle qualité de la γ caméra conforme aux normes du constructeur est en faveur d'un appareillage fonctionnel et par conséquent d'examens fiables.</p>
+<ul>
+<li>Le comptage passe d'un maximum à un minimum suite à la saturation de l'électronique → <span class="v">1 ms à 10<sup>−9</sup> s</span>.</li>
+</ul>
+<h2>IV. Applications en pratique : fréquence des contrôles</h2>
 <table>
 <thead><tr><th>Fréquence</th><th colspan="3">Tests</th></tr></thead>
 <tbody>
@@ -75,6 +92,10 @@
 <tr><td><b>CQ hebdomadaire</b></td><td>Centre de rotation</td><td>Linéarité</td><td>Résolution</td></tr>
 </tbody>
 </table>
+<h2>V. Conclusion</h2>
+<ul>
+<li>Un contrôle qualité de la γ caméra conforme aux normes du constructeur est en faveur d'un appareillage fonctionnel et par conséquent d'examens fiables.</li>
+</ul>
 <div class="autotest">
 <h2>Testez-vous</h2>
 <table class="qr"><tbody>
