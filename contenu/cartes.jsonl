@@ -106,7 +106,7 @@
 {"id":"traceurs-06-q2","f":"traceurs-06","q":"Pourquoi le <sup>201</sup>Tl est-il un traceur de viabilité ?","a":"Analogue du K⁺ capté par la pompe Na⁺/K⁺-ATPase (intégrité membranaire) et redistribution."}
 {"id":"traceurs-06-q3","f":"traceurs-06","q":"Protocole technétié sur 1 jour ?","a":"3,7 MBq/kg puis 11 MBq/kg au moins 3–4 h après (2e injection = 2–3 × la 1re)."}
 {"id":"traceurs-06-q4","f":"traceurs-06","q":"Délais injection–acquisition du MIBI et de la tétrofosmine ?","a":"MIBI : 30–60 min (stress), 60–90 min (repos) ; tétrofosmine : 15–30 min."}
-{"id":"traceurs-06-q5","f":"traceurs-06","q":"Fenêtres d'énergie du <sup>201</sup>Tl ?","a":"30 % sur 80 keV (69–83 keV) et 20 % sur 167 keV."}
+{"id":"traceurs-06-q5","f":"traceurs-06","q":"Fenêtres d'énergie du <sup>201</sup>Tl ?","a":"30 % centrée sur ≈ 70 keV (69–83 keV) et 20 % sur 167 keV."}
 {"id":"traceurs-06-q6","f":"traceurs-06","q":"Rapport poumon/cœur normal ?","a":"&lt; 0,5 (Tl) ; &lt; 0,4 (MIBI)."}
 {"id":"traceurs-06-q7","f":"traceurs-06","q":"Production et période du <sup>82</sup>Rb ?","a":"Générateur <sup>82</sup>Sr/<sup>82</sup>Rb ; 1,25 min (75 s)."}
 {"id":"traceurs-06-q8","f":"traceurs-06","q":"Profil d'un myocarde hibernant en TEP ?","a":"FDG ⊕ / perfusion (NH<sub>3</sub>) ⊖ = mismatch."}
@@ -525,7 +525,7 @@
 {"id":"communs-03-q5","f":"communs-03","q":"Effet des inhibiteurs calciques sur la MIBG ?","a":"Rétention de la MIBG (exocytose Ca-dépendante) → ↑ fixation."}
 {"id":"communs-03-q6","f":"communs-03","q":"Délais d'arrêt de la LT4 et de la LT3 avant irathérapie ?","a":"LT4 4–6 semaines, LT3 2 semaines ; objectif TSH &gt; 30 mUI/L."}
 {"id":"communs-03-q7","f":"communs-03","q":"Délai après un PDC iodé hydrosoluble avant une cure d'<sup>131</sup>I ?","a":"3–4 semaines (CDT) ; 4–6 semaines (hyperthyroïdie, parathyroïdes)."}
-{"id":"communs-03-q8","f":"communs-03","q":"Interférences avec le <sup>131</sup>I-norcholestérol ?","a":"Spironolactone 6 semaines ; diurétiques ± β-bloquants 1 semaine (↓ F) ; ICa / IEC 48 h (↑ F) ; MIBG antérieure 6 semaines."}
+{"id":"communs-03-q8","f":"communs-03","q":"Interférences avec le <sup>131</sup>I-norcholestérol ?","a":"Spironolactone 6 semaines ; diurétiques ± β-bloquants 1 semaine (diurétiques ↑, β-bloquants ↓ F) ; ICa / IEC 48 h (↑ F) ; MIBG antérieure 6 semaines."}
 {"id":"communs-03-q9","f":"communs-03","q":"Arrêts avant une SRD sous captopril ?","a":"IEC 5 j, diurétiques 3 j, β-bloquants et ARA II si possible ; régime normosodé 48–72 h."}
 {"id":"communs-03-q10","f":"communs-03","q":"Arrêts avant un test respiratoire à l'urée <sup>14</sup>C ?","a":"Antiacides et anti-H2 24 h, IPP 2 semaines (« 1 semaine » dans les notes), ATB 1 mois ; jeûne ≥ 6 h."}
 {"id":"communs-03-q11","f":"communs-03","q":"Insuline et metformine avant une TEP-FDG ?","a":"Insuline : délai ≥ 4 h après une insuline rapide (analogue) SC, ≥ 6 h après une insuline ordinaire SC (EANM 2015 ; mécanisme : GLUT4) ; metformine non arrêtée si l'on évalue l'extension à distance (fixation colique)."}
@@ -540,7 +540,7 @@
 {"id":"communs-04-q8","f":"communs-04","q":"Pourquoi le <sup>201</sup>Tl est-il abandonné ? Chiffres.","a":"Dosimétrie défavorable : 231 µSv/MBq, 25,5 mSv pour 111 MBq (35 mSv en viabilité) vs ≈ 9 mSv pour MIBI/Myoview ; organe : testicules."}
 {"id":"communs-04-q9","f":"communs-04","q":"Dose efficace par MBq de la MIBG : <sup>123</sup>I vs <sup>131</sup>I, adulte et enfant d'1 an ?","a":"Adulte 13 vs 145 µSv/MBq ; 1 an 67 vs 844 µSv/MBq."}
 {"id":"communs-04-q10","f":"communs-04","q":"Dose limitante commune en RIV ?","a":"2 Gy à la moelle osseuse (<sup>131</sup>I-MIBG, <sup>177</sup>Lu-DOTATATE, <sup>177</sup>Lu-PSMA)."}
-{"id":"communs-04-q11","f":"communs-04","q":"Doses visées en SIRT et limite pulmonaire ?","a":"&gt; 105 Gy (verre), &gt; 120 Gy (résine) ; poumon &lt; 30 Gy."}
+{"id":"communs-04-q11","f":"communs-04","q":"Doses visées en SIRT et limite pulmonaire ?","a":"≥ 205 Gy (verre, CHC), &gt; 120 Gy (résine) ; poumon &lt; 30 Gy."}
 {"id":"communs-04-q12","f":"communs-04","q":"Écrire la formule de Marinelli.","a":"A (MBq) = D (Gy) × M (g) / [0,042 × F<sub>0</sub> (%) × T<sub>eff</sub> (j)], T<sub>eff</sub> ≈ 5,8 j."}
 {"id":"communs-05-q1","f":"communs-05","q":"Qu'est-ce qu'une source non scellée et quels risques comporte-t-elle ?","a":"Source dont la présentation ne permet pas de prévenir toute dispersion → risque d'irradiation et de contamination."}
 {"id":"communs-05-q2","f":"communs-05","q":"Différence entre irradiation externe et contamination ?","a":"Irradiation : source extérieure, cesse en s'éloignant ; contamination : contact avec l'organisme (interne/externe), transférable."}
@@ -1092,7 +1092,7 @@
 {"id":"tne-03-q1","f":"tne-03","q":"Quelle est la triade de Ménard et ses performances ?","a":"Céphalées, sueurs, palpitations ; Sp 94 %, Se 91 %."}
 {"id":"tne-03-q2","f":"tne-03","q":"Quel est le dosage biologique de référence et son seuil ?","a":"Métanéphrines plasmatiques ou urinaires des 24 h &gt; 3 × N (Se, Sp &gt; 90 %)."}
 {"id":"tne-03-q3","f":"tne-03","q":"Quels médicaments arrêter avant le dosage et combien de temps ?","a":"β-bloquants, méthyldopa, tricycliques, clonidine… : 1–2 semaines."}
-{"id":"tne-03-q4","f":"tne-03","q":"Énoncez la loi des 10.","a":"10 % malin, bilatéral, extrasurrénalien, enfant, familial, incidentalome."}
+{"id":"tne-03-q4","f":"tne-03","q":"Énoncez la loi des 10.","a":"10 % malin, bilatéral, extrasurrénalien, enfant, incidentalome ; les formes familiales atteignent en réalité ≈ 30–40 %."}
 {"id":"tne-03-q5","f":"tne-03","q":"Quelles sont les caractéristiques TDM d'un phéochromocytome ?","a":"Densité &gt; 10 UH, rehaussement intense au temps artériel (tumeur hypervascularisée)."}
 {"id":"tne-03-q6","f":"tne-03","q":"Hiérarchie des traceurs pour un paragangliome sympathique ? parasympathique ?","a":"F-DOPA &gt; MIBG &gt; SRS ; F-DOPA &gt; SRS &gt; MIBG."}
 {"id":"tne-03-q7","f":"tne-03","q":"Quel traceur en 1<sup>re</sup> intention pour SDHD ? pour SDHB ?","a":"FDOPA (rarement maligne) ; FDG (maligne dans 70 % des cas)."}
@@ -1170,7 +1170,7 @@
 {"id":"rein-06-q6","f":"rein-06","q":"Valeur normale de l'indice de Hilson ?","a":"&lt; 150."}
 {"id":"rein-06-q7","f":"rein-06","q":"Quel indice permet de différencier NTA et rejet aigu, et avec quel traceur ?","a":"Indice de Washida (ASC rénogramme / ASC vasculaire), avec le DTPA (non appréciable au MAG3)."}
 {"id":"rein-06-q8","f":"rein-06","q":"Comment différencier NTA et rejet aigu ?","a":"NTA : perfusion normale, captation ↓, rétention prolongée, amélioration en 1–2 semaines ; rejet : perfusion ↓, aggravation entre 2 examens à 2–3 j."}
-{"id":"rein-07-q1","f":"rein-07","q":"Quelles sont les étiologies de l'HTA rénovasculaire et leurs proportions ?","a":"Athérome 2/3 ; dysplasie fibro-musculaire 1/3 (femme jeune) ; rares : Takayasu, post-radique, post-traumatique."}
+{"id":"rein-07-q1","f":"rein-07","q":"Quelles sont les étiologies de l'HTA rénovasculaire et leurs proportions ?","a":"Athérome ≈ 90 % ; dysplasie fibro-musculaire ≈ 10 % (femme jeune) ; rares : Takayasu, post-radique, post-traumatique."}
 {"id":"rein-07-q2","f":"rein-07","q":"Citez 4 signes cliniques évocateurs d'HTA rénovasculaire.","a":"HTA de novo chez un jeune ou polyvasculaire, aggravation brutale, HTA réfractaire avec PAD &gt; 100 mmHg, souffle lombaire, hypokaliémie, petit rein unilatéral, IRA sous IEC."}
 {"id":"rein-07-q3","f":"rein-07","q":"Quelle préparation avant une SRD au captopril ?","a":"Arrêt IEC 5 j, diurétiques 3 j, ββ/ARA II si possible ; normosodé 48–72 h ; hydratation 7–10 ml/kg 1 h avant ; à jeun ; PAD &gt; 70 mmHg ; voie veineuse."}
 {"id":"rein-07-q4","f":"rein-07","q":"Doses et délais des IEC ?","a":"Captopril 50 mg per os → acquisition à 60 min ; énalapril 40 µg/kg IV → acquisition à 15 min."}
