@@ -6041,7 +6041,7 @@
 {"id":"gamma-01-z6041","f":"gamma-01","b":"Usiné dans des dimensions suffisantes (champ","v":"50 × 40 cm","a":") ;","h":"1. Tête de détection de l'information"}
 {"id":"gamma-01-z6042","f":"gamma-01","b":"Dynodes : série d'électrodes (","v":"10 à 15","a":") portées à des potentiels croissants, amplifiant les électrons en cascade ; il en résulte une émission électronique de…","h":"1. Tête de détection de l'information"}
 {"id":"gamma-01-z6043","f":"gamma-01","b":"…10 à 15 ) portées à des potentiels croissants, amplifiant les électrons en cascade ; il en résulte une émission électronique de la photocathode multipliée par un facteur","v":"10 6","a":"(→ gain du photomultiplicateur ).","h":"1. Tête de détection de l'information"}
-{"id":"gamma-01-z6044","f":"gamma-01","b":"…un signal dont l'amplitude est de l'ordre de quelques dizaines de volts à vérifier : signal de sortie du PM plutôt de l'ordre de quelques dizaines de mV à un niveau","v":"10 à 100 fois","a":"plus élevé, permettant ainsi un tri aisé des informations et facilitant la spectrométrie .","h":"1. Tête de détection de l'information"}
+{"id":"gamma-01-z6044","f":"gamma-01","b":"…un signal dont l'amplitude est de l'ordre de quelques dizaines de millivolts à un niveau","v":"10 à 100 fois","a":"plus élevé, permettant ainsi un tri aisé des informations et facilitant la spectrométrie .","h":"1. Tête de détection de l'information"}
 {"id":"gamma-01-z6045","f":"gamma-01","b":"Pense-bête :","v":"10 6","a":"= amplification (gain du PM).","h":"3. Schéma récapitulatif : modes de détection (pense-bête)"}
 {"id":"gamma-02-z6046","f":"gamma-02","b":"Résolution spatiale = largeur à mi-hauteur de la fonction de dispersion ponctuelle ; R t = √(R c ² + R i ²) , R i fixe ≈","v":"3–4 mm","a":".","h":""}
 {"id":"gamma-02-z6047","f":"gamma-02","b":"R i = résolution intrinsèque : fixe (","v":"3–4 mm","a":") ;","h":"1. Résolution spatiale"}
@@ -6166,7 +6166,7 @@
 {"id":"mn-01-z6166","f":"mn-01","b":"Éluat 99m Tc : 99 Mo <","v":"0,1 %","a":", pH 4–8 , PRC > 95 % sous forme 99m TcO 4 − , 1 er éluat jeté.","h":""}
 {"id":"mn-01-z6167","f":"mn-01","b":"Éluat 99m Tc : 99 Mo < 0,1 % , pH","v":"4–8","a":", PRC > 95 % sous forme 99m TcO 4 − , 1 er éluat jeté.","h":""}
 {"id":"mn-01-z6168","f":"mn-01","b":"Éluat 99m Tc : 99 Mo < 0,1 % , pH 4–8 , PRC >","v":"95 %","a":"sous forme 99m TcO 4 − , 1 er éluat jeté.","h":""}
-{"id":"mn-01-z6169","f":"mn-01","b":"","v":"5","a":"à vérifier : W R = 2 selon la CIPR 103 (5 dans la CIPR 60)","h":"C. Grandeurs de radioprotection"}
+{"id":"mn-01-z6169","f":"mn-01","b":"","v":"2","a":"(CIPR 103 ; 5 dans la CIPR 60)","h":"C. Grandeurs de radioprotection"}
 {"id":"mn-01-z6170","f":"mn-01","b":"Ex : pour une distance de 2 m, le débit de dose est divisé par","v":"4","a":".","h":"E. Moyens de radioprotection"}
 {"id":"mn-01-z6171","f":"mn-01","b":"Travailleurs directement affectés à des travaux utilisant des RI, susceptibles de recevoir une dose efficace >","v":"6 mSv/an","a":"ou une dose équivalente > 3/10 e des limites annuelles d'exposition","h":"F. Classement du personnel"}
 {"id":"mn-01-z6172","f":"mn-01","b":"Travailleurs directement affectés à des travaux utilisant des RI, susceptibles de recevoir une dose efficace > 6 mSv/an ou une dose équivalente >","v":"3/10 e","a":"des limites annuelles d'exposition","h":"F. Classement du personnel"}
@@ -6174,8 +6174,8 @@
 {"id":"mn-01-z6174","f":"mn-01","b":"Travailleurs non directement affectés à des travaux utilisant des RI, recevant une dose efficace < 6 mSv/an ou une dose équivalente <","v":"3/10 e","a":"des limites annuelles d'exposition","h":"F. Classement du personnel"}
 {"id":"mn-01-z6175","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace >","v":"6 mSv/an","a":"ou une dose équivalente > 3/10 e des limites fixées","h":"A. Implantation et distribution des locaux"}
 {"id":"mn-01-z6176","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace > 6 mSv/an ou une dose équivalente >","v":"3/10 e","a":"des limites fixées","h":"A. Implantation et distribution des locaux"}
-{"id":"mn-01-z6177","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace >","v":"1 mSv/an","a":"ou une dose équivalente > 3/10 e des limites annuelles fixées à vérifier : seuil usuel de la zone surveillée = 1/10 e…","h":"A. Implantation et distribution des locaux"}
-{"id":"mn-01-z6178","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace > 1 mSv/an ou une dose équivalente >","v":"3/10 e","a":"des limites annuelles fixées à vérifier : seuil usuel de la zone surveillée = 1/10 e des limites de dose équivalente","h":"A. Implantation et distribution des locaux"}
+{"id":"mn-01-z6177","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace >","v":"1 mSv/an","a":"ou une dose équivalente > 1/10 e des limites annuelles fixées (règle du Code du travail antérieure à 2018 ; « 3/10 e » dans les notes, seuil de la zone contrôlée).","h":"A. Implantation et distribution des locaux"}
+{"id":"mn-01-z6178","f":"mn-01","b":"Zone où les travailleurs sont susceptibles de recevoir une dose efficace > 1 mSv/an ou une dose équivalente >","v":"1/10 e","a":"des limites annuelles fixées (règle du Code du travail antérieure à 2018 ; « 3/10 e » dans les notes, seuil de la zone contrôlée).","h":"A. Implantation et distribution des locaux"}
 {"id":"mn-01-z6179","f":"mn-01","b":"Exposition <","v":"1 mSv/an","a":"","h":"A. Implantation et distribution des locaux"}
 {"id":"mn-01-z6180","f":"mn-01","b":"Les parois doivent être spécialement renforcées :","v":"2 mm de plomb","a":"ou 15 cm de béton .","h":"B. Aménagement de la zone contrôlée"}
 {"id":"mn-01-z6181","f":"mn-01","b":"Les parois doivent être spécialement renforcées : 2 mm de plomb ou","v":"15 cm de béton","a":".","h":"B. Aménagement de la zone contrôlée"}
@@ -6196,7 +6196,7 @@
 {"id":"mn-01-z6196","f":"mn-01","b":"Débit de dose du patient à la sortie : <","v":"20 µSv/h","a":"→ sortie ; 20–40 → sortie avec consignes ; > 40 → non. Linge souillé à gérer.","h":"Déchets et mesures de radioprotection (récapitulatif)"}
 {"id":"mn-01-z6197","f":"mn-01","b":"Débit de dose du patient à la sortie : < 20 µSv/h → sortie ;","v":"20–40","a":"→ sortie avec consignes ; > 40 → non. Linge souillé à gérer.","h":"Déchets et mesures de radioprotection (récapitulatif)"}
 {"id":"mn-01-z6198","f":"mn-01","b":"Débit de dose du patient à la sortie : < 20 µSv/h → sortie ; 20–40 → sortie avec consignes ; >","v":"40","a":"→ non. Linge souillé à gérer.","h":"Déchets et mesures de radioprotection (récapitulatif)"}
-{"id":"mn-01-z6199","f":"mn-01","b":"Générateur 99 42 Mo / 99m 43 Tc → lien de filiation : 99 Mo → β⁻ + 99m Tc (T =","v":"66 h","a":") → 99 Tc à vérifier : 66 h = période du 99 Mo ; période du 99m Tc = 6 h .","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
+{"id":"mn-01-z6199","f":"mn-01","b":"Générateur 99 42 Mo / 99m 43 Tc → lien de filiation : 99 Mo (T =","v":"66 h","a":") → β⁻ + 99m Tc (T = 6 h) → 99 Tc (les notes attribuent à tort ces 66 h au 99m Tc).","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"mn-01-z6200","f":"mn-01","b":"CQ : 1 élution toutes les","v":"24 h","a":"(22 h ✓) ; le 1 er éluat est jeté .","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"mn-01-z6201","f":"mn-01","b":"…à la radioactivité totale de la source = A( 99m Tc) / [A(Tc) + A(Mo)] (éliminer la source d'une irradiation non désirée + ↑ rapport signal/bruit de fond) : 99 Mo <","v":"0,1 %","a":"(soit 99,9 % ) (noté « Gam Pb » : mesure γ derrière un écran de plomb ). Pense-bête : Tc = états d'oxydation de −1 à +7.","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"mn-01-z6202","f":"mn-01","b":"…totale de la source = A( 99m Tc) / [A(Tc) + A(Mo)] (éliminer la source d'une irradiation non désirée + ↑ rapport signal/bruit de fond) : 99 Mo < 0,1 % (soit","v":"99,9 %","a":") (noté « Gam Pb » : mesure γ derrière un écran de plomb ). Pense-bête : Tc = états d'oxydation de −1 à +7.","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
@@ -6205,7 +6205,7 @@
 {"id":"mn-01-z6205","f":"mn-01","b":"PRC = rendement de marquage >","v":"95 %","a":".","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"mn-01-z6206","f":"mn-01","b":"pH : DMSA =","v":"2,5–4,5","a":"; MIBI = 7 – 8 .","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"mn-01-z6207","f":"mn-01","b":"pH : DMSA = 2,5–4,5 ; MIBI =","v":"7 – 8","a":".","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
-{"id":"mn-01-z6208","f":"mn-01","b":"τ (temps mort) γ caméra =","v":"10 −5 s","a":"→ 1 µs à vérifier : 10 −5 s = 10 µs .","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
+{"id":"mn-01-z6208","f":"mn-01","b":"τ (temps mort) γ caméra =","v":"10 −5 s","a":"→ 10 µs.","h":"Élution du générateur 99 Mo/ 99m Tc et contrôle qualité"}
 {"id":"ria-01-z6209","f":"ria-01","b":"Radio-immunoanalyse : associe la sensibilité de détection de la radioactivité et la spécificité de la réaction Ag–Ac ; dosages à l'ordre du","v":"pg/mL","a":".","h":""}
 {"id":"ria-01-z6210","f":"ria-01","b":"Effet crochet (IRMA) : Ag","v":"10 à 1 000 fois","a":"le dernier standard → sous-estimation ; solutions : addition séquentielle + lavage, dilutions, ↓ prise d'essai.","h":""}
 {"id":"ria-01-z6211","f":"ria-01","b":"125 I : CE → 125 Te ; T½","v":"59,4 j","a":"(≈ 60 j) ; γ 35,5 keV ; activité spécifique élevée.","h":""}
@@ -9702,8 +9702,8 @@
 {"id":"lympho-01-z9702","f":"lympho-01","b":"Acquisition : dynamique 40 min (= 20 min de flexion-extension) ; statique précoce à la 40 e min , tardive à","v":"4 h","a":"; corps entier 10 cm/min .","h":"VII. Schéma récapitulatif (post-it des notes)"}
 {"id":"lympho-01-z9703","f":"lympho-01","b":"Acquisition : dynamique 40 min (= 20 min de flexion-extension) ; statique précoce à la 40 e min , tardive à 4 h ; corps entier","v":"10 cm/min","a":".","h":"VII. Schéma récapitulatif (post-it des notes)"}
 {"id":"gg-01-z9704","f":"gg-01","b":"Intérêt : éviter un curage inutile (","v":"70–80 %","a":"des curages négatifs), ↓ morbidité (lymphocèle, lymphœdème), désescalade, meilleure stadification.","h":""}
-{"id":"gg-01-z9705","f":"gg-01","b":"Sein : T1","v":"< 30 mm","a":", unifocale, N0 clinique, sans traitement préopératoire ; mélanome : Breslow > 1 mm ou ulcéré, N0.","h":""}
-{"id":"gg-01-z9706","f":"gg-01","b":"Sein : T1 < 30 mm , unifocale, N0 clinique, sans traitement préopératoire ; mélanome : Breslow","v":"> 1 mm","a":"ou ulcéré, N0.","h":""}
+{"id":"gg-01-z9705","f":"gg-01","b":"Sein : T1–T2","v":"< 30 mm","a":" (T1 = ≤ 20 mm selon le TNM), unifocale, N0 clinique, sans traitement préopératoire ; mélanome : Breslow > 1 mm ou ulcéré, N0.","h":""}
+{"id":"gg-01-z9706","f":"gg-01","b":"Sein : T1–T2 < 30 mm (T1 = ≤ 20 mm selon le TNM) , unifocale, N0 clinique, sans traitement préopératoire ; mélanome : Breslow","v":"> 1 mm","a":"ou ulcéré, N0.","h":""}
 {"id":"gg-01-z9707","f":"gg-01","b":"CI : grossesse, N+ clinique/cytologique, tumeur mammaire","v":"> 3 cm","a":".","h":""}
 {"id":"gg-01-z9708","f":"gg-01","b":"RP : 99m Tc-sulfure de rhénium (Nanocis,","v":"≈ 100 nm","a":") ou 99m Tc-nanocolloïdes d'albumine (Nanocoll, < 80 nm ) ; 10–100 MBq /seringue ; volume faible ( 0,2 mL ).","h":""}
 {"id":"gg-01-z9709","f":"gg-01","b":"RP : 99m Tc-sulfure de rhénium (Nanocis, ≈ 100 nm ) ou 99m Tc-nanocolloïdes d'albumine (Nanocoll,","v":"< 80 nm","a":") ; 10–100 MBq /seringue ; volume faible ( 0,2 mL ).","h":""}
@@ -9717,14 +9717,14 @@
 {"id":"gg-01-z9717","f":"gg-01","b":"Activité résiduelle","v":"> 10 %","a":"du GS ⇒ rechercher un GS additionnel ; dosimétrie très faible (à 24 h, 1/16 de l'activité reste au site).","h":""}
 {"id":"gg-01-z9718","f":"gg-01","b":"Activité résiduelle > 10 % du GS ⇒ rechercher un GS additionnel ; dosimétrie très faible (à 24 h,","v":"1/16","a":"de l'activité reste au site).","h":""}
 {"id":"gg-01-z9719","f":"gg-01","b":"Cancer du sein : le curage est négatif dans","v":"70 %","a":"des cas pour les tumeurs de petite taille T1 et N0 clinique , alors que sa morbidité n'est pas négligeable ⇒ se…","h":"II. Principe et intérêt de l'examen"}
-{"id":"gg-01-z9720","f":"gg-01","b":"T1","v":"< 30 mm","a":"à vérifier : T1 = ≤ 20 mm (TNM) ; le seuil de 30 mm correspond aux tumeurs T1–T2 < 3 cm","h":"1. Tumeur du sein"}
+{"id":"gg-01-z9720","f":"gg-01","b":"T1–T2","v":"< 30 mm","a":"(« T1 < 30 mm » dans les notes ; T1 = ≤ 20 mm selon le TNM)","h":"1. Tumeur du sein"}
 {"id":"gg-01-z9721","f":"gg-01","b":"Protocole :","v":"0,3 mL","a":"pour 100 MBq dans chaque lobe, sous écho-endoscopie → SPECT/CT → le lendemain : intervention + détection.","h":"2. Cancer de la prostate"}
 {"id":"gg-01-z9722","f":"gg-01","b":"Protocole : 0,3 mL pour","v":"100 MBq","a":"dans chaque lobe, sous écho-endoscopie → SPECT/CT → le lendemain : intervention + détection.","h":"2. Cancer de la prostate"}
 {"id":"gg-01-z9723","f":"gg-01","b":"Stade II, I AJCC, ou épaisseur de la tumeur en mm par l' indice de Breslow ⇒","v":"1 mm","a":".","h":"3. Mélanome malin cutané"}
 {"id":"gg-01-z9724","f":"gg-01","b":"La vitesse de migration du radiocolloïde est","v":"100 fois","a":"plus élevée par rapport aux lymphatiques du sein.","h":"3. Mélanome malin cutané"}
 {"id":"gg-01-z9725","f":"gg-01","b":"Faux négatifs :","v":"0–3 %","a":".","h":"3. Mélanome malin cutané"}
-{"id":"gg-01-z9726","f":"gg-01","b":"Risque de GS (+) :","v":"8 %","a":"si indice de Breslow entre 3 et 3,5 mm à vérifier : ≈ 8 % de GS ⊕ correspond plutôt aux mélanomes fins (≈ 1 mm) ; pour…","h":"3. Mélanome malin cutané"}
-{"id":"gg-01-z9727","f":"gg-01","b":"Risque de GS (+) : 8 % si indice de Breslow entre","v":"3 et 3,5 mm","a":"à vérifier : ≈ 8 % de GS ⊕ correspond plutôt aux mélanomes fins (≈ 1 mm) ; pour 3–4 mm, ≈ 25–35 % .","h":"3. Mélanome malin cutané"}
+{"id":"gg-01-z9726","f":"gg-01","b":"Risque de GS (+) dans le mélanome d'épaisseur intermédiaire (1,2–3,5 mm, essai MSLT-I) : ≈","v":"16 %","a":"(les notes donnent 8 % pour un Breslow entre 3 et 3,5 mm : chiffre trop bas).","h":"3. Mélanome malin cutané"}
+{"id":"gg-01-z9727","f":"gg-01","b":"Selon les notes, risque de GS (+) de 8 % (chiffre trop bas : ≈ 16 % entre 1,2 et 3,5 mm dans l'essai MSLT-I) si indice de Breslow entre","v":"3 et 3,5 mm","a":".","h":"3. Mélanome malin cutané"}
 {"id":"gg-01-z9728","f":"gg-01","b":"Indications : épaisseur","v":"> 1 mm","a":"selon Breslow, N0, ou ulcéré.","h":"3. Mélanome malin cutané"}
 {"id":"gg-01-z9729","f":"gg-01","b":"Tumeur mammaire","v":"> 3 cm","a":": pas recommandé.","h":"IV. Contre-indications"}
 {"id":"gg-01-z9730","f":"gg-01","b":"Activité :","v":"10 à 100 MBq","a":"par seringue, selon la tumeur (profonde / superficielle) et la chirurgie (en 1 temps / en 2 temps).","h":"2. Le radiopharmaceutique"}
@@ -9760,7 +9760,7 @@
 {"id":"gg-01-z9760","f":"gg-01","b":"Protocole 1 jour :","v":"40 MBq","a":"(4 injections de 10 MBq).","h":"2. Protocole (sein)"}
 {"id":"gg-01-z9761","f":"gg-01","b":"Protocole 2 jours :","v":"120 MBq","a":"(4 injections de 30 MBq).","h":"2. Protocole (sein)"}
 {"id":"gg-01-z9762","f":"gg-01","b":"Acquisition :","v":"20 min","a":"= planaire + profil + oblique + SPECT/CT +++ (profondeur, précision, FN…), surtout si obèse.","h":"2. Protocole (sein)"}
-{"id":"gg-01-z9763","f":"gg-01","b":"GS ⊕ → curage, ou → traitement conservateur si ECO [?] effectué(e) et si","v":"< 2","a":"ganglions ⊕.","h":"4. Perspectives"}
+{"id":"gg-01-z9763","f":"gg-01","b":"GS ⊕ → curage, ou → traitement conservateur si ECO [?] effectué(e) et si","v":"≤ 2","a":"ganglions ⊕ (1 ou 2 GS envahis : essai ACOSOG Z0011 ; « < 2 » dans les notes).","h":"4. Perspectives"}
 {"id":"sein-01-z9764","f":"sein-01","b":"Cancer le plus fréquent de la femme (","v":"55 %","a":"des cancers gynécologiques), 1 re cause de mortalité par cancer ; âge 45–55 ans ; homme 0,5–1 % .","h":""}
 {"id":"sein-01-z9765","f":"sein-01","b":"Cancer le plus fréquent de la femme ( 55 % des cancers gynécologiques), 1 re cause de mortalité par cancer ; âge","v":"45–55 ans","a":"; homme 0,5–1 % .","h":""}
 {"id":"sein-01-z9766","f":"sein-01","b":"Cancer le plus fréquent de la femme ( 55 % des cancers gynécologiques), 1 re cause de mortalité par cancer ; âge 45–55 ans ; homme","v":"0,5–1 %","a":".","h":""}
@@ -10025,8 +10025,8 @@
 {"id":"ped-01-z10025","f":"ped-01","b":"Scintigraphie osseuse = examen le plus demandé en pédiatrie ; 99m Tc-HMDP/MDP/DPD,","v":"8 MBq/kg","a":"; cartilages de conjugaison : fixation bilatérale, symétrique, physiologique.","h":""}
 {"id":"ped-01-z10026","f":"ped-01","b":"Test au perchlorate : chute de","v":"85–90 %","a":"= trouble complet de l'hormonosynthèse ; 10–15 % = trouble partiel.","h":""}
 {"id":"ped-01-z10027","f":"ped-01","b":"Test au perchlorate : chute de 85–90 % = trouble complet de l'hormonosynthèse ;","v":"10–15 %","a":"= trouble partiel.","h":""}
-{"id":"ped-01-z10028","f":"ped-01","b":"DMSA :","v":"0,74 MBq/kg","a":"à vérifier : ≈ 1,85 MBq/kg , images à 2–6 h ; PNA = hypofixation sans perte de volume ; PNC = hypofixation irrégulière…","h":""}
-{"id":"ped-01-z10029","f":"ped-01","b":"DMSA : 0,74 MBq/kg à vérifier : ≈ 1,85 MBq/kg , images à","v":"2–6 h","a":"; PNA = hypofixation sans perte de volume ; PNC = hypofixation irrégulière avec perte de volume.","h":""}
+{"id":"ped-01-z10028","f":"ped-01","b":"DMSA :","v":"1,85 MBq/kg","a":"chez l'enfant (minimum 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible), images à 2–6 h ; PNA = hypofixation sans perte de volume ; PNC = hypofixation irrégulière…","h":""}
+{"id":"ped-01-z10029","f":"ped-01","b":"DMSA : 1,85 MBq/kg chez l'enfant (minimum 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible), images à","v":"2–6 h","a":"; PNA = hypofixation sans perte de volume ; PNC = hypofixation irrégulière avec perte de volume.","h":""}
 {"id":"ped-01-z10030","f":"ped-01","b":"Rénographie : MAG3 dès la 1 re semaine, DTPA à partir d'1 mois (immaturité glomérulaire) ; hydratation","v":"7–10 mL/kg","a":".","h":""}
 {"id":"ped-01-z10031","f":"ped-01","b":"Meckel :","v":"0,1 mCi/kg","a":"(min 1 mCi ), Se 85 % , Sp 95 % ; HIDA : le passage intestinal exclut une atrésie biliaire (VPN).","h":""}
 {"id":"ped-01-z10032","f":"ped-01","b":"Meckel : 0,1 mCi/kg (min","v":"1 mCi","a":"), Se 85 % , Sp 95 % ; HIDA : le passage intestinal exclut une atrésie biliaire (VPN).","h":""}
@@ -10039,8 +10039,8 @@
 {"id":"ped-01-z10039","f":"ped-01","b":"trouble complet de l'hormonosynthèse : chute de","v":"85 à 90 %","a":"de la fixation ;","h":"2. Scintigraphie thyroïdienne en pédiatrie"}
 {"id":"ped-01-z10040","f":"ped-01","b":"trouble partiel de l'hormonosynthèse : chute de","v":"10 à 15 %","a":";","h":"2. Scintigraphie thyroïdienne en pédiatrie"}
 {"id":"ped-01-z10041","f":"ped-01","b":"Information des parents et préparation de l'enfant : hydratation","v":"7 mL/kg","a":".","h":"3. Scintigraphie rénale en pédiatrie"}
-{"id":"ped-01-z10042","f":"ped-01","b":"Injection de","v":"0,74 MBq/kg","a":"à vérifier : activité usuelle ≈ 1,85 MBq/kg (min 18,5 MBq) en IV, puis acquisition entre 2 et 6 h post-injection.","h":"3. Scintigraphie rénale en pédiatrie"}
-{"id":"ped-01-z10043","f":"ped-01","b":"Injection de 0,74 MBq/kg à vérifier : activité usuelle ≈ 1,85 MBq/kg (min 18,5 MBq) en IV, puis acquisition entre","v":"2 et 6 h","a":"post-injection.","h":"3. Scintigraphie rénale en pédiatrie"}
+{"id":"ped-01-z10042","f":"ped-01","b":"Injection de","v":"1,85 MBq/kg","a":"(minimum 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible) en IV, puis acquisition entre 2 et 6 h post-injection.","h":"3. Scintigraphie rénale en pédiatrie"}
+{"id":"ped-01-z10043","f":"ped-01","b":"Injection de 1,85 MBq/kg (minimum 18,5 MBq ; « 0,74 MBq/kg » dans les notes : trop faible) en IV, puis acquisition entre","v":"2 et 6 h","a":"post-injection.","h":"3. Scintigraphie rénale en pédiatrie"}
 {"id":"ped-01-z10044","f":"ped-01","b":"Pré-temps :","v":"10 min","a":"; pré-coups : 250 kcoups .","h":"3. Scintigraphie rénale en pédiatrie"}
 {"id":"ped-01-z10045","f":"ped-01","b":"Pré-temps : 10 min ; pré-coups :","v":"250 kcoups","a":".","h":"3. Scintigraphie rénale en pédiatrie"}
 {"id":"ped-01-z10046","f":"ped-01","b":"Préparation de l'enfant (bonne hydratation","v":"7 à 10 mL/kg","a":").","h":"3. Scintigraphie rénale en pédiatrie"}
@@ -10058,14 +10058,14 @@
 {"id":"ped-01-z10058","f":"ped-01","b":"C. Intérêt : technique non invasive ; faible dosimétrie ; précision diagnostique 90 % (ectopie gastrique) ; Se","v":"85 %","a":"et Sp 95 % (à distance d'un épisode hémorragique).","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10059","f":"ped-01","b":"C. Intérêt : technique non invasive ; faible dosimétrie ; précision diagnostique 90 % (ectopie gastrique) ; Se 85 % et Sp","v":"95 %","a":"(à distance d'un épisode hémorragique).","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10060","f":"ped-01","b":"Proscrire les examens radiologiques avec PDC par voie orale","v":"2–3 jours","a":"avant.","h":"4. Scintigraphie digestive en pédiatrie"}
-{"id":"ped-01-z10061","f":"ped-01","b":"Administration d'un inhibiteur anti-H 2 per os","v":"48 h","a":"avant ou IV 1 h avant (stimule l'absorption de TcO 4 − par les cellules gastriques).","h":"4. Scintigraphie digestive en pédiatrie"}
-{"id":"ped-01-z10062","f":"ped-01","b":"Administration d'un inhibiteur anti-H 2 per os 48 h avant ou IV","v":"1 h","a":"avant (stimule l'absorption de TcO 4 − par les cellules gastriques).","h":"4. Scintigraphie digestive en pédiatrie"}
+{"id":"ped-01-z10061","f":"ped-01","b":"Administration d'un inhibiteur anti-H 2 per os","v":"48 h","a":"avant ou IV 1 h avant (bloque la libération du TcO 4 − par la muqueuse gastrique vers la lumière ; « stimule l'absorption » dans les notes : inexact).","h":"4. Scintigraphie digestive en pédiatrie"}
+{"id":"ped-01-z10062","f":"ped-01","b":"Administration d'un inhibiteur anti-H 2 per os 48 h avant ou IV","v":"1 h","a":"avant (bloque la libération du TcO 4 − par la muqueuse gastrique vers la lumière ; « stimule l'absorption » dans les notes : inexact).","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10063","f":"ped-01","b":"Injection IV de","v":"0,1 mCi/kg","a":"(activité minimale = 1 mCi ) sur la table de la γ-caméra.","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10064","f":"ped-01","b":"Injection IV de 0,1 mCi/kg (activité minimale =","v":"1 mCi","a":") sur la table de la γ-caméra.","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10065","f":"ped-01","b":"Protocole : acquisition dynamique simultanément à l'injection, incidence antérieure, champ de vue incluant tout l'abdomen :","v":"30 images d'1 min","a":"(2 s/image) ; acquisition statique : précoce, et tardive à 90 min post-injection.","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10066","f":"ped-01","b":"…simultanément à l'injection, incidence antérieure, champ de vue incluant tout l'abdomen : 30 images d'1 min (2 s/image) ; acquisition statique : précoce, et tardive à","v":"90 min","a":"post-injection.","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-01-z10067","f":"ped-01","b":"Symptomatologie : ictère, acholie, hépatomégalie, parfois hémorragie par carence en vitamine K, entre","v":"2 et 6 semaines","a":".","h":"4. Scintigraphie digestive en pédiatrie"}
-{"id":"ped-01-z10068","f":"ped-01","b":"…d'action : après injection IV du 99m Tc-HIDA, le MRP est capté et internalisé par un transport actif au niveau des hépatocytes, avec un coefficient d'extraction de","v":"100 %","a":"à vérifier : extraction élevée mais < 100 % (≈ 98 % pour la mébrofénine) , puis incorporé dans la synthèse de la bile…","h":"4. Scintigraphie digestive en pédiatrie"}
+{"id":"ped-01-z10068","f":"ped-01","b":"…d'action : après injection IV du 99m Tc-HIDA, le MRP est capté et internalisé par un transport actif au niveau des hépatocytes, avec un coefficient d'extraction élevé mais inférieur à 100 % (≈","v":"98 %","a":"pour la mébrofénine ; « 100 % » dans les notes), puis incorporé dans la synthèse de la bile…","h":"4. Scintigraphie digestive en pédiatrie"}
 {"id":"ped-02-z10069","f":"ped-02","b":"Incidence","v":"1/2000 à 1/4000","a":"naissances ; 85 % sporadiques, 15 % héréditaires ; principale cause de retard mental (« crétinisme ») ; traitement par…","h":""}
 {"id":"ped-02-z10070","f":"ped-02","b":"Incidence 1/2000 à 1/4000 naissances ;","v":"85 %","a":"sporadiques, 15 % héréditaires ; principale cause de retard mental (« crétinisme ») ; traitement par L-thyroxine.","h":""}
 {"id":"ped-02-z10071","f":"ped-02","b":"Incidence 1/2000 à 1/4000 naissances ; 85 % sporadiques,","v":"15 %","a":"héréditaires ; principale cause de retard mental (« crétinisme ») ; traitement par L-thyroxine.","h":""}
@@ -10096,8 +10096,8 @@
 {"id":"ped-02-z10096","f":"ped-02","b":"Test positif si, 1 h après l'administration de KClO 4 → ↓ fixation de","v":"10 %","a":"comparée à l'activité de base.","h":"Test au perchlorate : explore l'organification"}
 {"id":"ped-02-z10097","f":"ped-02","b":"trouble partiel → ↓","v":"10 à 15 %","a":";","h":"Test au perchlorate : explore l'organification"}
 {"id":"ped-02-z10098","f":"ped-02","b":"trouble complet → ↓","v":"85 à 90 %","a":";","h":"Test au perchlorate : explore l'organification"}
-{"id":"ped-03-z10099","f":"ped-03","b":"Âge pédiatrique selon l'OMS :","v":"1–19 ans","a":".","h":""}
-{"id":"ped-03-z10100","f":"ped-03","b":"Âge pédiatrique selon l'OMS :","v":"1–19 ans","a":".","h":"I. Définition"}
+{"id":"ped-03-z10099","f":"ped-03","b":"La pédiatrie commence dès la naissance ; l'OMS définit l'adolescence comme la tranche","v":"10–19 ans","a":" (« 1–19 ans selon l'OMS » dans les notes : inexact).","h":""}
+{"id":"ped-03-z10100","f":"ped-03","b":"La pédiatrie commence dès la naissance ; l'OMS définit l'adolescence comme la tranche","v":"10–19 ans","a":" (« 1–19 ans selon l'OMS » dans les notes : inexact).","h":"I. Définition"}
 {"id":"nb-01-z10101","f":"nb-01","b":"NB : tumeur embryonnaire sympathique (crête neurale) ;","v":"10 %","a":"des tumeurs malignes de l'enfant ; âge moyen 18 mois ; ½ métastatiques au diagnostic ; siège surrénalien 35 % .","h":""}
 {"id":"nb-01-z10102","f":"nb-01","b":"NB : tumeur embryonnaire sympathique (crête neurale) ; 10 % des tumeurs malignes de l'enfant ; âge moyen","v":"18 mois","a":"; ½ métastatiques au diagnostic ; siège surrénalien 35 % .","h":""}
 {"id":"nb-01-z10103","f":"nb-01","b":"NB : tumeur embryonnaire sympathique (crête neurale) ; 10 % des tumeurs malignes de l'enfant ; âge moyen 18 mois ;","v":"½","a":"métastatiques au diagnostic ; siège surrénalien 35 % .","h":""}
@@ -10144,7 +10144,7 @@
 {"id":"nb-01-z10144","f":"nb-01","b":"Oncogène MYCN : oncogenèse et amplification des tumeurs (","v":"20–25 %","a":") → péjoratif.","h":"2. Paraclinique"}
 {"id":"nb-01-z10145","f":"nb-01","b":"Mutation activatrice : du gène ALK (","v":"10 %","a":"), RAS…","h":"2. Paraclinique"}
 {"id":"nb-01-z10146","f":"nb-01","b":"Tumeur de stade I ou II avec métastases (foie, peau, MO) mais sans atteinte osseuse (<","v":"1 an","a":"? — « ? » des notes)","h":"1. Classification d'Evans"}
-{"id":"nb-01-z10147","f":"nb-01","b":"Stade I avec métastases (foie, peau, MO sans atteinte osseuse) + âge <","v":"1 an","a":"","h":"2. Classification INSS"}
+{"id":"nb-01-z10147","f":"nb-01","b":"Tumeur localisée de stade I, IIa ou IIb avec métastases (foie, peau, MO < 10 %, sans atteinte osseuse) + âge <","v":"1 an","a":"","h":"2. Classification INSS"}
 {"id":"nb-01-z10148","f":"nb-01","b":"Métastases chez un nourrisson <","v":"18 mois","a":"(foie, peau et/ou MO)","h":"3. Classification INRGSS (basée sur l'imagerie)"}
 {"id":"nb-01-z10149","f":"nb-01","b":"Rapport VMA/HVA >","v":"1,5","a":"","h":"IV. Facteurs pronostiques"}
 {"id":"nb-01-z10150","f":"nb-01","b":"Sensibilité","v":"90 %","a":"et spécificité 100 % .","h":"1. Volet diagnostique"}
@@ -10204,8 +10204,8 @@
 {"id":"nb-01-z10204","f":"nb-01","b":"atteinte ostéomédullaire : Se 90 % ; hépatique : Se","v":"50 %","a":".","h":"1. Volet diagnostique"}
 {"id":"nb-01-z10205","f":"nb-01","b":"valeur pronostique pour le stade IV : si persistance de métastases fixantes après","v":"6 cures","a":"de chimiothérapie → risque de rechute ↑↑ ;","h":"1. Volet diagnostique"}
 {"id":"nb-01-z10206","f":"nb-01","b":"","v":"9","a":"segments ostéomédullaires et un 10 e pour les lésions extra-osseuses. Cotation : 0 = pas de fixation ; 1 = 1 site de…","h":"1. Volet diagnostique"}
-{"id":"nb-01-z10207","f":"nb-01","b":"9 segments ostéomédullaires et un","v":"10 e","a":"pour les lésions extra-osseuses. Cotation : 0 = pas de fixation ; 1 = 1 site de fixation ; 2 = > 1 site ; 3 = > 50 %…","h":"1. Volet diagnostique"}
-{"id":"nb-01-z10208","f":"nb-01","b":"9 segments ostéomédullaires et un 10 e pour les lésions extra-osseuses. Cotation : 0 = pas de fixation ; 1 = 1 site de fixation ; 2 = > 1 site ; 3 = >","v":"50 %","a":"des segments à vérifier : 3 = atteinte diffuse de > 50 % du segment","h":"1. Volet diagnostique"}
+{"id":"nb-01-z10207","f":"nb-01","b":"9 segments ostéomédullaires et un","v":"10 e","a":"pour les lésions extra-osseuses. Cotation : 0 = pas de fixation ; 1 = 1 site de fixation ; 2 = > 1 site ; 3 = atteinte diffuse de > 50 % du segment.","h":"1. Volet diagnostique"}
+{"id":"nb-01-z10208","f":"nb-01","b":"9 segments ostéomédullaires et un 10 e pour les lésions extra-osseuses. Cotation : 0 = pas de fixation ; 1 = 1 site de fixation ; 2 = > 1 site ; 3 = atteinte diffuse de >","v":"50 %","a":"du segment (« des segments » dans les notes).","h":"1. Volet diagnostique"}
 {"id":"nb-01-z10209","f":"nb-01","b":"","v":"12","a":"segments ostéomédullaires","h":"1. Volet diagnostique"}
 {"id":"nb-01-z10210","f":"nb-01","b":"MRP : 99m Tc-HMDP, MDP ou DPD (biphosphonates technétiés) : T½ =","v":"6 h","a":", décroissance par transition isomérique, émission γ = 140 keV .","h":"1. Volet diagnostique"}
 {"id":"nb-01-z10211","f":"nb-01","b":"MRP : 99m Tc-HMDP, MDP ou DPD (biphosphonates technétiés) : T½ = 6 h , décroissance par transition isomérique, émission γ =","v":"140 keV","a":".","h":"1. Volet diagnostique"}
@@ -10240,7 +10240,7 @@
 {"id":"nb-01-z10240","f":"nb-01","b":"Évaluer l'envahissement ostéomédullaire ;","v":"12","a":"régions osseuses ; atteinte extra-osseuse non incluse","h":"Classification (scores semi-quantitatifs)"}
 {"id":"nb-01-z10241","f":"nb-01","b":"Évaluer l'envahissement OM + extra-osseux ;","v":"9","a":"régions osseuses + 1 extra-osseuse","h":"Classification (scores semi-quantitatifs)"}
 {"id":"nb-01-z10242","f":"nb-01","b":"Évaluer l'envahissement OM + extra-osseux ; 9 régions osseuses +","v":"1","a":"extra-osseuse","h":"Classification (scores semi-quantitatifs)"}
-{"id":"nb-01-z10243","f":"nb-01","b":"0 : 0 ; 1 : une lésion ; 2 : > 1 lésion ; 3 : envahissement >","v":"50 %","a":"","h":"Classification (scores semi-quantitatifs)"}
+{"id":"nb-01-z10243","f":"nb-01","b":"0 : 0 ; 1 : une lésion ; 2 : > 1 lésion ; 3 : atteinte diffuse du segment sur >","v":"50 %","a":"","h":"Classification (scores semi-quantitatifs)"}
 {"id":"nb-01-z10244","f":"nb-01","b":"2025 = hétérogénéité +++ ;","v":"15 %","a":"des décès (par cancer de l'enfant) dus au NB.","h":"Mises à jour 2025 (pense-bêtes)"}
 {"id":"nb-01-z10245","f":"nb-01","b":"F-DOPA = réelle alternative (Se =","v":"100 %","a":", Sp = 92 % ) ; pas d'interférence [médicamenteuse].","h":"Mises à jour 2025 (pense-bêtes)"}
 {"id":"nb-01-z10246","f":"nb-01","b":"F-DOPA = réelle alternative (Se = 100 % , Sp =","v":"92 %","a":") ; pas d'interférence [médicamenteuse].","h":"Mises à jour 2025 (pense-bêtes)"}

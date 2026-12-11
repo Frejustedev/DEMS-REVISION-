@@ -1256,7 +1256,7 @@
 {"id":"lympho-01-q6","f":"lympho-01","q":"Que traduit la présence de ganglions poplités ?","a":"Une anastomose anormale avec la voie satellite de la saphène externe ou la voie profonde (critère mineur)."}
 {"id":"lympho-01-q7","f":"lympho-01","q":"Critères de lymphœdème modéré et sévère ?","a":"Modéré : ≥ 2 critères mineurs (80 séances/an) ; sévère : ≥ 1 critère majeur (120 séances/an)."}
 {"id":"gg-01-q1","f":"gg-01","q":"Sur quelle notion repose le concept du GS ?","a":"Progression ordonnée de proche en proche, sans « skip métastase » ; si le 1<sup>er</sup> relais est indemne, le curage sera négatif."}
-{"id":"gg-01-q2","f":"gg-01","q":"Indications strictes du GS dans le cancer du sein ?","a":"T1 &lt; 30 mm, unifocale, N0 clinique, absence de traitement préopératoire."}
+{"id":"gg-01-q2","f":"gg-01","q":"Indications strictes du GS dans le cancer du sein ?","a":"T1–T2 &lt; 30 mm (T1 = ≤ 20 mm selon le TNM), unifocale, N0 clinique, absence de traitement préopératoire."}
 {"id":"gg-01-q3","f":"gg-01","q":"Contre-indications du GS ?","a":"Grossesse ; N+ clinique ou cytologique confirmé ; tumeur mammaire &gt; 3 cm (non recommandé)."}
 {"id":"gg-01-q4","f":"gg-01","q":"Quels colloïdes et quels diamètres ?","a":"Sulfure de rhénium-<sup>99m</sup>Tc (Nanocis) ≈ 100 nm ; nanocolloïdes d'albumine-<sup>99m</sup>Tc (Nanocoll) &lt; 80 nm."}
 {"id":"gg-01-q5","f":"gg-01","q":"Activités en protocole 1 jour et 2 jours (sein) ?","a":"1 jour : 40 MBq (4 × 10 MBq) ; 2 jours : 120 MBq (4 × 30 MBq)."}
@@ -1316,7 +1316,7 @@
 {"id":"ped-02-q5","f":"ped-02","q":"Pourquoi préférer l'<sup>123</sup>I quand un test au perchlorate est envisagé ?","a":"Il est trappé ET organifié (le Tc est seulement trappé)."}
 {"id":"ped-02-q6","f":"ped-02","q":"Hyperfixation des deux lobes : orientation ?","a":"Trouble de l'hormonosynthèse → test au perchlorate."}
 {"id":"ped-02-q7","f":"ped-02","q":"Critère de positivité du test au perchlorate ?","a":"↓ de fixation ≥ 10 % 1 h après KClO<sub>4</sub> (partiel 10–15 %, complet 85–90 %)."}
-{"id":"ped-03-q1","f":"ped-03","q":"Âge pédiatrique selon l'OMS (d'après les notes) ?","a":"1–19 ans."}
+{"id":"ped-03-q1","f":"ped-03","q":"Âge pédiatrique ?","a":"Dès la naissance (nouveau-né, nourrisson, enfant, adolescent) ; l'OMS définit l'adolescence comme la tranche 10–19 ans (« 1–19 ans selon l'OMS » dans les notes : inexact)."}
 {"id":"ped-03-q2","f":"ped-03","q":"Sur quoi repose le calcul de l'activité injectée chez l'enfant ?","a":"ALARA → carte de dosage EANM (poids et MRP)."}
 {"id":"ped-03-q3","f":"ped-03","q":"Quelles adaptations pour l'acquisition ?","a":"Contention, sédation, collimateur pinhole."}
 {"id":"ped-03-q4","f":"ped-03","q":"Quelles fixations physiologiques connaître chez l'enfant ?","a":"Thymus, cartilages de croissance."}
@@ -1325,9 +1325,9 @@
 {"id":"nb-01-q2","f":"nb-01","q":"Définition du syndrome de Pepper ?","a":"Hépatomégalie monstrueuse, lisse et régulière, par infiltration hépatique sans perturbation de la fonction."}
 {"id":"nb-01-q3","f":"nb-01","q":"Stades de l'INRGSS ?","a":"L1 : localisée IDRF ⊖ ; L2 : extension locorégionale IDRF ⊕ ; M : métastases ; MS : métastases foie/peau/MO chez un nourrisson &lt; 18 mois."}
 {"id":"nb-01-q4","f":"nb-01","q":"Comparer <sup>131</sup>I et <sup>123</sup>I pour la MIBG (énergie, période, activité, délai).","a":"<sup>131</sup>I : 364 keV, 8 j, 0,8 MBq/kg, 48–72 h ; <sup>123</sup>I : 159 keV, 13 h, 4 MBq/kg, 24–48 h."}
-{"id":"nb-01-q5","f":"nb-01","q":"Quelle est la voie de captation prédominante de la MIBG ?","a":"Uptake II : diffusion passive, Na-indépendante, insaturable, insensible à l'ouabaïne."}
+{"id":"nb-01-q5","f":"nb-01","q":"Quelle est la voie de captation prédominante de la MIBG ?","a":"Uptake I (NET) : transport actif, Na⁺-dépendant, saturable, de haute affinité, sensible à l'ouabaïne ; l'uptake II (diffusion passive, insaturable) n'est qu'une voie accessoire."}
 {"id":"nb-01-q6","f":"nb-01","q":"Causes de faux négatifs de la scintigraphie MIBG ?","a":"Petite taille, nécrose, turnover/relargage rapide, peu de granules, déficit uptake I, interférence médicamenteuse, volume partiel, résolution."}
-{"id":"nb-01-q7","f":"nb-01","q":"Principe du score de Curie modifié ?","a":"9 segments osseux + 1 extra-osseux, cotés 0 (pas de fixation), 1 (1 lésion), 2 (&gt; 1 lésion), 3 (envahissement &gt; 50 %)."}
+{"id":"nb-01-q7","f":"nb-01","q":"Principe du score de Curie modifié ?","a":"9 segments osseux + 1 extra-osseux, cotés 0 (pas de fixation), 1 (1 lésion), 2 (&gt; 1 lésion), 3 (atteinte diffuse de &gt; 50 % du segment)."}
 {"id":"nb-01-q8","f":"nb-01","q":"Performances de la TEP à la <sup>18</sup>F-DOPA et mécanisme ?","a":"Se 100 %, Sp 92 %, VPN ≈ 100 %, VPP 96 % ; entrée par LAT1 puis décarboxylation en dopamine par l'AADC."}
 {"id":"riv-01-q1","f":"riv-01","q":"Quel est le mécanisme de passage transmembranaire prédominant de la mIBG ?","a":"L'uptake I : transport actif par le transporteur de la noradrénaline (NET), Na⁺- et ATP-dépendant, saturable, de haute affinité, sensible à l'ouabaïne ; l'uptake II (diffusion passive, non saturable, insensible à l'ouabaïne) n'est qu'une voie accessoire, non spécifique."}
 {"id":"riv-01-q2","f":"riv-01","q":"Quelles activités de <sup>131</sup>I-mIBG pour un neuroblastome et pour un phéochromocytome/paragangliome ?","a":"444 MBq/kg (12 mCi/kg) ; 3,7 à 18,5 GBq (100–500 mCi)."}
