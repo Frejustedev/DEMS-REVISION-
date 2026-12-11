@@ -341,7 +341,7 @@
   /* compte à rebours et calendrier à petits carreaux : jours passés barrés, programme surligné, examen entouré */
   var MOISL = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   function heroHtml(d, ph, extra) {
-    if (!mem.examSet) return '<section class="hero hero-date"><div><h1 class="title">Quand passez-vous le DEMS ?</h1><p class="lede">Indiquez la date de votre examen : le plan de révision, les relectures et le compte à rebours se calculent à partir d’elle. Vous pourrez la changer dans « Planning ».</p><div class="field"><label for="examhome"><b>Date de l’examen</b></label><input type="date" id="examhome" min="' + today() + '"></div>' + (extra || '') + '</div></section>';
+    if (!mem.examSet) return '<section class="hero hero-date"><div><h1 class="title">Quand passez-vous votre examen ?</h1><p class="lede">Indiquez la date de votre examen : le plan de révision, les relectures et le compte à rebours se calculent à partir d’elle. Vous pourrez la changer dans « Planning ».</p><div class="field"><label for="examhome"><b>Date de l’examen</b></label><input type="date" id="examhome" min="' + today() + '"></div>' + (extra || '') + '</div></section>';
     var t = today(), e = mem.exam, ps = phases(), ed = parse(e);
     var h = '<section class="hero"><div><div class="count"><span class="days num">' + Math.max(0, d) + '</span><span class="unit">' +
       (d < 0 ? 'examen passé' : d === 1 ? 'jour avant l’examen' : d === 0 ? 'c’est le jour de l’examen' : 'jours avant l’examen') +
@@ -720,7 +720,7 @@
     });
     $('#fimp').addEventListener('change', function () {
       var file = this.files[0]; if (!file) return; var r = new FileReader();
-      r.onload = function () { try { var o = JSON.parse(r.result); if (o && o.type === 'revision-dems-profil') o = o.mem; if (!o || o.v !== 1) throw 0; mem = normMem(o); save(); setTheme(); $('#msg').textContent = 'Sauvegarde importée.'; route(); } catch (e) { $('#msg').textContent = 'Ce fichier n’est pas une sauvegarde valide de Révision DEMS.'; } };
+      r.onload = function () { try { var o = JSON.parse(r.result); if (o && o.type === 'revision-dems-profil') o = o.mem; if (!o || o.v !== 1) throw 0; mem = normMem(o); save(); setTheme(); $('#msg').textContent = 'Sauvegarde importée.'; route(); } catch (e) { $('#msg').textContent = 'Ce fichier n’est pas une sauvegarde valide de Révision d’examen.'; } };
       r.readAsText(file);
     });
     $$('[data-th]').forEach(function (b) { b.addEventListener('click', function () { mem.theme = b.dataset.th; save(); setTheme(); route(); }); });
@@ -1156,7 +1156,7 @@
     if (pomo) clearInterval(pomo.t);
     pomo = { end: Date.now() + min * 60000, pause: pause, min: min };
     pomo.t = setInterval(function () {
-      if (Date.now() >= pomo.end) { beep(); var was = pomo; clearInterval(pomo.t); if (!was.pause) startPomo(was.min >= 50 ? 10 : 5, true); else { pomo = null; renderPomo(); } document.title = was.pause ? 'Au travail – Révision DEMS' : 'Pause – Révision DEMS'; return; }
+      if (Date.now() >= pomo.end) { beep(); var was = pomo; clearInterval(pomo.t); if (!was.pause) startPomo(was.min >= 50 ? 10 : 5, true); else { pomo = null; renderPomo(); } document.title = was.pause ? 'Au travail – Révision d’examen' : 'Pause – Révision d’examen'; return; }
       renderPomo();
     }, 1000);
     renderPomo();
@@ -1850,7 +1850,7 @@
     }
     renderSide(r);
     var titles = { fiche: r.arg && F[r.arg] ? F[r.arg].title : '', revision: 'Révision', chiffres: 'Chiffres', recherche: 'Recherche', 'a-verifier': 'À vérifier', planning: 'Planning', donnees: 'Réglages', qcm: 'QCM', ouvertes: 'Questions ouvertes', cas: 'Cas cliniques', defi: 'Défi du jour', oral: 'Oral blanc', carte: 'Carte mentale', examen: 'Examen blanc', sujets: 'Sujets rédactionnels', sujet: 'Sujet', erreurs: 'Carnet d’erreurs', stats: 'Statistiques', pdf: 'PDF', programme: 'Programme', monprogramme: 'Programme intensif', pth: 'Parathyroïdes (PTH)', section: 'Section', sections: 'Sections', mescours: 'Cours', banque: 'Questions de DEMS et pré-DEMS' };
-    document.title = (titles[r.name] ? titles[r.name] + ' – ' : '') + 'Révision DEMS';
+    document.title = (titles[r.name] ? titles[r.name] + ' – ' : '') + 'Révision d’examen';
     if (r.name !== 'fiche' && r.name !== 'revision' && r.name !== 'chiffres') window.scrollTo(0, 0);
   }
 
@@ -2496,7 +2496,7 @@
   function lastTxt(pr) { return pr.last ? (pr.last === today() ? 'dernière séance aujourd’hui' : 'dernière séance le ' + fdate(pr.last).replace(/\.$/, '')) : 'jamais ouvert'; }
   function showAuth(mode, arg, msg) {
     document.body.classList.add('locked'); authBox.hidden = false;
-    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><span><b>Révision DEMS</b><small>Médecine nucléaire</small></span></div>';
+    var h = '<div class="auth-card"><div class="auth-brand"><svg class="mark"><use href="#mark"/></svg><span><b>Révision d’examen</b><small>Médecine nucléaire</small></span></div>';
     mode = mode || (profils.list.length ? 'choose' : compteDispo ? 'compte' : 'create');
     if (mode === 'choose') {
       h += '<h1>Qui révise ?</h1><p class="lede">Chaque profil garde ses fiches apprises, ses QCM, son carnet d’erreurs et ses statistiques.</p><ul class="who">' +
@@ -2620,7 +2620,7 @@
     if (!file) return; var r = new FileReader();
     r.onload = function () {
       var o = null; try { o = JSON.parse(r.result); } catch (e) { o = null; }
-      if (!o || o.type !== 'revision-dems-profil' || !o.profil || !o.mem) return done(o && o.v === 1 ? 'Ce fichier est une ancienne sauvegarde sans profil : créez d’abord votre profil, puis importez-le dans Réglages et sauvegarde.' : 'Ce fichier n’est pas un profil de Révision DEMS.');
+      if (!o || o.type !== 'revision-dems-profil' || !o.profil || !o.mem) return done(o && o.v === 1 ? 'Ce fichier est une ancienne sauvegarde sans profil : créez d’abord votre profil, puis importez-le dans Réglages et sauvegarde.' : 'Ce fichier n’est pas un profil de Révision d’examen.');
       var pr = profById(o.profil.id), msg;
       if (pr) {
         var cur = null; try { cur = JSON.parse(lsGet(memKey(pr.id)) || 'null'); } catch (e) { cur = null; }

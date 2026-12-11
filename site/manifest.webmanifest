@@ -1,7 +1,7 @@
 {
- "name": "Révision DEMS",
- "short_name": "DEMS",
- "description": "Révision du DEMS de médecine nucléaire : fiches, questions, cas cliniques.",
+ "name": "Révision d’examen",
+ "short_name": "Examen",
+ "description": "Révision de l’examen de médecine nucléaire : fiches, questions, cas cliniques.",
  "lang": "fr",
  "dir": "ltr",
  "start_url": "./#/",
