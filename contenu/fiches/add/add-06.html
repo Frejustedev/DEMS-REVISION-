@@ -24,18 +24,20 @@
 <li>Quantification</li>
 </ol>
 </div>
-<h2>I. Introduction</h2>
+<h2>I. Définitions</h2>
+<h3>1. Introduction</h3>
 <ul>
 <li><span class="def">TEP</span> = tomographie par émission de positons : le MRP émet des β⁺ ; mesure en <b>3D</b>.</li>
 </ul>
-<h2>II. MRP : émission β⁺</h2>
+<h3>2. MRP : émission β⁺</h3>
 <ul>
 <li><b>β⁺</b> = excès de charges + (protons) au niveau du noyau : <sup>1</sup><sub>1</sub>p → <sup>1</sup><sub>0</sub>n + <sup>0</sup><sub>+1</sub>β + ν.</li>
 <li>T½ : [non complété dans les notes].</li>
 <li>Parcours (<span class="v">0,6 mm</span>) pendant lequel le positon perd son énergie cinétique (EC) ⇒ au repos : <b>annihilation</b> avec un e⁻ → <b>2 γ de <span class="v">511 keV</span></b> émis en sens opposés.</li>
 <li>Si le e⁺ ne perd pas toute son énergie cinétique → les 2 γ ne sont pas exactement à <span class="v">180°</span> mais à ± <span class="v">0,5°</span> (non-colinéarité).</li>
 </ul>
-<h2>III. Production : cyclotron médical</h2>
+<h2>II. Principe</h2>
+<h3>1. Production : cyclotron médical</h3>
 <ul>
 <li><span class="def">Cyclotron médical</span> = accélérateur électromagnétique : accélère des particules chargées (H⁺).</li>
 <li><b>2 électroaimants</b> → champ magnétique axial.</li>
@@ -43,34 +45,34 @@
 <li>Principe : accélération des H⁺ (protons) vers la <b>cible</b> : p⁺ + <sup>18</sup>O → <sup>18</sup>F.</li>
 </ul>
 <figure class="croquis"><img alt="Croquis des notes" loading="lazy" src="fichiers/figs/ADDITIF_a_p015_1.jpg"/><figcaption>Schéma des notes : principe du cyclotron — source de H⁺ au centre, trajectoire en spirale entre les 2 électroaimants (flèches latérales), champ électrique alternatif (e⁻ = alternatif) entre les « D », faisceau dirigé vers la cible (p⁺ + <sup>18</sup>O → <sup>18</sup>F).</figcaption></figure>
-<h2>IV. Détection</h2>
+<h3>2. Détection</h3>
 <ul>
 <li><b>TEP</b> = série de détecteurs en <b>couronnes</b> réparties en anneau autour du patient ; chaque détecteur : <b>cristal scintillateur</b> → <b>PM</b>.</li>
 <li><b>Détection de coïncidence</b> : 2 γ provenant de la <b>même annihilation</b> (NB !).</li>
 <li><b>Pas de collimateur</b> en TEP, car la TEP utilise la détection en coïncidence : elle enregistre uniquement les paires de photons qui frappent 2 détecteurs opposés dans un laps de temps extrêmement court (quelques nanosecondes) → on en déduit que l'événement s'est produit quelque part sur la ligne droite reliant les 2 détecteurs = <b>ligne de réponse (LOR)</b>.</li>
 <li>L'information mesurée par le circuit de coïncidence est positionnée dans la matrice, ou <b>sinogramme</b>.</li>
 </ul>
-<h3>1. Coïncidences</h3>
+<h4>a. Coïncidences</h4>
 <ul>
 <li>Vraies, diffusées, aléatoires.</li>
 </ul>
-<h3>2. Temps de vol (TOF)</h3>
+<h4>b. Temps de vol (TOF)</h4>
 <ul>
 <li><span class="def">Temps de vol</span> = écart de temps d'arrivée des photons γ sur les 2 détecteurs → déterminer le lieu de l'annihilation.</li>
 <li>Fenêtre de coïncidence = <span class="v">5 à 15 ns</span> ; la résolution temporelle TOF, elle, est de quelques centaines de ps (≈ 200 à 600 ps).</li>
 </ul>
-<h3>3. Temps mort</h3>
+<h4>c. Temps mort</h4>
 <ul>
 <li>La durée d'intégration dépend de la rapidité de la décroissance de la lumière au sein du cristal ; pendant cette durée, le détecteur est dans l'impossibilité de mesurer un autre événement → <b>temps mort</b> = <b>perte en sensibilité</b>.</li>
 </ul>
-<h2>V. Traitement des données</h2>
+<h3>3. Traitement des données</h3>
 <ul>
 <li><b>Sinogramme</b>.</li>
 <li><b>Reconstruction</b> : FBP (rétroprojection filtrée) ou <b>itérative</b> = OSEM (↑ temps de calcul ; ↓ bruit de fond = ↓ artéfact en étoiles).</li>
 <li><b>Corrections</b> : coïncidences aléatoires et diffusées ; volume partiel ; mouvement ; atténuation.</li>
 <li>Affichage.</li>
 </ul>
-<h2>VI. Quantification</h2>
+<h2>III. Grandeurs, unités et valeurs à connaître : quantification</h2>
 <ul>
 <li>Étalonnage sur <b>fantôme cylindrique</b> : coups/pixel → <span class="v">Bq/mL</span>.</li>
 <li>Normalisée au <b>poids</b> et à l'<b>activité</b> injectée :
